@@ -99,6 +99,10 @@ ul{list-style:none}
 .pg{padding:8px 13px;border:1px solid var(--line);border-radius:8px;font-size:14px;color:var(--blue);background:#fff}
 .pg.on,.pg:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
 
+/* ---------- Mobile nav toggle (CSS-only) ---------- */
+.nav-check{display:none}
+.nav-toggle{display:none}
+
 /* ---------- Responsive ---------- */
 @media(max-width:1024px){
   .grid{grid-template-columns:repeat(2,1fr)}
@@ -107,10 +111,41 @@ ul{list-style:none}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
-  .nav{display:none}
+  .container{padding:0 16px}
+  .nav-inner{height:60px;gap:10px;flex-wrap:wrap}
+  .brand-name{font-size:18px}
+  .brand-full{font-size:11px}
+  .nav-toggle{display:block;font-size:22px;line-height:1;color:var(--blue);cursor:pointer;padding:6px 10px;margin-left:auto;order:2}
+  .lang-switch{order:3}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;display:none;box-shadow:var(--shadow);border-top:1px solid var(--line);z-index:60}
+  .nav-check:checked ~ .nav{display:flex}
+  .nav>li>a{display:block;padding:13px 18px;border-bottom:1px solid var(--line)}
+  .has-mega:hover .mega{display:block}
+  .mega{position:static;display:block;box-shadow:none;min-width:0;background:var(--bg);border-radius:0}
+  .mega ul li a{padding-left:34px}
+  .grid,.grid.news-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .section{padding:36px 0}
+  .section-head{margin-bottom:22px}
+  .section-head h2{font-size:22px}
+  .hero .container{padding:44px 16px;gap:10px}
+  .hero h1{font-size:24px}
+  .hero .sub{font-size:15px}
+  .hero .desc{font-size:14px}
+  .detail{gap:20px;padding:14px 0 36px}
+  .detail .gallery{aspect-ratio:4/3}
+  .detail-info h1{font-size:21px}
+  .params{display:block;overflow-x:auto;white-space:nowrap}
+  .contact-grid{grid-template-columns:1fr;gap:20px}
+  .contact-box{padding:20px}
+  .stat-row{grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+  .stat{padding:18px 12px}
+  .stat b{font-size:24px}
+  .footer-grid{grid-template-columns:1fr;gap:24px;padding:32px 16px}
+  .card-body{padding:12px}
+  .card-body h3{font-size:14px}
+  .breadcrumb{padding:14px 16px}
+  .pagination{flex-wrap:wrap;padding:18px 12px}
+}
+@media(max-width:380px){
   .grid,.grid.news-grid{grid-template-columns:1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .stat-row{grid-template-columns:repeat(2,1fr)}
-  .hero h1{font-size:26px}
-  .footer-grid{grid-template-columns:1fr}
 }
