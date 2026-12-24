@@ -87,7 +87,7 @@ ul{list-style:none}
 
 /* ---------- Footer ---------- */
 .site-footer{background:var(--blue-dark);color:#dce6f5;margin-top:40px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:30px;padding:44px 20px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1.3fr 1.2fr;gap:30px;padding:44px 20px}
 .f-col h4{color:#fff;margin-bottom:14px;font-size:16px}
 .f-col p{font-size:13px;color:#c3d2ea}
 .f-col ul li{padding:6px 0;font-size:13px}
