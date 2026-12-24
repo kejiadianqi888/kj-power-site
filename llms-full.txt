@@ -5,6 +5,9 @@
 - Website: https://power.sdkjdq.com
 - Email: 15820090586@163.com
 - Address: 济南市章丘区世纪大道16170号
+- Region: CN-37
+- Place: Jinan, Shandong, China
+- Geo: 36.6876, 117.5303
 
 ## Pages
 - [Products](https://power.sdkjdq.com/product.html)
