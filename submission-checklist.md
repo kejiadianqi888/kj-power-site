@@ -19,6 +19,6 @@
 | 字节跳动站长平台 | https://zhanzhang.toutiao.com | 添加站点并提交站点地图 |
 
 ## 提交前确认
-- [ ] DNS 已在西部数码将二级域名 CNAME 指向 `power.sdkjdq.com.github.io`
+- [ ] DNS 已在西部数码将二级域名 CNAME 指向 `kejiadianqi888.github.io`
 - [ ] GitHub Pages 已发布且 HTTPS 可访问
 - [ ] 站点地图可正常访问
