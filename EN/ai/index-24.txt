@@ -1,0 +1,757 @@
+# AI Index 24/80
+
+> Shandong Kejia Electric Co., Ltd. manufactures variable frequency power supplies, frequency-voltage converters, 50Hz/60Hz voltage-frequency conversion equipment and DC-DC converters. Custom solutions are available for overseas equipment testing, laboratory power supply and industrial applications.
+
+## Products
+- [AC Constant Current Source 15kVA 200V/50Hz to 110V/60Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-110v-60hz-15kva-5751.html)
+  - AC Constant Current Source (Power Tool Test Bench). Input 200V/50Hz, output 110V/60Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Variable Frequency Power Cabinet 45kVA 120V/50Hz to 600V/0Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-400hz-45kva-ups-5752.html)
+  - Variable Frequency Power Cabinet (Data Center UPS Testing). Input 120V/50Hz, output 600V/0Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Industrial Variable Frequency Supply 150kVA 220V/50Hz to 460V/500Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-460v-500hz-150kva-5753.html)
+  - Industrial Variable Frequency Supply (Power Tool Test Bench). Input 220V/50Hz, output 460V/500Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Frequency Transformer 3kVA 480V/50Hz to 230V/100Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-230v-100hz-3kva-5754.html)
+  - Frequency Transformer (Saudi Arabia Export Project Supply). Input 480V/50Hz, output 230V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Frequency-Voltage Conversion Unit 1500kVA 415V/50Hz to 200V/400Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-200v-400hz-1500kva-5755.html)
+  - Frequency-Voltage Conversion Unit (Compressor Test Bench). Input 415V/50Hz, output 200V/400Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [AC Constant Current Source 150kVA 460V/60Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-127v-400hz-150kva-5756.html)
+  - AC Constant Current Source (Home Appliance Export Inspection Line). Input 460V/60Hz, output 127V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Single-phase Variable Frequency Supply 250kVA 200V/400Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-200v-400hz-575v-50hz-250kva-5757.html)
+  - Single-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 200V/400Hz, output 575V/50Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Shore Power Variable Frequency Supply 20kVA 600V/50Hz to 400V/60Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-400v-60hz-20kva-5758.html)
+  - Shore Power Variable Frequency Supply (Oil Drilling Platform Supply). Input 600V/50Hz, output 400V/60Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Frequency & Voltage Adjustable Supply 20kVA 110V/50Hz to 110V/100Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-110v-100hz-20kva-5759.html)
+  - Frequency & Voltage Adjustable Supply (Power Tool Test Bench). Input 110V/50Hz, output 110V/100Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Constant Frequency & Voltage Power Supply 1500kVA 230V/50Hz to 127V/60Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-127v-60hz-1500kva-5760.html)
+  - Constant Frequency & Voltage Power Supply (CNC Machining Center Supporting Supply). Input 230V/50Hz, output 127V/60Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Laboratory Variable Frequency Supply 500kVA 415V/50Hz to 120V/200Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-120v-200hz-500kva-5761.html)
+  - Laboratory Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 415V/50Hz, output 120V/200Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Frequency & Voltage Adjustable Supply 1500kVA 3300V/50Hz to 480V/100Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-480v-100hz-1500kva-5762.html)
+  - Frequency & Voltage Adjustable Supply (Wind Power Converter Test Platform). Input 3300V/50Hz, output 480V/100Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Marine Variable Frequency Supply 1250kVA 220V/400Hz to 690V/50Hz](https://power.sdkjdq.com/EN/product/product-220v-400hz-690v-50hz-1250kva-5763.html)
+  - Marine Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 220V/400Hz, output 690V/50Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Transformer Test Power Supply 60kVA 400V/50Hz to 400V/1000Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-400v-1000hz-60kva-5764.html)
+  - Transformer Test Power Supply (Semiconductor Equipment Supply). Input 400V/50Hz, output 400V/1000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [High-frequency Variable Frequency Supply 250kVA 690V/400Hz to 230V/50Hz](https://power.sdkjdq.com/EN/product/product-690v-400hz-230v-50hz-250kva-5765.html)
+  - High-frequency Variable Frequency Supply (Home Appliance Export Inspection Line). Input 690V/400Hz, output 230V/50Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [High-frequency Variable Frequency Supply 45kVA 690V/60Hz to 208V/60Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-208v-60hz-45kva-5766.html)
+  - High-frequency Variable Frequency Supply (Medical Equipment Dedicated Supply). Input 690V/60Hz, output 208V/60Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Rack-mounted Variable Frequency Supply 50kVA 460V/50Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-575v-50hz-50kva-5767.html)
+  - Rack-mounted Variable Frequency Supply (Wind Power Converter Test Platform). Input 460V/50Hz, output 575V/50Hz, capacity 50kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Shore Power Variable Frequency Supply 15kVA 400V/60Hz to 415V/50Hz](https://power.sdkjdq.com/EN/product/product-400v-60hz-415v-50hz-15kva-5768.html)
+  - Shore Power Variable Frequency Supply (Data Center UPS Testing). Input 400V/60Hz, output 415V/50Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Constant Frequency & Voltage Power Supply 1000kVA 240V/400Hz to 380V/60Hz](https://power.sdkjdq.com/EN/product/product-240v-400hz-380v-60hz-1000kva-5769.html)
+  - Constant Frequency & Voltage Power Supply (Water Pump Unit Testing). Input 240V/400Hz, output 380V/60Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Single-phase Variable Frequency Supply 200kVA 120V/50Hz to 690V/100Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-690v-100hz-200kva-5770.html)
+  - Single-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 120V/50Hz, output 690V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Frequency-Voltage Conversion Unit 30kVA 120V/50Hz to 460V/100Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-460v-100hz-30kva-5771.html)
+  - Frequency-Voltage Conversion Unit (Military Equipment Supporting Supply). Input 120V/50Hz, output 460V/100Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Aviation Ground Power Supply 250kVA 3300V/60Hz to 575V/1000Hz](https://power.sdkjdq.com/EN/product/product-3300v-60hz-575v-1000hz-250kva-5772.html)
+  - Aviation Ground Power Supply (Home Appliance Export Inspection Line). Input 3300V/60Hz, output 575V/1000Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Constant Frequency & Voltage Power Supply 630kVA 220V/60Hz to 220V/1000Hz](https://power.sdkjdq.com/EN/product/product-220v-60hz-220v-1000hz-630kva-5773.html)
+  - Constant Frequency & Voltage Power Supply (Military Equipment Supporting Supply). Input 220V/60Hz, output 220V/1000Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Marine Variable Frequency Supply 45kVA 600V/60Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-600v-60hz-480v-400hz-45kva-5774.html)
+  - Marine Variable Frequency Supply (Power Tool Test Bench). Input 600V/60Hz, output 480V/400Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Industrial Variable Frequency Supply 10kVA 400V/50Hz to 240V/50Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-240v-50hz-10kva-5775.html)
+  - Industrial Variable Frequency Supply (Water Pump Unit Testing). Input 400V/50Hz, output 240V/50Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [High-power Variable Frequency Supply 1kVA 110V/50Hz to 208V/400Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-208v-400hz-1kva-5776.html)
+  - High-power Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 110V/50Hz, output 208V/400Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Constant Frequency & Voltage Power Supply 500kVA 120V/60Hz to 415V/50Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-415v-50hz-500kva-5777.html)
+  - Constant Frequency & Voltage Power Supply (Compressor Test Bench). Input 120V/60Hz, output 415V/50Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [AC Constant Current Source 1000kVA 690V/60Hz to 240V/400Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-240v-400hz-1000kva-5778.html)
+  - AC Constant Current Source (Equipment Commissioning for Export to Brazil). Input 690V/60Hz, output 240V/400Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Shore Power Variable Frequency Supply 500kVA 440V/50Hz to 110V/100Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-110v-100hz-500kva-5779.html)
+  - Shore Power Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 440V/50Hz, output 110V/100Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [AC Constant Current Source 45kVA 440V/50Hz to 380V/500Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-380v-500hz-45kva-5780.html)
+  - AC Constant Current Source (Medical Equipment Dedicated Supply). Input 440V/50Hz, output 380V/500Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Rack-mounted Variable Frequency Supply 200kVA 415V/50Hz to 600V/2000Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-600v-2000hz-200kva-5781.html)
+  - Rack-mounted Variable Frequency Supply (Medical Equipment Dedicated Supply). Input 415V/50Hz, output 600V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [AC Constant Current Source 1250kVA 200V/60Hz to 575V/1000Hz](https://power.sdkjdq.com/EN/product/product-200v-60hz-575v-1000hz-1250kva-5782.html)
+  - AC Constant Current Source (Wind Power Converter Test Platform). Input 200V/60Hz, output 575V/1000Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Intelligent Programmable Variable Frequency Supply 6kVA 600V/50Hz to 230V/400Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-230v-400hz-6kva-5783.html)
+  - Intelligent Programmable Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 600V/50Hz, output 230V/400Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Variable Frequency Power Supply 160kVA 240V/50Hz to 200V/1000Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-200v-1000hz-160kva-5784.html)
+  - Variable Frequency Power Supply (Shipyard Shore Power & Marine Equipment Supply). Input 240V/50Hz, output 200V/1000Hz, capacity 160kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [High-power Variable Frequency Supply 30kVA 3300V/50Hz to 200V/2000Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-200v-2000hz-30kva-5785.html)
+  - High-power Variable Frequency Supply (Water Pump Unit Testing). Input 3300V/50Hz, output 200V/2000Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Constant Frequency & Voltage Power Supply 500kVA 440V/50Hz to 440V/500Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-440v-500hz-500kva-5786.html)
+  - Constant Frequency & Voltage Power Supply (Water Pump Unit Testing). Input 440V/50Hz, output 440V/500Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Shore Power Variable Frequency Supply 6kVA 600V/50Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-440v-60hz-6kva-5787.html)
+  - Shore Power Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 600V/50Hz, output 440V/60Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Frequency Transformer 100kVA 600V/50Hz to 120V/400Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-120v-400hz-100kva-5788.html)
+  - Frequency Transformer (Shipyard Shore Power & Marine Equipment Supply). Input 600V/50Hz, output 120V/400Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [High-frequency Variable Frequency Supply 150kVA 208V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-415v-2000hz-150kva-5789.html)
+  - High-frequency Variable Frequency Supply (Military Equipment Supporting Supply). Input 208V/50Hz, output 415V/2000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Laboratory Variable Frequency Supply 800kVA 220V/60Hz to 120V/50Hz](https://power.sdkjdq.com/EN/product/product-220v-60hz-120v-50hz-800kva-5790.html)
+  - Laboratory Variable Frequency Supply (University Laboratory Research Supply). Input 220V/60Hz, output 120V/50Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Frequency Transformer 125kVA 440V/0Hz to 110V/2000Hz](https://power.sdkjdq.com/EN/product/product-440v-0hz-2000hz-110v-125kva-5791.html)
+  - Frequency Transformer (Factory Expansion Supporting Supply in Southeast Asia). Input 440V/0Hz, output 110V/2000Hz, capacity 125kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Laboratory Variable Frequency Supply 800kVA 480V/50Hz to 460V/100Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-460v-100hz-800kva-5792.html)
+  - Laboratory Variable Frequency Supply (Semiconductor Equipment Supply). Input 480V/50Hz, output 460V/100Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Variable Frequency Power Cabinet 2000kVA 240V/50Hz to 380V/500Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-380v-500hz-2000kva-5793.html)
+  - Variable Frequency Power Cabinet (Medical Equipment Dedicated Supply). Input 240V/50Hz, output 380V/500Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Intelligent Programmable Variable Frequency Supply 200kVA 400V/60Hz to 110V/400Hz](https://power.sdkjdq.com/EN/product/product-400v-60hz-110v-400hz-200kva-5794.html)
+  - Intelligent Programmable Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 400V/60Hz, output 110V/400Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Variable Frequency Power Supply 250kVA 690V/60Hz to 110V/400Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-110v-400hz-250kva-5795.html)
+  - Variable Frequency Power Supply (Whole-line Supporting Supply for Overseas Factories). Input 690V/60Hz, output 110V/400Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Frequency-Voltage Conversion Unit 2kVA 415V/50Hz to 200V/0Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-1000hz-2kva-5796.html)
+  - Frequency-Voltage Conversion Unit (Welding Machine Power Supply Testing). Input 415V/50Hz, output 200V/0Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Military-grade Variable Frequency Supply 100kVA 415V/60Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-127v-400hz-100kva-5797.html)
+  - Military-grade Variable Frequency Supply (University Laboratory Research Supply). Input 415V/60Hz, output 127V/400Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Single-phase Variable Frequency Supply 50kVA 690V/0Hz to 220V/2000Hz](https://power.sdkjdq.com/EN/product/product-690v-0hz-2000hz-220v-50kva-5798.html)
+  - Single-phase Variable Frequency Supply (Water Pump Unit Testing). Input 690V/0Hz, output 220V/2000Hz, capacity 50kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Transformer Test Power Supply 300kVA 600V/50Hz to 480V/500Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-480v-500hz-300kva-5799.html)
+  - Transformer Test Power Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 600V/50Hz, output 480V/500Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Industrial Variable Frequency Supply 6kVA 3300V/60Hz to 120V/400Hz](https://power.sdkjdq.com/EN/product/product-3300v-60hz-120v-400hz-6kva-5800.html)
+  - Industrial Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 3300V/60Hz, output 120V/400Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Rack-mounted Variable Frequency Supply 200kVA 120V/50Hz to 440V/2000Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-440v-2000hz-200kva-5801.html)
+  - Rack-mounted Variable Frequency Supply (Semiconductor Equipment Supply). Input 120V/50Hz, output 440V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Industrial Variable Frequency Supply 60kVA 690V/50Hz to 220V/0Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-400hz-60kva-5802.html)
+  - Industrial Variable Frequency Supply (Charger Factory Inspection). Input 690V/50Hz, output 220V/0Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Single-phase Variable Frequency Supply 6kVA 380V/60Hz to 440V/50Hz](https://power.sdkjdq.com/EN/product/product-380v-60hz-440v-50hz-6kva-5803.html)
+  - Single-phase Variable Frequency Supply (Compressor Test Bench). Input 380V/60Hz, output 440V/50Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Motor-testing Variable Frequency Supply 30kVA 400V/50Hz to 415V/400Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-415v-400hz-30kva-5804.html)
+  - Motor-testing Variable Frequency Supply (Oil Drilling Platform Supply). Input 400V/50Hz, output 415V/400Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Three-phase Variable Frequency Supply 3kVA 110V/50Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-127v-2000hz-3kva-5805.html)
+  - Three-phase Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 110V/50Hz, output 127V/2000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Variable Frequency Power Supply 500kVA 380V/60Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-380v-60hz-400v-400hz-500kva-5806.html)
+  - Variable Frequency Power Supply (Oil Drilling Platform Supply). Input 380V/60Hz, output 400V/400Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Industrial Variable Frequency Supply 20kVA 110V/60Hz to 415V/60Hz](https://power.sdkjdq.com/EN/product/product-110v-60hz-415v-60hz-20kva-5807.html)
+  - Industrial Variable Frequency Supply (Oil Drilling Platform Supply). Input 110V/60Hz, output 415V/60Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [High-frequency Variable Frequency Supply 125kVA 230V/50Hz to 690V/200Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-690v-200hz-125kva-5808.html)
+  - High-frequency Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 230V/50Hz, output 690V/200Hz, capacity 125kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Three-phase Variable Frequency Supply 100kVA 220V/50Hz to 600V/50Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-600v-50hz-100kva-5809.html)
+  - Three-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 220V/50Hz, output 600V/50Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [High-power Variable Frequency Supply 2000kVA 120V/400Hz to 440V/50Hz](https://power.sdkjdq.com/EN/product/product-120v-400hz-440v-50hz-2000kva-5810.html)
+  - High-power Variable Frequency Supply (Data Center UPS Testing). Input 120V/400Hz, output 440V/50Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Programmable AC Power Supply 80kVA 380V/50Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-440v-60hz-80kva-5811.html)
+  - Programmable AC Power Supply (Home Appliance Export Inspection Line). Input 380V/50Hz, output 440V/60Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [AC Constant Current Source 630kVA 200V/50Hz to 127V/200Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-127v-200hz-630kva-5812.html)
+  - AC Constant Current Source (Foreign Trade Sample Demo Supply). Input 200V/50Hz, output 127V/200Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Aviation Ground Power Supply 630kVA 220V/50Hz to 220V/1000Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-220v-1000hz-630kva-5813.html)
+  - Aviation Ground Power Supply (Export-to-US Equipment Testing Supply). Input 220V/50Hz, output 220V/1000Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Aviation Ground Power Supply 10kVA 120V/50Hz to 240V/50Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-240v-50hz-10kva-5814.html)
+  - Aviation Ground Power Supply (Motor Factory Test Bench). Input 120V/50Hz, output 240V/50Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Military-grade Variable Frequency Supply 3kVA 415V/400Hz to 380V/60Hz](https://power.sdkjdq.com/EN/product/product-415v-400hz-380v-60hz-3kva-5815.html)
+  - Military-grade Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 415V/400Hz, output 380V/60Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Variable Frequency Power Cabinet 1500kVA 120V/400Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-120v-400hz-600v-60hz-1500kva-5816.html)
+  - Variable Frequency Power Cabinet (Elevator Variable-frequency Drive Testing). Input 120V/400Hz, output 600V/60Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Frequency Transformer 1500kVA 600V/50Hz to 240V/100Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-240v-100hz-1500kva-5817.html)
+  - Frequency Transformer (Home Appliance Export Inspection Line). Input 600V/50Hz, output 240V/100Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Motor-testing Variable Frequency Supply 400kVA 690V/400Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-690v-400hz-220v-50hz-400kva-5818.html)
+  - Motor-testing Variable Frequency Supply (Military Equipment Supporting Supply). Input 690V/400Hz, output 220V/50Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Laboratory Variable Frequency Supply 15kVA 440V/60Hz to 220V/60Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-220v-60hz-15kva-5819.html)
+  - Laboratory Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 440V/60Hz, output 220V/60Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Shore Power Variable Frequency Supply 630kVA 440V/60Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-440v-60hz-630kva-5820.html)
+  - Shore Power Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 440V/60Hz, output 440V/60Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Single-phase Variable Frequency Supply 50kVA 110V/60Hz to 200V/400Hz](https://power.sdkjdq.com/EN/product/product-110v-60hz-200v-400hz-50kva-5821.html)
+  - Single-phase Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 110V/60Hz, output 200V/400Hz, capacity 50kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [High-power Variable Frequency Supply 1kVA 120V/60Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-127v-400hz-1kva-5822.html)
+  - High-power Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 120V/60Hz, output 127V/400Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Military-grade Variable Frequency Supply 100kVA 220V/50Hz to 240V/500Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-240v-500hz-100kva-5823.html)
+  - Military-grade Variable Frequency Supply (Home Appliance Export Inspection Line). Input 220V/50Hz, output 240V/500Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Industrial Variable Frequency Supply 100kVA 220V/50Hz to 208V/0Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-2000hz-100kva-5824.html)
+  - Industrial Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 220V/50Hz, output 208V/0Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Variable Frequency Power Supply 30kVA 230V/50Hz to 480V/200Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-480v-200hz-30kva-5825.html)
+  - Variable Frequency Power Supply (Compressor Test Bench). Input 230V/50Hz, output 480V/200Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [High-frequency Variable Frequency Supply 30kVA 110V/50Hz to 220V/400Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-220v-400hz-30kva-5826.html)
+  - High-frequency Variable Frequency Supply (Motor Factory Test Bench). Input 110V/50Hz, output 220V/400Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Frequency Transformer 150kVA 208V/50Hz to 575V/100Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-575v-100hz-150kva-5827.html)
+  - Frequency Transformer (Military Equipment Supporting Supply). Input 208V/50Hz, output 575V/100Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Marine Variable Frequency Supply 45kVA 380V/60Hz to 690V/1000Hz](https://power.sdkjdq.com/EN/product/product-380v-60hz-690v-1000hz-45kva-5828.html)
+  - Marine Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 380V/60Hz, output 690V/1000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [AC Constant Current Source 10kVA 415V/50Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-127v-400hz-10kva-5829.html)
+  - AC Constant Current Source (Semiconductor Equipment Supply). Input 415V/50Hz, output 127V/400Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Frequency Transformer 400kVA 208V/400Hz to 208V/60Hz](https://power.sdkjdq.com/EN/product/product-208v-400hz-208v-60hz-400kva-5830.html)
+  - Frequency Transformer (Elevator Variable-frequency Drive Testing). Input 208V/400Hz, output 208V/60Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Intelligent Programmable Variable Frequency Supply 150kVA 240V/50Hz to 460V/60Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-460v-60hz-150kva-5831.html)
+  - Intelligent Programmable Variable Frequency Supply (Data Center UPS Testing). Input 240V/50Hz, output 460V/60Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [High-frequency Variable Frequency Supply 300kVA 460V/60Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-220v-50hz-300kva-5832.html)
+  - High-frequency Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 460V/60Hz, output 220V/50Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Aviation Ground Power Supply 3kVA 480V/50Hz to 400V/2000Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-400v-2000hz-3kva-5833.html)
+  - Aviation Ground Power Supply (Export-to-US Equipment Testing Supply). Input 480V/50Hz, output 400V/2000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Industrial Variable Frequency Supply 20kVA 110V/50Hz to 208V/2000Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-208v-2000hz-20kva-5834.html)
+  - Industrial Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 110V/50Hz, output 208V/2000Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Intelligent Programmable Variable Frequency Supply 6kVA 460V/60Hz to 600V/400Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-600v-400hz-6kva-5835.html)
+  - Intelligent Programmable Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 460V/60Hz, output 600V/400Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Military-grade Variable Frequency Supply 125kVA 690V/50Hz to 230V/0Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-2000hz-125kva-5836.html)
+  - Military-grade Variable Frequency Supply (Motor Factory Test Bench). Input 690V/50Hz, output 230V/0Hz, capacity 125kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [High-power Variable Frequency Supply 6kVA 230V/50Hz to 600V/500Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-600v-500hz-6kva-5837.html)
+  - High-power Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 230V/50Hz, output 600V/500Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [High-frequency Variable Frequency Supply 2kVA 415V/50Hz to 120V/2000Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-120v-2000hz-2kva-5838.html)
+  - High-frequency Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 415V/50Hz, output 120V/2000Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [High-power Variable Frequency Supply 250kVA 110V/50Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-575v-50hz-250kva-5839.html)
+  - High-power Variable Frequency Supply (Wind Power Converter Test Platform). Input 110V/50Hz, output 575V/50Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Laboratory Variable Frequency Supply 3kVA 208V/50Hz to 230V/2000Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-230v-2000hz-3kva-5840.html)
+  - Laboratory Variable Frequency Supply (Power Tool Test Bench). Input 208V/50Hz, output 230V/2000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [High-power Variable Frequency Supply 1250kVA 230V/50Hz to 127V/100Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-127v-100hz-1250kva-5841.html)
+  - High-power Variable Frequency Supply (Compressor Test Bench). Input 230V/50Hz, output 127V/100Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Frequency & Voltage Adjustable Supply 160kVA 400V/50Hz to 127V/500Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-127v-500hz-160kva-5842.html)
+  - Frequency & Voltage Adjustable Supply (Compressor Test Bench). Input 400V/50Hz, output 127V/500Hz, capacity 160kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Variable Frequency Power Box 45kVA 690V/0Hz to 440V/2000Hz](https://power.sdkjdq.com/EN/product/product-690v-0hz-2000hz-440v-45kva-5843.html)
+  - Variable Frequency Power Box (Home Appliance Export Inspection Line). Input 690V/0Hz, output 440V/2000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Variable Frequency Power Supply 100kVA 110V/400Hz to 220V/60Hz](https://power.sdkjdq.com/EN/product/product-110v-400hz-220v-60hz-100kva-5844.html)
+  - Variable Frequency Power Supply (CNC Machining Center Supporting Supply). Input 110V/400Hz, output 220V/60Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Rack-mounted Variable Frequency Supply 800kVA 3300V/50Hz to 575V/60Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-575v-60hz-800kva-5845.html)
+  - Rack-mounted Variable Frequency Supply (Motor Factory Test Bench). Input 3300V/50Hz, output 575V/60Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Frequency & Voltage Adjustable Supply 5kVA 220V/50Hz to 575V/500Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-575v-500hz-5kva-5846.html)
+  - Frequency & Voltage Adjustable Supply (Welding Machine Power Supply Testing). Input 220V/50Hz, output 575V/500Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Programmable AC Power Supply 15kVA 120V/400Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-120v-400hz-208v-50hz-15kva-5847.html)
+  - Programmable AC Power Supply (Whole-line Supporting Supply for Overseas Factories). Input 120V/400Hz, output 208V/50Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [AC Constant Current Source 1500kVA 440V/60Hz to 480V/60Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-480v-60hz-1500kva-5848.html)
+  - AC Constant Current Source (Welding Machine Power Supply Testing). Input 440V/60Hz, output 480V/60Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Shore Power Variable Frequency Supply 60kVA 480V/60Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-208v-50hz-60kva-5849.html)
+  - Shore Power Variable Frequency Supply (Data Center UPS Testing). Input 480V/60Hz, output 208V/50Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Modular Variable Frequency Supply 45kVA 480V/400Hz to 380V/50Hz](https://power.sdkjdq.com/EN/product/product-480v-400hz-380v-50hz-45kva-5850.html)
+  - Modular Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 480V/400Hz, output 380V/50Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Variable Frequency Power System 800kVA 110V/50Hz to 127V/0Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-2000hz-800kva-5851.html)
+  - Variable Frequency Power System (Production Line Aging & Endurance Testing). Input 110V/50Hz, output 127V/0Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Supply 60kVA 208V/50Hz to 400V/100Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-400v-100hz-60kva-5852.html)
+  - Variable Frequency Power Supply (Wind Power Converter Test Platform). Input 208V/50Hz, output 400V/100Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Three-phase Variable Frequency Supply 80kVA 220V/60Hz to 380V/400Hz](https://power.sdkjdq.com/EN/product/product-220v-60hz-380v-400hz-80kva-5853.html)
+  - Three-phase Variable Frequency Supply (Motor Factory Test Bench). Input 220V/60Hz, output 380V/400Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Motor-testing Variable Frequency Supply 125kVA 120V/50Hz to 600V/500Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-600v-500hz-125kva-5854.html)
+  - Motor-testing Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 120V/50Hz, output 600V/500Hz, capacity 125kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Supply 500kVA 480V/60Hz to 240V/60Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-240v-60hz-500kva-5855.html)
+  - Variable Frequency Power Supply (Production Line Aging & Endurance Testing). Input 480V/60Hz, output 240V/60Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Modular Variable Frequency Supply 1500kVA 200V/50Hz to 690V/60Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-690v-60hz-1500kva-5856.html)
+  - Modular Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 200V/50Hz, output 690V/60Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Three-phase Variable Frequency Supply 150kVA 415V/50Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-208v-50hz-150kva-5857.html)
+  - Three-phase Variable Frequency Supply (University Laboratory Research Supply). Input 415V/50Hz, output 208V/50Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Programmable AC Power Supply 15kVA 415V/50Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-440v-60hz-15kva-5858.html)
+  - Programmable AC Power Supply (Wind Power Converter Test Platform). Input 415V/50Hz, output 440V/60Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Military-grade Variable Frequency Supply 100kVA 460V/50Hz to 600V/2000Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-600v-2000hz-100kva-5859.html)
+  - Military-grade Variable Frequency Supply (Data Center UPS Testing). Input 460V/50Hz, output 600V/2000Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Transformer Test Power Supply 30kVA 240V/50Hz to 400V/2000Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-400v-2000hz-30kva-5860.html)
+  - Transformer Test Power Supply (Welding Machine Power Supply Testing). Input 240V/50Hz, output 400V/2000Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Variable Frequency Power System 45kVA 240V/0Hz to 240V/2000Hz](https://power.sdkjdq.com/EN/product/product-240v-0hz-2000hz-240v-45kva-5861.html)
+  - Variable Frequency Power System (Medical Equipment Dedicated Supply). Input 240V/0Hz, output 240V/2000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Rack-mounted Variable Frequency Supply 300kVA 120V/60Hz to 220V/1000Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-220v-1000hz-300kva-5862.html)
+  - Rack-mounted Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 120V/60Hz, output 220V/1000Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Modular Variable Frequency Supply 1kVA 3300V/50Hz to 127V/500Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-127v-500hz-1kva-5863.html)
+  - Modular Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 3300V/50Hz, output 127V/500Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Military-grade Variable Frequency Supply 500kVA 200V/60Hz to 240V/60Hz](https://power.sdkjdq.com/EN/product/product-200v-60hz-240v-60hz-500kva-5864.html)
+  - Military-grade Variable Frequency Supply (University Laboratory Research Supply). Input 200V/60Hz, output 240V/60Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Variable Frequency Power Cabinet 10kVA 690V/50Hz to 240V/400Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-240v-400hz-10kva-5865.html)
+  - Variable Frequency Power Cabinet (Home Appliance Export Inspection Line). Input 690V/50Hz, output 240V/400Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Frequency-Voltage Conversion Unit 150kVA 480V/50Hz to 600V/1000Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-600v-1000hz-150kva-5866.html)
+  - Frequency-Voltage Conversion Unit (Factory Expansion Supporting Supply in Southeast Asia). Input 480V/50Hz, output 600V/1000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Rack-mounted Variable Frequency Supply 60kVA 480V/50Hz to 690V/50Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-690v-50hz-60kva-5867.html)
+  - Rack-mounted Variable Frequency Supply (Motor Factory Test Bench). Input 480V/50Hz, output 690V/50Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Three-phase Variable Frequency Supply 80kVA 230V/0Hz to 400V/2000Hz](https://power.sdkjdq.com/EN/product/product-230v-0hz-2000hz-400v-80kva-5868.html)
+  - Three-phase Variable Frequency Supply (Shipyard Shore Power & Marine Equipment Supply). Input 230V/0Hz, output 400V/2000Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Intelligent Programmable Variable Frequency Supply 800kVA 400V/50Hz to 440V/2000Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-440v-2000hz-800kva-5869.html)
+  - Intelligent Programmable Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 400V/50Hz, output 440V/2000Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Military-grade Variable Frequency Supply 150kVA 690V/60Hz to 230V/400Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-230v-400hz-150kva-5870.html)
+  - Military-grade Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 690V/60Hz, output 230V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Motor-testing Variable Frequency Supply 200kVA 240V/50Hz to 220V/100Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-220v-100hz-200kva-5871.html)
+  - Motor-testing Variable Frequency Supply (Semiconductor Equipment Supply). Input 240V/50Hz, output 220V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Intelligent Programmable Variable Frequency Supply 800kVA 220V/50Hz to 240V/400Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-240v-400hz-800kva-5872.html)
+  - Intelligent Programmable Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 220V/50Hz, output 240V/400Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Motor-testing Variable Frequency Supply 500kVA 208V/50Hz to 460V/100Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-460v-100hz-500kva-5873.html)
+  - Motor-testing Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 208V/50Hz, output 460V/100Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Aviation Ground Power Supply 500kVA 240V/50Hz to 240V/100Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-240v-100hz-500kva-5874.html)
+  - Aviation Ground Power Supply (Imported Machine Tool Supporting Supply). Input 240V/50Hz, output 240V/100Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Military-grade Variable Frequency Supply 2000kVA 200V/400Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-200v-400hz-440v-60hz-2000kva-5875.html)
+  - Military-grade Variable Frequency Supply (Water Pump Unit Testing). Input 200V/400Hz, output 440V/60Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Industrial Variable Frequency Supply 30kVA 440V/50Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-220v-50hz-30kva-5876.html)
+  - Industrial Variable Frequency Supply (Charger Factory Inspection). Input 440V/50Hz, output 220V/50Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Military-grade Variable Frequency Supply 500kVA 3300V/50Hz to 127V/0Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-2000hz-500kva-5877.html)
+  - Military-grade Variable Frequency Supply (University Laboratory Research Supply). Input 3300V/50Hz, output 127V/0Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Aviation Ground Power Supply 500kVA 110V/60Hz to 400V/1000Hz](https://power.sdkjdq.com/EN/product/product-110v-60hz-400v-1000hz-500kva-5878.html)
+  - Aviation Ground Power Supply (Wind Power Converter Test Platform). Input 110V/60Hz, output 400V/1000Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Shore Power Variable Frequency Supply 150kVA 220V/50Hz to 415V/50Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-415v-50hz-150kva-5879.html)
+  - Shore Power Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 220V/50Hz, output 415V/50Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Intelligent Programmable Variable Frequency Supply 1250kVA 460V/60Hz to 110V/400Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-110v-400hz-1250kva-5880.html)
+  - Intelligent Programmable Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 460V/60Hz, output 110V/400Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [High-frequency Variable Frequency Supply 100kVA 208V/0Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-208v-0hz-2000hz-127v-100kva-5881.html)
+  - High-frequency Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 208V/0Hz, output 127V/2000Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Frequency Transformer 80kVA 440V/400Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-440v-400hz-575v-50hz-80kva-5882.html)
+  - Frequency Transformer (Foreign Trade Sample Demo Supply). Input 440V/400Hz, output 575V/50Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Frequency Transformer 2kVA 208V/50Hz to 575V/200Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-575v-200hz-2kva-5883.html)
+  - Frequency Transformer (Wind Power Converter Test Platform). Input 208V/50Hz, output 575V/200Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Aviation Ground Power Supply 5kVA 120V/60Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-480v-400hz-5kva-5884.html)
+  - Aviation Ground Power Supply (Home Appliance Export Inspection Line). Input 120V/60Hz, output 480V/400Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Single-phase Variable Frequency Supply 1000kVA 120V/60Hz to 127V/1000Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-127v-1000hz-1000kva-5885.html)
+  - Single-phase Variable Frequency Supply (Semiconductor Equipment Supply). Input 120V/60Hz, output 127V/1000Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Variable Frequency Power Box 15kVA 460V/50Hz to 480V/0Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-2000hz-15kva-5886.html)
+  - Variable Frequency Power Box (Charger Factory Inspection). Input 460V/50Hz, output 480V/0Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Industrial Variable Frequency Supply 2000kVA 380V/50Hz to 575V/60Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-575v-60hz-2000kva-5887.html)
+  - Industrial Variable Frequency Supply (Medical Equipment Dedicated Supply). Input 380V/50Hz, output 575V/60Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Three-phase Variable Frequency Supply 1kVA 220V/0Hz to 690V/2000Hz](https://power.sdkjdq.com/EN/product/product-220v-0hz-2000hz-690v-1kva-5888.html)
+  - Three-phase Variable Frequency Supply (University Laboratory Research Supply). Input 220V/0Hz, output 690V/2000Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Aviation Ground Power Supply 1250kVA 208V/50Hz to 230V/60Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-230v-60hz-1250kva-5889.html)
+  - Aviation Ground Power Supply (University Laboratory Research Supply). Input 208V/50Hz, output 230V/60Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Military-grade Variable Frequency Supply 400kVA 440V/400Hz to 600V/50Hz](https://power.sdkjdq.com/EN/product/product-440v-400hz-600v-50hz-400kva-5890.html)
+  - Military-grade Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 440V/400Hz, output 600V/50Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [High-frequency Variable Frequency Supply 6kVA 480V/50Hz to 220V/500Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-220v-500hz-6kva-5891.html)
+  - High-frequency Variable Frequency Supply (Wind Power Converter Test Platform). Input 480V/50Hz, output 220V/500Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Variable Frequency Power Supply 630kVA 120V/60Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-380v-1000hz-630kva-5892.html)
+  - Variable Frequency Power Supply (PV Inverter Grid-connection Testing). Input 120V/60Hz, output 380V/1000Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Frequency Transformer 1250kVA 480V/50Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-220v-50hz-1250kva-5893.html)
+  - Frequency Transformer (Export-to-US Equipment Testing Supply). Input 480V/50Hz, output 220V/50Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Intelligent Programmable Variable Frequency Supply 10kVA 380V/400Hz to 127V/60Hz](https://power.sdkjdq.com/EN/product/product-380v-400hz-127v-60hz-10kva-5894.html)
+  - Intelligent Programmable Variable Frequency Supply (University Laboratory Research Supply). Input 380V/400Hz, output 127V/60Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Motor-testing Variable Frequency Supply 60kVA 415V/400Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-415v-400hz-440v-60hz-60kva-5895.html)
+  - Motor-testing Variable Frequency Supply (Water Pump Unit Testing). Input 415V/400Hz, output 440V/60Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Variable Frequency Power Box 200kVA 3300V/50Hz to 380V/100Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-380v-100hz-200kva-5896.html)
+  - Variable Frequency Power Box (Semiconductor Equipment Supply). Input 3300V/50Hz, output 380V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Military-grade Variable Frequency Supply 250kVA 400V/50Hz to 380V/200Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-380v-200hz-250kva-5897.html)
+  - Military-grade Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 400V/50Hz, output 380V/200Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Three-phase Variable Frequency Supply 1500kVA 120V/60Hz to 220V/1000Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-220v-1000hz-1500kva-5898.html)
+  - Three-phase Variable Frequency Supply (University Laboratory Research Supply). Input 120V/60Hz, output 220V/1000Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Military-grade Variable Frequency Supply 80kVA 220V/60Hz to 690V/60Hz](https://power.sdkjdq.com/EN/product/product-220v-60hz-690v-60hz-80kva-5899.html)
+  - Military-grade Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 220V/60Hz, output 690V/60Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [High-power Variable Frequency Supply 15kVA 3300V/50Hz to 600V/100Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-600v-100hz-15kva-5900.html)
+  - High-power Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 3300V/50Hz, output 600V/100Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Frequency & Voltage Adjustable Supply 630kVA 240V/60Hz to 240V/400Hz](https://power.sdkjdq.com/EN/product/product-240v-60hz-240v-400hz-630kva-5901.html)
+  - Frequency & Voltage Adjustable Supply (Rail Transit Auxiliary Power Supply). Input 240V/60Hz, output 240V/400Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Variable Frequency Power Cabinet 10kVA 415V/400Hz to 230V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-400hz-230v-50hz-10kva-5902.html)
+  - Variable Frequency Power Cabinet (Production Line Supporting Supply for Export to Mexico). Input 415V/400Hz, output 230V/50Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Intelligent Programmable Variable Frequency Supply 150kVA 3300V/0Hz to 208V/2000Hz](https://power.sdkjdq.com/EN/product/product-3300v-0hz-2000hz-208v-150kva-5903.html)
+  - Intelligent Programmable Variable Frequency Supply (Semiconductor Equipment Supply). Input 3300V/0Hz, output 208V/2000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Variable Frequency Power Box 1000kVA 220V/50Hz to 127V/200Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-127v-200hz-1000kva-5904.html)
+  - Variable Frequency Power Box (Water Pump Unit Testing). Input 220V/50Hz, output 127V/200Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Variable Frequency Power Cabinet 200kVA 690V/50Hz to 440V/0Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-1000hz-200kva-5905.html)
+  - Variable Frequency Power Cabinet (Foreign Trade Sample Demo Supply). Input 690V/50Hz, output 440V/0Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Intelligent Programmable Variable Frequency Supply 800kVA 480V/400Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-480v-400hz-440v-60hz-800kva-5906.html)
+  - Intelligent Programmable Variable Frequency Supply (Semiconductor Equipment Supply). Input 480V/400Hz, output 440V/60Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Single-phase Variable Frequency Supply 100kVA 440V/60Hz to 110V/50Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-110v-50hz-100kva-5907.html)
+  - Single-phase Variable Frequency Supply (Welding Machine Power Supply Testing). Input 440V/60Hz, output 110V/50Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Constant Frequency & Voltage Power Supply 400kVA 415V/60Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-220v-50hz-400kva-5908.html)
+  - Constant Frequency & Voltage Power Supply (Oil Drilling Platform Supply). Input 415V/60Hz, output 220V/50Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Variable Frequency Power Box 2kVA 600V/50Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-380v-1000hz-2kva-5909.html)
+  - Variable Frequency Power Box (Semiconductor Equipment Supply). Input 600V/50Hz, output 380V/1000Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Frequency & Voltage Adjustable Supply 160kVA 220V/50Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-127v-2000hz-160kva-5910.html)
+  - Frequency & Voltage Adjustable Supply (Whole-line Supporting Supply for Overseas Factories). Input 220V/50Hz, output 127V/2000Hz, capacity 160kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Programmable AC Power Supply 6kVA 380V/400Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-380v-400hz-575v-50hz-6kva-5911.html)
+  - Programmable AC Power Supply (Home Appliance Export Inspection Line). Input 380V/400Hz, output 575V/50Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Three-phase Variable Frequency Supply 400kVA 220V/50Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-600v-60hz-400kva-5912.html)
+  - Three-phase Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 220V/50Hz, output 600V/60Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Single-phase Variable Frequency Supply 2000kVA 3300V/60Hz to 440V/1000Hz](https://power.sdkjdq.com/EN/product/product-3300v-60hz-440v-1000hz-2000kva-5913.html)
+  - Single-phase Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 3300V/60Hz, output 440V/1000Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Frequency Transformer 50kVA 400V/50Hz to 600V/500Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-600v-500hz-50kva-5914.html)
+  - Frequency Transformer (Production Line Aging & Endurance Testing). Input 400V/50Hz, output 600V/500Hz, capacity 50kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Rack-mounted Variable Frequency Supply 5kVA 460V/60Hz to 480V/1000Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-480v-1000hz-5kva-5915.html)
+  - Rack-mounted Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 460V/60Hz, output 480V/1000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Box 20kVA 230V/50Hz to 600V/2000Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-600v-2000hz-20kva-5916.html)
+  - Variable Frequency Power Box (Motor Factory Test Bench). Input 230V/50Hz, output 600V/2000Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Constant Frequency & Voltage Power Supply 60kVA 200V/50Hz to 440V/2000Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-440v-2000hz-60kva-5917.html)
+  - Constant Frequency & Voltage Power Supply (CNC Machining Center Supporting Supply). Input 200V/50Hz, output 440V/2000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Three-phase Variable Frequency Supply 5kVA 400V/50Hz to 480V/1000Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-480v-1000hz-5kva-5918.html)
+  - Three-phase Variable Frequency Supply (Whole-line Supporting Supply for Overseas Factories). Input 400V/50Hz, output 480V/1000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Frequency & Voltage Adjustable Supply 800kVA 400V/50Hz to 110V/400Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-110v-400hz-800kva-5919.html)
+  - Frequency & Voltage Adjustable Supply (Compressor Test Bench). Input 400V/50Hz, output 110V/400Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Rack-mounted Variable Frequency Supply 30kVA 690V/50Hz to 220V/400Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-220v-400hz-30kva-5920.html)
+  - Rack-mounted Variable Frequency Supply (Welding Machine Power Supply Testing). Input 690V/50Hz, output 220V/400Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [High-frequency Variable Frequency Supply 30kVA 460V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-415v-2000hz-30kva-5921.html)
+  - High-frequency Variable Frequency Supply (Whole-line Supporting Supply for Overseas Factories). Input 460V/50Hz, output 415V/2000Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Programmable AC Power Supply 10kVA 230V/60Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-230v-60hz-480v-400hz-10kva-5922.html)
+  - Programmable AC Power Supply (Export-to-US Equipment Testing Supply). Input 230V/60Hz, output 480V/400Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Military-grade Variable Frequency Supply 630kVA 120V/60Hz to 110V/50Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-110v-50hz-630kva-5923.html)
+  - Military-grade Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 120V/60Hz, output 110V/50Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Rack-mounted Variable Frequency Supply 1000kVA 200V/60Hz to 240V/400Hz](https://power.sdkjdq.com/EN/product/product-200v-60hz-240v-400hz-1000kva-5924.html)
+  - Rack-mounted Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 200V/60Hz, output 240V/400Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Shore Power Variable Frequency Supply 45kVA 3300V/50Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-127v-400hz-45kva-5925.html)
+  - Shore Power Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 3300V/50Hz, output 127V/400Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [AC Constant Current Source 630kVA 480V/50Hz to 690V/60Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-690v-60hz-630kva-5926.html)
+  - AC Constant Current Source (Shipyard Shore Power & Marine Equipment Supply). Input 480V/50Hz, output 690V/60Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Shore Power Variable Frequency Supply 1250kVA 3300V/50Hz to 400V/200Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-400v-200hz-1250kva-5927.html)
+  - Shore Power Variable Frequency Supply (Water Pump Unit Testing). Input 3300V/50Hz, output 400V/200Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Rack-mounted Variable Frequency Supply 3kVA 208V/60Hz to 220V/60Hz](https://power.sdkjdq.com/EN/product/product-208v-60hz-220v-60hz-3kva-5928.html)
+  - Rack-mounted Variable Frequency Supply (Motor Factory Test Bench). Input 208V/60Hz, output 220V/60Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Frequency & Voltage Adjustable Supply 150kVA 600V/60Hz to 440V/50Hz](https://power.sdkjdq.com/EN/product/product-600v-60hz-440v-50hz-150kva-5929.html)
+  - Frequency & Voltage Adjustable Supply (University Laboratory Research Supply). Input 600V/60Hz, output 440V/50Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Aviation Ground Power Supply 1250kVA 415V/60Hz to 400V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-400v-50hz-1250kva-5930.html)
+  - Aviation Ground Power Supply (Military Equipment Supporting Supply). Input 415V/60Hz, output 400V/50Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Modular Variable Frequency Supply 200kVA 120V/50Hz to 690V/1000Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-690v-1000hz-200kva-5931.html)
+  - Modular Variable Frequency Supply (Welding Machine Power Supply Testing). Input 120V/50Hz, output 690V/1000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Shore Power Variable Frequency Supply 45kVA 230V/50Hz to 200V/500Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-200v-500hz-45kva-5932.html)
+  - Shore Power Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 230V/50Hz, output 200V/500Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Industrial Variable Frequency Supply 3kVA 230V/50Hz to 380V/60Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-380v-60hz-3kva-5933.html)
+  - Industrial Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 230V/50Hz, output 380V/60Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Motor-testing Variable Frequency Supply 2kVA 415V/50Hz to 200V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-200v-50hz-2kva-5934.html)
+  - Motor-testing Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 415V/50Hz, output 200V/50Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Constant Frequency & Voltage Power Supply 300kVA 208V/60Hz to 240V/1000Hz](https://power.sdkjdq.com/EN/product/product-208v-60hz-240v-1000hz-300kva-5935.html)
+  - Constant Frequency & Voltage Power Supply (Imported Machine Tool Supporting Supply). Input 208V/60Hz, output 240V/1000Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Modular Variable Frequency Supply 150kVA 240V/60Hz to 220V/1000Hz](https://power.sdkjdq.com/EN/product/product-240v-60hz-220v-1000hz-150kva-5936.html)
+  - Modular Variable Frequency Supply (Military Equipment Supporting Supply). Input 240V/60Hz, output 220V/1000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Single-phase Variable Frequency Supply 6kVA 415V/50Hz to 460V/200Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-460v-200hz-6kva-5937.html)
+  - Single-phase Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 415V/50Hz, output 460V/200Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [High-power Variable Frequency Supply 1kVA 415V/60Hz to 200V/1000Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-200v-1000hz-1kva-5938.html)
+  - High-power Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 415V/60Hz, output 200V/1000Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Shore Power Variable Frequency Supply 1250kVA 230V/60Hz to 220V/400Hz](https://power.sdkjdq.com/EN/product/product-230v-60hz-220v-400hz-1250kva-5939.html)
+  - Shore Power Variable Frequency Supply (Wind Power Converter Test Platform). Input 230V/60Hz, output 220V/400Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Frequency Transformer 3kVA 220V/50Hz to 110V/60Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-110v-60hz-3kva-5940.html)
+  - Frequency Transformer (Military Equipment Supporting Supply). Input 220V/50Hz, output 110V/60Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Variable Frequency Power Cabinet 400kVA 460V/60Hz to 690V/60Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-690v-60hz-400kva-5941.html)
+  - Variable Frequency Power Cabinet (Water Pump Unit Testing). Input 460V/60Hz, output 690V/60Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Three-phase Variable Frequency Supply 1250kVA 3300V/50Hz to 110V/60Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-110v-60hz-1250kva-5942.html)
+  - Three-phase Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 3300V/50Hz, output 110V/60Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Intelligent Programmable Variable Frequency Supply 80kVA 208V/50Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-127v-2000hz-80kva-5943.html)
+  - Intelligent Programmable Variable Frequency Supply (Shipyard Shore Power & Marine Equipment Supply). Input 208V/50Hz, output 127V/2000Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Frequency-Voltage Conversion Unit 1kVA 440V/60Hz to 110V/400Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-110v-400hz-1kva-5944.html)
+  - Frequency-Voltage Conversion Unit (Power Tool Test Bench). Input 440V/60Hz, output 110V/400Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Variable Frequency Power Box 80kVA 400V/50Hz to 220V/0Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-400hz-80kva-5945.html)
+  - Variable Frequency Power Box (Home Appliance Export Inspection Line). Input 400V/50Hz, output 220V/0Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Laboratory Variable Frequency Supply 10kVA 380V/50Hz to 230V/100Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-230v-100hz-10kva-5946.html)
+  - Laboratory Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 380V/50Hz, output 230V/100Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Single-phase Variable Frequency Supply 3kVA 380V/50Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-208v-50hz-3kva-5947.html)
+  - Single-phase Variable Frequency Supply (Medical Equipment Dedicated Supply). Input 380V/50Hz, output 208V/50Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Intelligent Programmable Variable Frequency Supply 5kVA 415V/60Hz to 120V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-120v-50hz-5kva-5948.html)
+  - Intelligent Programmable Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 415V/60Hz, output 120V/50Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Constant Frequency & Voltage Power Supply 200kVA 110V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-415v-2000hz-200kva-5949.html)
+  - Constant Frequency & Voltage Power Supply (Rail Transit Auxiliary Power Supply). Input 110V/50Hz, output 415V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Motor-testing Variable Frequency Supply 400kVA 380V/50Hz to 415V/60Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-415v-60hz-400kva-5950.html)
+  - Motor-testing Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 380V/50Hz, output 415V/60Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Variable Frequency Power Cabinet 500kVA 120V/50Hz to 460V/0Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-1000hz-500kva-5951.html)
+  - Variable Frequency Power Cabinet (Power Tool Test Bench). Input 120V/50Hz, output 460V/0Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Variable Frequency Power Cabinet 15kVA 460V/50Hz to 480V/50Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-480v-50hz-15kva-5952.html)
+  - Variable Frequency Power Cabinet (Home Appliance Export Inspection Line). Input 460V/50Hz, output 480V/50Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Intelligent Programmable Variable Frequency Supply 45kVA 120V/50Hz to 600V/100Hz](https://power.sdkjdq.com/EN/product/product-120v-50hz-600v-100hz-45kva-5953.html)
+  - Intelligent Programmable Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 120V/50Hz, output 600V/100Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Single-phase Variable Frequency Supply 300kVA 415V/50Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-400v-400hz-300kva-5954.html)
+  - Single-phase Variable Frequency Supply (Oil Drilling Platform Supply). Input 415V/50Hz, output 400V/400Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Shore Power Variable Frequency Supply 630kVA 208V/50Hz to 440V/1000Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-440v-1000hz-630kva-5955.html)
+  - Shore Power Variable Frequency Supply (Compressor Test Bench). Input 208V/50Hz, output 440V/1000Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Intelligent Programmable Variable Frequency Supply 80kVA 230V/0Hz to 440V/2000Hz](https://power.sdkjdq.com/EN/product/product-230v-0hz-2000hz-440v-80kva-5956.html)
+  - Intelligent Programmable Variable Frequency Supply (Oil Drilling Platform Supply). Input 230V/0Hz, output 440V/2000Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Motor-testing Variable Frequency Supply 250kVA 690V/400Hz to 400V/60Hz](https://power.sdkjdq.com/EN/product/product-690v-400hz-400v-60hz-250kva-5957.html)
+  - Motor-testing Variable Frequency Supply (Data Center UPS Testing). Input 690V/400Hz, output 400V/60Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Industrial Variable Frequency Supply 50kVA 200V/50Hz to 415V/400Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-415v-400hz-50kva-5958.html)
+  - Industrial Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 200V/50Hz, output 415V/400Hz, capacity 50kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Shore Power Variable Frequency Supply 1kVA 110V/400Hz to 480V/50Hz](https://power.sdkjdq.com/EN/product/product-110v-400hz-480v-50hz-1kva-5959.html)
+  - Shore Power Variable Frequency Supply (Semiconductor Equipment Supply). Input 110V/400Hz, output 480V/50Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Intelligent Programmable Variable Frequency Supply 630kVA 230V/50Hz to 200V/2000Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-200v-2000hz-630kva-5960.html)
+  - Intelligent Programmable Variable Frequency Supply (University Laboratory Research Supply). Input 230V/50Hz, output 200V/2000Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Variable Frequency Power Box 250kVA 200V/50Hz to 240V/50Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-240v-50hz-250kva-5961.html)
+  - Variable Frequency Power Box (Saudi Arabia Export Project Supply). Input 200V/50Hz, output 240V/50Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Frequency Transformer 6kVA 208V/50Hz to 460V/0Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-400hz-6kva-5962.html)
+  - Frequency Transformer (Rail Transit Auxiliary Power Supply). Input 208V/50Hz, output 460V/0Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Shore Power Variable Frequency Supply 200kVA 3300V/50Hz to 110V/100Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-110v-100hz-200kva-5963.html)
+  - Shore Power Variable Frequency Supply (Water Pump Unit Testing). Input 3300V/50Hz, output 110V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [AC Constant Current Source 45kVA 240V/50Hz to 120V/50Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-120v-50hz-45kva-5964.html)
+  - AC Constant Current Source (Production Line Supporting Supply for Export to Mexico). Input 240V/50Hz, output 120V/50Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Frequency Transformer 250kVA 208V/50Hz to 240V/1000Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-240v-1000hz-250kva-5965.html)
+  - Frequency Transformer (University Laboratory Research Supply). Input 208V/50Hz, output 240V/1000Hz, capacity 250kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Motor-testing Variable Frequency Supply 80kVA 600V/50Hz to 110V/500Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-110v-500hz-80kva-5966.html)
+  - Motor-testing Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 600V/50Hz, output 110V/500Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Single-phase Variable Frequency Supply 100kVA 3300V/50Hz to 440V/0Hz](https://power.sdkjdq.com/EN/product/product-3300v-50hz-2000hz-100kva-5967.html)
+  - Single-phase Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 3300V/50Hz, output 440V/0Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Shore Power Variable Frequency Supply 6kVA 110V/400Hz to 460V/60Hz](https://power.sdkjdq.com/EN/product/product-110v-400hz-460v-60hz-6kva-5968.html)
+  - Shore Power Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 110V/400Hz, output 460V/60Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Intelligent Programmable Variable Frequency Supply 80kVA 690V/60Hz to 400V/1000Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-400v-1000hz-80kva-5969.html)
+  - Intelligent Programmable Variable Frequency Supply (Motor Factory Test Bench). Input 690V/60Hz, output 400V/1000Hz, capacity 80kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [High-frequency Variable Frequency Supply 20kVA 200V/60Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-200v-60hz-208v-50hz-20kva-5970.html)
+  - High-frequency Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 200V/60Hz, output 208V/50Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Laboratory Variable Frequency Supply 630kVA 440V/50Hz to 127V/100Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-127v-100hz-630kva-5971.html)
+  - Laboratory Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 440V/50Hz, output 127V/100Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Box 6kVA 120V/60Hz to 400V/60Hz](https://power.sdkjdq.com/EN/product/product-120v-60hz-400v-60hz-6kva-5972.html)
+  - Variable Frequency Power Box (Oil Drilling Platform Supply). Input 120V/60Hz, output 400V/60Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Laboratory Variable Frequency Supply 300kVA 220V/400Hz to 120V/60Hz](https://power.sdkjdq.com/EN/product/product-220v-400hz-120v-60hz-300kva-5973.html)
+  - Laboratory Variable Frequency Supply (Compressor Test Bench). Input 220V/400Hz, output 120V/60Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [AC Constant Current Source 45kVA 230V/50Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-400v-400hz-45kva-5974.html)
+  - AC Constant Current Source (Saudi Arabia Export Project Supply). Input 230V/50Hz, output 400V/400Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [High-power Variable Frequency Supply 20kVA 240V/50Hz to 230V/0Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-400hz-20kva-5975.html)
+  - High-power Variable Frequency Supply (University Laboratory Research Supply). Input 240V/50Hz, output 230V/0Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Intelligent Programmable Variable Frequency Supply 630kVA 380V/50Hz to 440V/400Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-440v-400hz-630kva-5976.html)
+  - Intelligent Programmable Variable Frequency Supply (Motor Factory Test Bench). Input 380V/50Hz, output 440V/400Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Military-grade Variable Frequency Supply 30kVA 208V/50Hz to 127V/100Hz](https://power.sdkjdq.com/EN/product/product-208v-50hz-127v-100hz-30kva-5977.html)
+  - Military-grade Variable Frequency Supply (University Laboratory Research Supply). Input 208V/50Hz, output 127V/100Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Variable Frequency Power Supply 500kVA 380V/400Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-380v-400hz-208v-50hz-500kva-5978.html)
+  - Variable Frequency Power Supply (Medical Equipment Dedicated Supply). Input 380V/400Hz, output 208V/50Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Aviation Ground Power Supply 300kVA 480V/400Hz to 480V/60Hz](https://power.sdkjdq.com/EN/product/product-480v-400hz-480v-60hz-300kva-5979.html)
+  - Aviation Ground Power Supply (Medical Equipment Dedicated Supply). Input 480V/400Hz, output 480V/60Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Variable Frequency Power Supply 100kVA 400V/50Hz to 200V/50Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-200v-50hz-100kva-5980.html)
+  - Variable Frequency Power Supply (Transformer No-load & Short-circuit Testing). Input 400V/50Hz, output 200V/50Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Frequency-Voltage Conversion Unit 5kVA 3300V/60Hz to 460V/50Hz](https://power.sdkjdq.com/EN/product/product-3300v-60hz-460v-50hz-5kva-5981.html)
+  - Frequency-Voltage Conversion Unit (University Laboratory Research Supply). Input 3300V/60Hz, output 460V/50Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Constant Frequency & Voltage Power Supply 6kVA 400V/400Hz to 220V/60Hz](https://power.sdkjdq.com/EN/product/product-400v-400hz-220v-60hz-6kva-5982.html)
+  - Constant Frequency & Voltage Power Supply (Medical Equipment Dedicated Supply). Input 400V/400Hz, output 220V/60Hz, capacity 6kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Motor-testing Variable Frequency Supply 50kVA 400V/50Hz to 690V/0Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-1000hz-50kva-5983.html)
+  - Motor-testing Variable Frequency Supply (Compressor Test Bench). Input 400V/50Hz, output 690V/0Hz, capacity 50kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Laboratory Variable Frequency Supply 400kVA 400V/50Hz to 690V/1000Hz](https://power.sdkjdq.com/EN/product/product-400v-50hz-690v-1000hz-400kva-5984.html)
+  - Laboratory Variable Frequency Supply (Oil Drilling Platform Supply). Input 400V/50Hz, output 690V/1000Hz, capacity 400kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Military-grade Variable Frequency Supply 2000kVA 460V/50Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-600v-60hz-2000kva-5985.html)
+  - Military-grade Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 460V/50Hz, output 600V/60Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Frequency-Voltage Conversion Unit 300kVA 440V/50Hz to 208V/500Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-208v-500hz-300kva-5986.html)
+  - Frequency-Voltage Conversion Unit (Semiconductor Equipment Supply). Input 440V/50Hz, output 208V/500Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Military-grade Variable Frequency Supply 630kVA 460V/50Hz to 460V/200Hz](https://power.sdkjdq.com/EN/product/product-460v-50hz-460v-200hz-630kva-5987.html)
+  - Military-grade Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 460V/50Hz, output 460V/200Hz, capacity 630kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Variable Frequency Power Supply 15kVA 600V/60Hz to 415V/1000Hz](https://power.sdkjdq.com/EN/product/product-600v-60hz-415v-1000hz-15kva-5988.html)
+  - Variable Frequency Power Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 600V/60Hz, output 415V/1000Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Programmable AC Power Supply 45kVA 400V/400Hz to 415V/60Hz](https://power.sdkjdq.com/EN/product/product-400v-400hz-415v-60hz-45kva-5989.html)
+  - Programmable AC Power Supply (Export-to-US Equipment Testing Supply). Input 400V/400Hz, output 415V/60Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Shore Power Variable Frequency Supply 2kVA 220V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-220v-50hz-415v-2000hz-2kva-5990.html)
+  - Shore Power Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 220V/50Hz, output 415V/2000Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [High-frequency Variable Frequency Supply 1250kVA 415V/50Hz to 600V/500Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-600v-500hz-1250kva-5991.html)
+  - High-frequency Variable Frequency Supply (Power Tool Test Bench). Input 415V/50Hz, output 600V/500Hz, capacity 1250kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Variable Frequency Power System 30kVA 600V/50Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-480v-400hz-30kva-5992.html)
+  - Variable Frequency Power System (Home Appliance Export Inspection Line). Input 600V/50Hz, output 480V/400Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Variable Frequency Power Supply 3kVA 690V/50Hz to 230V/100Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-230v-100hz-3kva-5993.html)
+  - Variable Frequency Power Supply (University Laboratory Research Supply). Input 690V/50Hz, output 230V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Aviation Ground Power Supply 10kVA 480V/60Hz to 415V/50Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-415v-50hz-10kva-5994.html)
+  - Aviation Ground Power Supply (Power Tool Test Bench). Input 480V/60Hz, output 415V/50Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Transformer Test Power Supply 500kVA 230V/400Hz to 220V/60Hz](https://power.sdkjdq.com/EN/product/product-230v-400hz-220v-60hz-500kva-5995.html)
+  - Transformer Test Power Supply (Aviation Maintenance Ground Power Supply). Input 230V/400Hz, output 220V/60Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Frequency-Voltage Conversion Unit 100kVA 200V/50Hz to 200V/60Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-200v-60hz-100kva-5996.html)
+  - Frequency-Voltage Conversion Unit (Oil Drilling Platform Supply). Input 200V/50Hz, output 200V/60Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Rack-mounted Variable Frequency Supply 150kVA 415V/60Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-400v-400hz-150kva-5997.html)
+  - Rack-mounted Variable Frequency Supply (University Laboratory Research Supply). Input 415V/60Hz, output 400V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [AC Constant Current Source 800kVA 415V/60Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-600v-60hz-800kva-5998.html)
+  - AC Constant Current Source (Rail Transit Auxiliary Power Supply). Input 415V/60Hz, output 600V/60Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Aviation Ground Power Supply 10kVA 600V/60Hz to 127V/50Hz](https://power.sdkjdq.com/EN/product/product-600v-60hz-127v-50hz-10kva-5999.html)
+  - Aviation Ground Power Supply (Rail Transit Auxiliary Power Supply). Input 600V/60Hz, output 127V/50Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Single-phase Variable Frequency Supply 800kVA 200V/60Hz to 230V/1000Hz](https://power.sdkjdq.com/EN/product/product-200v-60hz-230v-1000hz-800kva-6000.html)
+  - Single-phase Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 200V/60Hz, output 230V/1000Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+
+## News

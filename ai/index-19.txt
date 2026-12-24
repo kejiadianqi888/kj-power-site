@@ -1,0 +1,757 @@
+# AI Index 19/80
+
+> 山东科嘉电气有限公司专业研发生产变频电源、变频变压器、频率电压转换器、50Hz/60Hz 电压频率转换设备及 DC-DC 直流变换器，支持非标定制，产品广泛出口海外，为进出口设备测试、实验室供电与工业现场提供稳定可靠的电源变换解决方案。
+
+## Products
+- [110V/50Hz 转240V/100Hz 60kVA 军品级变频电源 出口墨西哥产线配套支持非标定制](https://power.sdkjdq.com/product/product-110v-50hz-240v-100hz-60kva-4501.html)
+  - 110V/50Hz 转240V/100Hz 60kVA 军品级变频电源 出口墨西哥产线配套支持非标定制，适用于出口墨西哥产线配套；输入 110V/50Hz，输出 240V/100Hz，容量 60kVA，支持非标定制，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [380V/400Hz 转220V/60Hz 1kVA 变频电源 数据中心UPS测试可提供选型方案](https://power.sdkjdq.com/product/product-380v-400hz-220v-60hz-1kva-4502.html)
+  - 380V/400Hz 转220V/60Hz 1kVA 变频电源 数据中心UPS测试可提供选型方案，适用于数据中心UPS测试；输入 380V/400Hz，输出 220V/60Hz，容量 1kVA，可提供选型方案，支持非标定制。
+  - Application: 数据中心UPS测试
+- [440V/50Hz 输出0-400Hz连续可调 500kVA 变频电源系统 医疗设备专用供电厂家直销](https://power.sdkjdq.com/product/product-440v-50hz-400hz-500kva-4503.html)
+  - 440V/50Hz 输出0-400Hz连续可调 500kVA 变频电源系统 医疗设备专用供电厂家直销，适用于医疗设备专用供电；输入 440V/50Hz，输出 440V/0Hz，容量 500kVA，厂家直销，支持非标定制。
+  - Application: 医疗设备专用供电
+- [山东科嘉电气200V/60Hz 转600V/50Hz 300kVA 三相变频电源 生产线老化测试可提供选型方案](https://power.sdkjdq.com/product/product-200v-60hz-600v-50hz-300kva-4504.html)
+  - 山东科嘉电气200V/60Hz 转600V/50Hz 300kVA 三相变频电源 生产线老化测试可提供选型方案，适用于生产线老化测试；输入 200V/60Hz，输出 600V/50Hz，容量 300kVA，可提供选型方案，支持非标定制。
+  - Application: 生产线老化测试
+- [415V/50Hz 转120V/1000Hz 200kVA 电机测试专用变频电源 医疗设备专用供电支持非标定制](https://power.sdkjdq.com/product/product-415v-50hz-120v-1000hz-200kva-4505.html)
+  - 415V/50Hz 转120V/1000Hz 200kVA 电机测试专用变频电源 医疗设备专用供电支持非标定制，适用于医疗设备专用供电；输入 415V/50Hz，输出 120V/1000Hz，容量 200kVA，支持非标定制，支持非标定制。
+  - Application: 医疗设备专用供电
+- [240V/50Hz 转380V/2000Hz 800kVA 频率电压转换装置 CNC加工中心配套支持非标定制](https://power.sdkjdq.com/product/product-240v-50hz-380v-2000hz-800kva-4506.html)
+  - 240V/50Hz 转380V/2000Hz 800kVA 频率电压转换装置 CNC加工中心配套支持非标定制，适用于CNC加工中心配套；输入 240V/50Hz，输出 380V/2000Hz，容量 800kVA，支持非标定制，支持非标定制。
+  - Application: CNC加工中心配套
+- [400V/50Hz 转220V/2000Hz 1500kVA 稳频稳压电源 航空维修地面电源工程配套方案](https://power.sdkjdq.com/product/product-400v-50hz-220v-2000hz-1500kva-4507.html)
+  - 400V/50Hz 转220V/2000Hz 1500kVA 稳频稳压电源 航空维修地面电源工程配套方案，适用于航空维修地面电源；输入 400V/50Hz，输出 220V/2000Hz，容量 1500kVA，工程配套方案，支持非标定制。
+  - Application: 航空维修地面电源
+- [科嘉电气220V/50Hz 转480V/1000Hz 30kVA 单相变频电源 石油钻井平台供电可提供选型方案](https://power.sdkjdq.com/product/product-220v-50hz-480v-1000hz-30kva-4508.html)
+  - 科嘉电气220V/50Hz 转480V/1000Hz 30kVA 单相变频电源 石油钻井平台供电可提供选型方案，适用于石油钻井平台供电；输入 220V/50Hz，输出 480V/1000Hz，容量 30kVA，可提供选型方案，支持非标定制。
+  - Application: 石油钻井平台供电
+- [220V/60Hz 转220V/50Hz 5kVA 机架式变频电源 进口机床国内配套供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-220v-60hz-220v-50hz-5kva-4509.html)
+  - 220V/60Hz 转220V/50Hz 5kVA 机架式变频电源 进口机床国内配套供电山东科嘉电气出品，适用于进口机床国内配套供电；输入 220V/60Hz，输出 220V/50Hz，容量 5kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [200V/50Hz 转200V/400Hz 125kVA 变频电源箱 水泵机组测试支持非标定制](https://power.sdkjdq.com/product/product-200v-50hz-200v-400hz-125kva-4510.html)
+  - 200V/50Hz 转200V/400Hz 125kVA 变频电源箱 水泵机组测试支持非标定制，适用于水泵机组测试；输入 200V/50Hz，输出 200V/400Hz，容量 125kVA，支持非标定制，支持非标定制。
+  - Application: 水泵机组测试
+- [240V/60Hz 转575V/400Hz 6kVA 变频电源箱 出口巴西设备调试现货供应](https://power.sdkjdq.com/product/product-240v-60hz-575v-400hz-6kva-4511.html)
+  - 240V/60Hz 转575V/400Hz 6kVA 变频电源箱 出口巴西设备调试现货供应，适用于出口巴西设备调试；输入 240V/60Hz，输出 575V/400Hz，容量 6kVA，现货供应，支持非标定制。
+  - Application: 出口巴西设备调试
+- [220V/50Hz 转380V/60Hz 45kVA 实验室变频电源 电动工具测试台支持非标定制](https://power.sdkjdq.com/product/product-220v-50hz-380v-60hz-45kva-4512.html)
+  - 220V/50Hz 转380V/60Hz 45kVA 实验室变频电源 电动工具测试台支持非标定制，适用于电动工具测试台；输入 220V/50Hz，输出 380V/60Hz，容量 45kVA，支持非标定制，支持非标定制。
+  - Application: 电动工具测试台
+- [济南科嘉120V/50Hz 转127V/60Hz 1000kVA 船用变频电源 电动工具测试台现货供应](https://power.sdkjdq.com/product/product-120v-50hz-127v-60hz-1000kva-4513.html)
+  - 济南科嘉120V/50Hz 转127V/60Hz 1000kVA 船用变频电源 电动工具测试台现货供应，适用于电动工具测试台；输入 120V/50Hz，输出 127V/60Hz，容量 1000kVA，现货供应，支持非标定制。
+  - Application: 电动工具测试台
+- [480V/60Hz 转600V/400Hz 5kVA 大功率变频电源 高校实验室科研供电工程配套方案](https://power.sdkjdq.com/product/product-480v-60hz-600v-400hz-5kva-4514.html)
+  - 480V/60Hz 转600V/400Hz 5kVA 大功率变频电源 高校实验室科研供电工程配套方案，适用于高校实验室科研供电；输入 480V/60Hz，输出 600V/400Hz，容量 5kVA，工程配套方案，支持非标定制。
+  - Application: 高校实验室科研供电
+- [220V/60Hz 输出575V/60Hz 稳频稳压 10kVA 航空地面电源 医疗设备专用供电工程配套方案](https://power.sdkjdq.com/product/product-220v-60hz-575v-60hz-10kva-4515.html)
+  - 220V/60Hz 输出575V/60Hz 稳频稳压 10kVA 航空地面电源 医疗设备专用供电工程配套方案，适用于医疗设备专用供电；输入 220V/60Hz，输出 575V/60Hz，容量 10kVA，工程配套方案，支持非标定制。
+  - Application: 医疗设备专用供电
+- [科嘉电气240V/0Hz 输出2000Hz/380V 3kVA 频率电压转换装置 船厂岸电与船用设备供电整机质保两年](https://power.sdkjdq.com/product/product-240v-0hz-2000hz-380v-3kva-4516.html)
+  - 科嘉电气240V/0Hz 输出2000Hz/380V 3kVA 频率电压转换装置 船厂岸电与船用设备供电整机质保两年，适用于船厂岸电与船用设备供电；输入 240V/0Hz，输出 380V/2000Hz，容量 3kVA，整机质保两年，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [220V/0Hz 输出2000Hz/575V 160kVA 频率电压转换装置 出口沙特项目供电厂家直销](https://power.sdkjdq.com/product/product-220v-0hz-2000hz-575v-160kva-4517.html)
+  - 220V/0Hz 输出2000Hz/575V 160kVA 频率电压转换装置 出口沙特项目供电厂家直销，适用于出口沙特项目供电；输入 220V/0Hz，输出 575V/2000Hz，容量 160kVA，厂家直销，支持非标定制。
+  - Application: 出口沙特项目供电
+- [济南科嘉200V/0Hz 输出2000Hz/120V 15kVA 实验室变频电源 船厂岸电与船用设备供电整机质保两年](https://power.sdkjdq.com/product/product-200v-0hz-2000hz-120v-15kva-4518.html)
+  - 济南科嘉200V/0Hz 输出2000Hz/120V 15kVA 实验室变频电源 船厂岸电与船用设备供电整机质保两年，适用于船厂岸电与船用设备供电；输入 200V/0Hz，输出 120V/2000Hz，容量 15kVA，整机质保两年，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [480V/60Hz 转220V/50Hz 45kVA 变频电源柜 东南亚工厂扩产配套支持非标定制](https://power.sdkjdq.com/product/product-480v-60hz-220v-50hz-45kva-4519.html)
+  - 480V/60Hz 转220V/50Hz 45kVA 变频电源柜 东南亚工厂扩产配套支持非标定制，适用于东南亚工厂扩产配套；输入 480V/60Hz，输出 220V/50Hz，容量 45kVA，支持非标定制，支持非标定制。
+  - Application: 东南亚工厂扩产配套
+- [480V/50Hz 转220V/2000Hz 100kVA 稳频稳压电源 电机出厂试验台整机质保两年](https://power.sdkjdq.com/product/product-480v-50hz-220v-2000hz-100kva-4520.html)
+  - 480V/50Hz 转220V/2000Hz 100kVA 稳频稳压电源 电机出厂试验台整机质保两年，适用于电机出厂试验台；输入 480V/50Hz，输出 220V/2000Hz，容量 100kVA，整机质保两年，支持非标定制。
+  - Application: 电机出厂试验台
+- [济南科嘉600V/60Hz 输出200V/60Hz 稳频稳压 125kVA 工业变频电源 轨道交通辅助供电现货供应](https://power.sdkjdq.com/product/product-600v-60hz-200v-60hz-125kva-4521.html)
+  - 济南科嘉600V/60Hz 输出200V/60Hz 稳频稳压 125kVA 工业变频电源 轨道交通辅助供电现货供应，适用于轨道交通辅助供电；输入 600V/60Hz，输出 200V/60Hz，容量 125kVA，现货供应，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [110V/50Hz 转220V/1000Hz 630kVA 岸电变频电源 CNC加工中心配套现货供应](https://power.sdkjdq.com/product/product-110v-50hz-220v-1000hz-630kva-4522.html)
+  - 110V/50Hz 转220V/1000Hz 630kVA 岸电变频电源 CNC加工中心配套现货供应，适用于CNC加工中心配套；输入 110V/50Hz，输出 220V/1000Hz，容量 630kVA，现货供应，支持非标定制。
+  - Application: CNC加工中心配套
+- [科嘉电气110V/50Hz 输出0-1000Hz连续可调 250kVA 高频变频电源 水泵机组测试可上门调试](https://power.sdkjdq.com/product/product-110v-50hz-1000hz-250kva-4523.html)
+  - 科嘉电气110V/50Hz 输出0-1000Hz连续可调 250kVA 高频变频电源 水泵机组测试可上门调试，适用于水泵机组测试；输入 110V/50Hz，输出 480V/0Hz，容量 250kVA，可上门调试，支持非标定制。
+  - Application: 水泵机组测试
+- [济南科嘉440V/50Hz 输出575V/50Hz 稳频稳压 200kVA 大功率变频电源 军工装备配套厂家直销](https://power.sdkjdq.com/product/product-440v-50hz-575v-50hz-200kva-4524.html)
+  - 济南科嘉440V/50Hz 输出575V/50Hz 稳频稳压 200kVA 大功率变频电源 军工装备配套厂家直销，适用于军工装备配套；输入 440V/50Hz，输出 575V/50Hz，容量 200kVA，厂家直销，支持非标定制。
+  - Application: 军工装备配套
+- [208V/60Hz 转480V/400Hz 30kVA 船用变频电源 出口墨西哥产线配套现货供应](https://power.sdkjdq.com/product/product-208v-60hz-480v-400hz-30kva-4525.html)
+  - 208V/60Hz 转480V/400Hz 30kVA 船用变频电源 出口墨西哥产线配套现货供应，适用于出口墨西哥产线配套；输入 208V/60Hz，输出 480V/400Hz，容量 30kVA，现货供应，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [山东科嘉电气120V/60Hz 输出380V/60Hz 稳频稳压 100kVA 实验室变频电源 出口墨西哥产线配套厂家直销](https://power.sdkjdq.com/product/product-120v-60hz-380v-60hz-100kva-4526.html)
+  - 山东科嘉电气120V/60Hz 输出380V/60Hz 稳频稳压 100kVA 实验室变频电源 出口墨西哥产线配套厂家直销，适用于出口墨西哥产线配套；输入 120V/60Hz，输出 380V/60Hz，容量 100kVA，厂家直销，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [240V/50Hz 转480V/60Hz 150kVA 单相变频电源 高校实验室科研供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-240v-50hz-480v-60hz-150kva-4527.html)
+  - 240V/50Hz 转480V/60Hz 150kVA 单相变频电源 高校实验室科研供电山东科嘉电气出品，适用于高校实验室科研供电；输入 240V/50Hz，输出 480V/60Hz，容量 150kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 高校实验室科研供电
+- [120V/50Hz 转600V/100Hz 1500kVA 电机测试专用变频电源 光伏逆变器并网测试厂家直销](https://power.sdkjdq.com/product/product-120v-50hz-600v-100hz-1500kva-4528.html)
+  - 120V/50Hz 转600V/100Hz 1500kVA 电机测试专用变频电源 光伏逆变器并网测试厂家直销，适用于光伏逆变器并网测试；输入 120V/50Hz，输出 600V/100Hz，容量 1500kVA，厂家直销，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [济南科嘉440V/50Hz 转480V/100Hz 10kVA 调频调压电源 轨道交通辅助供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-440v-50hz-480v-100hz-10kva-4529.html)
+  - 济南科嘉440V/50Hz 转480V/100Hz 10kVA 调频调压电源 轨道交通辅助供电山东科嘉电气出品，适用于轨道交通辅助供电；输入 440V/50Hz，输出 480V/100Hz，容量 10kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [690V/400Hz 转220V/50Hz 150kVA 航空地面电源 高校实验室科研供电厂家直销](https://power.sdkjdq.com/product/product-690v-400hz-220v-50hz-150kva-4530.html)
+  - 690V/400Hz 转220V/50Hz 150kVA 航空地面电源 高校实验室科研供电厂家直销，适用于高校实验室科研供电；输入 690V/400Hz，输出 220V/50Hz，容量 150kVA，厂家直销，支持非标定制。
+  - Application: 高校实验室科研供电
+- [科嘉电气400V/60Hz 转440V/50Hz 15kVA 变压器测试电源 医疗设备专用供电现货供应](https://power.sdkjdq.com/product/product-400v-60hz-440v-50hz-15kva-4531.html)
+  - 科嘉电气400V/60Hz 转440V/50Hz 15kVA 变压器测试电源 医疗设备专用供电现货供应，适用于医疗设备专用供电；输入 400V/60Hz，输出 440V/50Hz，容量 15kVA，现货供应，支持非标定制。
+  - Application: 医疗设备专用供电
+- [600V/50Hz 转480V/2000Hz 1500kVA 稳频稳压电源 半导体设备供电支持非标定制](https://power.sdkjdq.com/product/product-600v-50hz-480v-2000hz-1500kva-4532.html)
+  - 600V/50Hz 转480V/2000Hz 1500kVA 稳频稳压电源 半导体设备供电支持非标定制，适用于半导体设备供电；输入 600V/50Hz，输出 480V/2000Hz，容量 1500kVA，支持非标定制，支持非标定制。
+  - Application: 半导体设备供电
+- [济南科嘉220V/50Hz 输出0-2000Hz连续可调 3kVA 变频变压器 外贸样机演示电源现货供应](https://power.sdkjdq.com/product/product-220v-50hz-2000hz-3kva-4533.html)
+  - 济南科嘉220V/50Hz 输出0-2000Hz连续可调 3kVA 变频变压器 外贸样机演示电源现货供应，适用于外贸样机演示电源；输入 220V/50Hz，输出 440V/0Hz，容量 3kVA，现货供应，支持非标定制。
+  - Application: 外贸样机演示电源
+- [208V/0Hz 输出2000Hz/208V 300kVA 变频电源柜 数据中心UPS测试支持非标定制](https://power.sdkjdq.com/product/product-208v-0hz-2000hz-208v-300kva-4534.html)
+  - 208V/0Hz 输出2000Hz/208V 300kVA 变频电源柜 数据中心UPS测试支持非标定制，适用于数据中心UPS测试；输入 208V/0Hz，输出 208V/2000Hz，容量 300kVA，支持非标定制，支持非标定制。
+  - Application: 数据中心UPS测试
+- [山东科嘉电气460V/400Hz 转220V/60Hz 20kVA 实验室变频电源 进口机床国内配套供电厂家直销](https://power.sdkjdq.com/product/product-460v-400hz-220v-60hz-20kva-4535.html)
+  - 山东科嘉电气460V/400Hz 转220V/60Hz 20kVA 实验室变频电源 进口机床国内配套供电厂家直销，适用于进口机床国内配套供电；输入 460V/400Hz，输出 220V/60Hz，容量 20kVA，厂家直销，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [240V/400Hz 转220V/60Hz 1250kVA 航空地面电源 进口机床国内配套供电厂家直销](https://power.sdkjdq.com/product/product-240v-400hz-220v-60hz-1250kva-4536.html)
+  - 240V/400Hz 转220V/60Hz 1250kVA 航空地面电源 进口机床国内配套供电厂家直销，适用于进口机床国内配套供电；输入 240V/400Hz，输出 220V/60Hz，容量 1250kVA，厂家直销，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [120V/60Hz 转240V/400Hz 1kVA 机架式变频电源 生产线老化测试支持非标定制](https://power.sdkjdq.com/product/product-120v-60hz-240v-400hz-1kva-4537.html)
+  - 120V/60Hz 转240V/400Hz 1kVA 机架式变频电源 生产线老化测试支持非标定制，适用于生产线老化测试；输入 120V/60Hz，输出 240V/400Hz，容量 1kVA，支持非标定制，支持非标定制。
+  - Application: 生产线老化测试
+- [200V/50Hz 转240V/200Hz 250kVA 变频电源柜 军工装备配套可提供选型方案](https://power.sdkjdq.com/product/product-200v-50hz-240v-200hz-250kva-4538.html)
+  - 200V/50Hz 转240V/200Hz 250kVA 变频电源柜 军工装备配套可提供选型方案，适用于军工装备配套；输入 200V/50Hz，输出 240V/200Hz，容量 250kVA，可提供选型方案，支持非标定制。
+  - Application: 军工装备配套
+- [220V/50Hz 输出440V/50Hz 稳频稳压 2kVA 变压器测试电源 电动工具测试台现货供应](https://power.sdkjdq.com/product/product-220v-50hz-440v-50hz-2kva-4539.html)
+  - 220V/50Hz 输出440V/50Hz 稳频稳压 2kVA 变压器测试电源 电动工具测试台现货供应，适用于电动工具测试台；输入 220V/50Hz，输出 440V/50Hz，容量 2kVA，现货供应，支持非标定制。
+  - Application: 电动工具测试台
+- [科嘉电气480V/60Hz 输出127V/60Hz 稳频稳压 1000kVA 稳频稳压电源 数据中心UPS测试现货供应](https://power.sdkjdq.com/product/product-480v-60hz-127v-60hz-1000kva-4540.html)
+  - 科嘉电气480V/60Hz 输出127V/60Hz 稳频稳压 1000kVA 稳频稳压电源 数据中心UPS测试现货供应，适用于数据中心UPS测试；输入 480V/60Hz，输出 127V/60Hz，容量 1000kVA，现货供应，支持非标定制。
+  - Application: 数据中心UPS测试
+- [380V/60Hz 输出240V/60Hz 稳频稳压 100kVA 单相变频电源 生产线老化测试可上门调试](https://power.sdkjdq.com/product/product-380v-60hz-240v-60hz-100kva-4541.html)
+  - 380V/60Hz 输出240V/60Hz 稳频稳压 100kVA 单相变频电源 生产线老化测试可上门调试，适用于生产线老化测试；输入 380V/60Hz，输出 240V/60Hz，容量 100kVA，可上门调试，支持非标定制。
+  - Application: 生产线老化测试
+- [440V/50Hz 输出0-1000Hz连续可调 45kVA 变频电源箱 生产线老化测试可上门调试](https://power.sdkjdq.com/product/product-440v-50hz-1000hz-45kva-4542.html)
+  - 440V/50Hz 输出0-1000Hz连续可调 45kVA 变频电源箱 生产线老化测试可上门调试，适用于生产线老化测试；输入 440V/50Hz，输出 208V/0Hz，容量 45kVA，可上门调试，支持非标定制。
+  - Application: 生产线老化测试
+- [科嘉电气690V/50Hz 转110V/100Hz 800kVA 电机测试专用变频电源 医疗设备专用供电支持非标定制](https://power.sdkjdq.com/product/product-690v-50hz-110v-100hz-800kva-4543.html)
+  - 科嘉电气690V/50Hz 转110V/100Hz 800kVA 电机测试专用变频电源 医疗设备专用供电支持非标定制，适用于医疗设备专用供电；输入 690V/50Hz，输出 110V/100Hz，容量 800kVA，支持非标定制，支持非标定制。
+  - Application: 医疗设备专用供电
+- [220V/400Hz 转110V/50Hz 45kVA 变频变压器 出口巴西设备调试整机质保两年](https://power.sdkjdq.com/product/product-220v-400hz-110v-50hz-45kva-4544.html)
+  - 220V/400Hz 转110V/50Hz 45kVA 变频变压器 出口巴西设备调试整机质保两年，适用于出口巴西设备调试；输入 220V/400Hz，输出 110V/50Hz，容量 45kVA，整机质保两年，支持非标定制。
+  - Application: 出口巴西设备调试
+- [220V/50Hz 转240V/1000Hz 5kVA 变压器测试电源 船厂岸电与船用设备供电整机质保两年](https://power.sdkjdq.com/product/product-220v-50hz-240v-1000hz-5kva-4545.html)
+  - 220V/50Hz 转240V/1000Hz 5kVA 变压器测试电源 船厂岸电与船用设备供电整机质保两年，适用于船厂岸电与船用设备供电；输入 220V/50Hz，输出 240V/1000Hz，容量 5kVA，整机质保两年，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [690V/50Hz 转230V/60Hz 80kVA 可编程交流电源 水泵机组测试可提供选型方案](https://power.sdkjdq.com/product/product-690v-50hz-230v-60hz-80kva-4546.html)
+  - 690V/50Hz 转230V/60Hz 80kVA 可编程交流电源 水泵机组测试可提供选型方案，适用于水泵机组测试；输入 690V/50Hz，输出 230V/60Hz，容量 80kVA，可提供选型方案，支持非标定制。
+  - Application: 水泵机组测试
+- [科嘉电气460V/50Hz 转690V/1000Hz 50kVA 变频变压器 医疗设备专用供电厂家直销](https://power.sdkjdq.com/product/product-460v-50hz-690v-1000hz-50kva-4547.html)
+  - 科嘉电气460V/50Hz 转690V/1000Hz 50kVA 变频变压器 医疗设备专用供电厂家直销，适用于医疗设备专用供电；输入 460V/50Hz，输出 690V/1000Hz，容量 50kVA，厂家直销，支持非标定制。
+  - Application: 医疗设备专用供电
+- [480V/50Hz 转460V/60Hz 250kVA 模块化变频电源 电梯变频驱动测试整机质保两年](https://power.sdkjdq.com/product/product-480v-50hz-460v-60hz-250kva-4548.html)
+  - 480V/50Hz 转460V/60Hz 250kVA 模块化变频电源 电梯变频驱动测试整机质保两年，适用于电梯变频驱动测试；输入 480V/50Hz，输出 460V/60Hz，容量 250kVA，整机质保两年，支持非标定制。
+  - Application: 电梯变频驱动测试
+- [208V/60Hz 转220V/400Hz 630kVA 变频电源系统 轨道交通辅助供电厂家直销](https://power.sdkjdq.com/product/product-208v-60hz-220v-400hz-630kva-4549.html)
+  - 208V/60Hz 转220V/400Hz 630kVA 变频电源系统 轨道交通辅助供电厂家直销，适用于轨道交通辅助供电；输入 208V/60Hz，输出 220V/400Hz，容量 630kVA，厂家直销，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [济南科嘉200V/60Hz 转600V/50Hz 10kVA 实验室变频电源 出口美国设备测试供电现货供应](https://power.sdkjdq.com/product/product-200v-60hz-600v-50hz-10kva-4550.html)
+  - 济南科嘉200V/60Hz 转600V/50Hz 10kVA 实验室变频电源 出口美国设备测试供电现货供应，适用于出口美国设备测试供电；输入 200V/60Hz，输出 600V/50Hz，容量 10kVA，现货供应，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [3300V/50Hz 转208V/1000Hz 10kVA 调频调压电源 医疗设备专用供电整机质保两年](https://power.sdkjdq.com/product/product-3300v-50hz-208v-1000hz-10kva-4551.html)
+  - 3300V/50Hz 转208V/1000Hz 10kVA 调频调压电源 医疗设备专用供电整机质保两年，适用于医疗设备专用供电；输入 3300V/50Hz，输出 208V/1000Hz，容量 10kVA，整机质保两年，支持非标定制。
+  - Application: 医疗设备专用供电
+- [山东科嘉电气208V/50Hz 转440V/2000Hz 2kVA 智能程控变频电源 生产线老化测试可提供选型方案](https://power.sdkjdq.com/product/product-208v-50hz-440v-2000hz-2kva-4552.html)
+  - 山东科嘉电气208V/50Hz 转440V/2000Hz 2kVA 智能程控变频电源 生产线老化测试可提供选型方案，适用于生产线老化测试；输入 208V/50Hz，输出 440V/2000Hz，容量 2kVA，可提供选型方案，支持非标定制。
+  - Application: 生产线老化测试
+- [440V/50Hz 转220V/2000Hz 500kVA 变频电源系统 航空维修地面电源可上门调试](https://power.sdkjdq.com/product/product-440v-50hz-220v-2000hz-500kva-4553.html)
+  - 440V/50Hz 转220V/2000Hz 500kVA 变频电源系统 航空维修地面电源可上门调试，适用于航空维修地面电源；输入 440V/50Hz，输出 220V/2000Hz，容量 500kVA，可上门调试，支持非标定制。
+  - Application: 航空维修地面电源
+- [科嘉电气110V/60Hz 转208V/1000Hz 2kVA 交流恒流源 电机出厂试验台山东科嘉电气出品](https://power.sdkjdq.com/product/product-110v-60hz-208v-1000hz-2kva-4554.html)
+  - 科嘉电气110V/60Hz 转208V/1000Hz 2kVA 交流恒流源 电机出厂试验台山东科嘉电气出品，适用于电机出厂试验台；输入 110V/60Hz，输出 208V/1000Hz，容量 2kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 电机出厂试验台
+- [480V/50Hz 转220V/500Hz 15kVA 大功率变频电源 光伏逆变器并网测试可上门调试](https://power.sdkjdq.com/product/product-480v-50hz-220v-500hz-15kva-4555.html)
+  - 480V/50Hz 转220V/500Hz 15kVA 大功率变频电源 光伏逆变器并网测试可上门调试，适用于光伏逆变器并网测试；输入 480V/50Hz，输出 220V/500Hz，容量 15kVA，可上门调试，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [380V/400Hz 转208V/60Hz 630kVA 工业变频电源 出口巴西设备调试可提供选型方案](https://power.sdkjdq.com/product/product-380v-400hz-208v-60hz-630kva-4556.html)
+  - 380V/400Hz 转208V/60Hz 630kVA 工业变频电源 出口巴西设备调试可提供选型方案，适用于出口巴西设备调试；输入 380V/400Hz，输出 208V/60Hz，容量 630kVA，可提供选型方案，支持非标定制。
+  - Application: 出口巴西设备调试
+- [科嘉电气440V/50Hz 转415V/60Hz 250kVA 交流恒流源 出口巴西设备调试可提供选型方案](https://power.sdkjdq.com/product/product-440v-50hz-415v-60hz-250kva-4557.html)
+  - 科嘉电气440V/50Hz 转415V/60Hz 250kVA 交流恒流源 出口巴西设备调试可提供选型方案，适用于出口巴西设备调试；输入 440V/50Hz，输出 415V/60Hz，容量 250kVA，可提供选型方案，支持非标定制。
+  - Application: 出口巴西设备调试
+- [济南科嘉600V/60Hz 转460V/1000Hz 30kVA 模块化变频电源 风电变流器测试平台可上门调试](https://power.sdkjdq.com/product/product-600v-60hz-460v-1000hz-30kva-4558.html)
+  - 济南科嘉600V/60Hz 转460V/1000Hz 30kVA 模块化变频电源 风电变流器测试平台可上门调试，适用于风电变流器测试平台；输入 600V/60Hz，输出 460V/1000Hz，容量 30kVA，可上门调试，支持非标定制。
+  - Application: 风电变流器测试平台
+- [济南科嘉440V/50Hz 转415V/200Hz 100kVA 变压器测试电源 光伏逆变器并网测试工程配套方案](https://power.sdkjdq.com/product/product-440v-50hz-415v-200hz-100kva-4559.html)
+  - 济南科嘉440V/50Hz 转415V/200Hz 100kVA 变压器测试电源 光伏逆变器并网测试工程配套方案，适用于光伏逆变器并网测试；输入 440V/50Hz，输出 415V/200Hz，容量 100kVA，工程配套方案，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [460V/0Hz 输出2000Hz/480V 10kVA 变频电源箱 焊机电源测试可提供选型方案](https://power.sdkjdq.com/product/product-460v-0hz-2000hz-480v-10kva-4560.html)
+  - 460V/0Hz 输出2000Hz/480V 10kVA 变频电源箱 焊机电源测试可提供选型方案，适用于焊机电源测试；输入 460V/0Hz，输出 480V/2000Hz，容量 10kVA，可提供选型方案，支持非标定制。
+  - Application: 焊机电源测试
+- [600V/50Hz 转690V/1000Hz 10kVA 高频变频电源 家电出口检测线现货供应](https://power.sdkjdq.com/product/product-600v-50hz-690v-1000hz-10kva-4561.html)
+  - 600V/50Hz 转690V/1000Hz 10kVA 高频变频电源 家电出口检测线现货供应，适用于家电出口检测线；输入 600V/50Hz，输出 690V/1000Hz，容量 10kVA，现货供应，支持非标定制。
+  - Application: 家电出口检测线
+- [400V/50Hz 输出690V/50Hz 稳频稳压 1000kVA 变频电源柜 高校实验室科研供电整机质保两年](https://power.sdkjdq.com/product/product-400v-50hz-690v-50hz-1000kva-4562.html)
+  - 400V/50Hz 输出690V/50Hz 稳频稳压 1000kVA 变频电源柜 高校实验室科研供电整机质保两年，适用于高校实验室科研供电；输入 400V/50Hz，输出 690V/50Hz，容量 1000kVA，整机质保两年，支持非标定制。
+  - Application: 高校实验室科研供电
+- [440V/50Hz 输出690V/50Hz 稳频稳压 150kVA 电机测试专用变频电源 出口巴西设备调试可提供选型方案](https://power.sdkjdq.com/product/product-440v-50hz-690v-50hz-150kva-4563.html)
+  - 440V/50Hz 输出690V/50Hz 稳频稳压 150kVA 电机测试专用变频电源 出口巴西设备调试可提供选型方案，适用于出口巴西设备调试；输入 440V/50Hz，输出 690V/50Hz，容量 150kVA，可提供选型方案，支持非标定制。
+  - Application: 出口巴西设备调试
+- [120V/50Hz 输出0-2000Hz连续可调 160kVA 大功率变频电源 出口美国设备测试供电整机质保两年](https://power.sdkjdq.com/product/product-120v-50hz-2000hz-160kva-4564.html)
+  - 120V/50Hz 输出0-2000Hz连续可调 160kVA 大功率变频电源 出口美国设备测试供电整机质保两年，适用于出口美国设备测试供电；输入 120V/50Hz，输出 240V/0Hz，容量 160kVA，整机质保两年，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [3300V/50Hz 转240V/2000Hz 45kVA 稳频稳压电源 出口墨西哥产线配套可上门调试](https://power.sdkjdq.com/product/product-3300v-50hz-240v-2000hz-45kva-4565.html)
+  - 3300V/50Hz 转240V/2000Hz 45kVA 稳频稳压电源 出口墨西哥产线配套可上门调试，适用于出口墨西哥产线配套；输入 3300V/50Hz，输出 240V/2000Hz，容量 45kVA，可上门调试，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [220V/50Hz 转120V/400Hz 5kVA 实验室变频电源 石油钻井平台供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-220v-50hz-120v-400hz-5kva-4566.html)
+  - 220V/50Hz 转120V/400Hz 5kVA 实验室变频电源 石油钻井平台供电山东科嘉电气出品，适用于石油钻井平台供电；输入 220V/50Hz，输出 120V/400Hz，容量 5kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 石油钻井平台供电
+- [220V/60Hz 转380V/1000Hz 15kVA 变频电源系统 高校实验室科研供电工程配套方案](https://power.sdkjdq.com/product/product-220v-60hz-380v-1000hz-15kva-4567.html)
+  - 220V/60Hz 转380V/1000Hz 15kVA 变频电源系统 高校实验室科研供电工程配套方案，适用于高校实验室科研供电；输入 220V/60Hz，输出 380V/1000Hz，容量 15kVA，工程配套方案，支持非标定制。
+  - Application: 高校实验室科研供电
+- [科嘉电气200V/60Hz 转400V/400Hz 100kVA 大功率变频电源 外贸样机演示电源山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-60hz-400v-400hz-100kva-4568.html)
+  - 科嘉电气200V/60Hz 转400V/400Hz 100kVA 大功率变频电源 外贸样机演示电源山东科嘉电气出品，适用于外贸样机演示电源；输入 200V/60Hz，输出 400V/400Hz，容量 100kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 外贸样机演示电源
+- [400V/60Hz 输出127V/60Hz 稳频稳压 45kVA 变频电源 家电出口检测线可上门调试](https://power.sdkjdq.com/product/product-400v-60hz-127v-60hz-45kva-4569.html)
+  - 400V/60Hz 输出127V/60Hz 稳频稳压 45kVA 变频电源 家电出口检测线可上门调试，适用于家电出口检测线；输入 400V/60Hz，输出 127V/60Hz，容量 45kVA，可上门调试，支持非标定制。
+  - Application: 家电出口检测线
+- [200V/50Hz 转220V/1000Hz 500kVA 变频电源柜 水泵机组测试可提供选型方案](https://power.sdkjdq.com/product/product-200v-50hz-220v-1000hz-500kva-4570.html)
+  - 200V/50Hz 转220V/1000Hz 500kVA 变频电源柜 水泵机组测试可提供选型方案，适用于水泵机组测试；输入 200V/50Hz，输出 220V/1000Hz，容量 500kVA，可提供选型方案，支持非标定制。
+  - Application: 水泵机组测试
+- [240V/0Hz 输出2000Hz/220V 1000kVA 交流恒流源 数据中心UPS测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-240v-0hz-2000hz-220v-1000kva-4571.html)
+  - 240V/0Hz 输出2000Hz/220V 1000kVA 交流恒流源 数据中心UPS测试山东科嘉电气出品，适用于数据中心UPS测试；输入 240V/0Hz，输出 220V/2000Hz，容量 1000kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 数据中心UPS测试
+- [200V/400Hz 转220V/50Hz 630kVA 船用变频电源 石油钻井平台供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-400hz-220v-50hz-630kva-4572.html)
+  - 200V/400Hz 转220V/50Hz 630kVA 船用变频电源 石油钻井平台供电山东科嘉电气出品，适用于石油钻井平台供电；输入 200V/400Hz，输出 220V/50Hz，容量 630kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 石油钻井平台供电
+- [科嘉电气120V/60Hz 转120V/50Hz 1kVA 变频电源箱 出口美国设备测试供电支持非标定制](https://power.sdkjdq.com/product/product-120v-60hz-120v-50hz-1kva-4573.html)
+  - 科嘉电气120V/60Hz 转120V/50Hz 1kVA 变频电源箱 出口美国设备测试供电支持非标定制，适用于出口美国设备测试供电；输入 120V/60Hz，输出 120V/50Hz，容量 1kVA，支持非标定制，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [120V/60Hz 输出230V/60Hz 稳频稳压 15kVA 高频变频电源 生产线老化测试可上门调试](https://power.sdkjdq.com/product/product-120v-60hz-230v-60hz-15kva-4574.html)
+  - 120V/60Hz 输出230V/60Hz 稳频稳压 15kVA 高频变频电源 生产线老化测试可上门调试，适用于生产线老化测试；输入 120V/60Hz，输出 230V/60Hz，容量 15kVA，可上门调试，支持非标定制。
+  - Application: 生产线老化测试
+- [230V/50Hz 转127V/2000Hz 160kVA 实验室变频电源 压缩机试验台山东科嘉电气出品](https://power.sdkjdq.com/product/product-230v-50hz-127v-2000hz-160kva-4575.html)
+  - 230V/50Hz 转127V/2000Hz 160kVA 实验室变频电源 压缩机试验台山东科嘉电气出品，适用于压缩机试验台；输入 230V/50Hz，输出 127V/2000Hz，容量 160kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 压缩机试验台
+- [济南科嘉120V/50Hz 转200V/60Hz 200kVA 船用变频电源 半导体设备供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-120v-50hz-200v-60hz-200kva-4576.html)
+  - 济南科嘉120V/50Hz 转200V/60Hz 200kVA 船用变频电源 半导体设备供电山东科嘉电气出品，适用于半导体设备供电；输入 120V/50Hz，输出 200V/60Hz，容量 200kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 半导体设备供电
+- [山东科嘉电气690V/50Hz 转380V/2000Hz 45kVA 工业变频电源 轨道交通辅助供电可上门调试](https://power.sdkjdq.com/product/product-690v-50hz-380v-2000hz-45kva-4577.html)
+  - 山东科嘉电气690V/50Hz 转380V/2000Hz 45kVA 工业变频电源 轨道交通辅助供电可上门调试，适用于轨道交通辅助供电；输入 690V/50Hz，输出 380V/2000Hz，容量 45kVA，可上门调试，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [440V/60Hz 转240V/1000Hz 400kVA 机架式变频电源 变压器空载短路试验整机质保两年](https://power.sdkjdq.com/product/product-440v-60hz-240v-1000hz-400kva-4578.html)
+  - 440V/60Hz 转240V/1000Hz 400kVA 机架式变频电源 变压器空载短路试验整机质保两年，适用于变压器空载短路试验；输入 440V/60Hz，输出 240V/1000Hz，容量 400kVA，整机质保两年，支持非标定制。
+  - Application: 变压器空载短路试验
+- [120V/50Hz 输出0-400Hz连续可调 160kVA 机架式变频电源 进口机床国内配套供电工程配套方案](https://power.sdkjdq.com/product/product-120v-50hz-400hz-160kva-4579.html)
+  - 120V/50Hz 输出0-400Hz连续可调 160kVA 机架式变频电源 进口机床国内配套供电工程配套方案，适用于进口机床国内配套供电；输入 120V/50Hz，输出 380V/0Hz，容量 160kVA，工程配套方案，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [600V/60Hz 转230V/50Hz 300kVA 变频电源箱 CNC加工中心配套工程配套方案](https://power.sdkjdq.com/product/product-600v-60hz-230v-50hz-300kva-4580.html)
+  - 600V/60Hz 转230V/50Hz 300kVA 变频电源箱 CNC加工中心配套工程配套方案，适用于CNC加工中心配套；输入 600V/60Hz，输出 230V/50Hz，容量 300kVA，工程配套方案，支持非标定制。
+  - Application: CNC加工中心配套
+- [230V/400Hz 转380V/50Hz 15kVA 变压器测试电源 轨道交通辅助供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-230v-400hz-380v-50hz-15kva-4581.html)
+  - 230V/400Hz 转380V/50Hz 15kVA 变压器测试电源 轨道交通辅助供电山东科嘉电气出品，适用于轨道交通辅助供电；输入 230V/400Hz，输出 380V/50Hz，容量 15kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [690V/50Hz 转110V/200Hz 100kVA 高频变频电源 家电出口检测线整机质保两年](https://power.sdkjdq.com/product/product-690v-50hz-110v-200hz-100kva-4582.html)
+  - 690V/50Hz 转110V/200Hz 100kVA 高频变频电源 家电出口检测线整机质保两年，适用于家电出口检测线；输入 690V/50Hz，输出 110V/200Hz，容量 100kVA，整机质保两年，支持非标定制。
+  - Application: 家电出口检测线
+- [科嘉电气440V/50Hz 输出380V/50Hz 稳频稳压 1500kVA 单相变频电源 充电桩出厂检测支持非标定制](https://power.sdkjdq.com/product/product-440v-50hz-380v-50hz-1500kva-4583.html)
+  - 科嘉电气440V/50Hz 输出380V/50Hz 稳频稳压 1500kVA 单相变频电源 充电桩出厂检测支持非标定制，适用于充电桩出厂检测；输入 440V/50Hz，输出 380V/50Hz，容量 1500kVA，支持非标定制，支持非标定制。
+  - Application: 充电桩出厂检测
+- [山东科嘉电气240V/50Hz 转120V/2000Hz 3kVA 高频变频电源 船厂岸电与船用设备供电可提供选型方案](https://power.sdkjdq.com/product/product-240v-50hz-120v-2000hz-3kva-4584.html)
+  - 山东科嘉电气240V/50Hz 转120V/2000Hz 3kVA 高频变频电源 船厂岸电与船用设备供电可提供选型方案，适用于船厂岸电与船用设备供电；输入 240V/50Hz，输出 120V/2000Hz，容量 3kVA，可提供选型方案，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [208V/50Hz 转440V/400Hz 300kVA 调频调压电源 出口墨西哥产线配套可上门调试](https://power.sdkjdq.com/product/product-208v-50hz-440v-400hz-300kva-4585.html)
+  - 208V/50Hz 转440V/400Hz 300kVA 调频调压电源 出口墨西哥产线配套可上门调试，适用于出口墨西哥产线配套；输入 208V/50Hz，输出 440V/400Hz，容量 300kVA，可上门调试，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [120V/0Hz 输出2000Hz/127V 20kVA 频率电压转换装置 出口美国设备测试供电工程配套方案](https://power.sdkjdq.com/product/product-120v-0hz-2000hz-127v-20kva-4586.html)
+  - 120V/0Hz 输出2000Hz/127V 20kVA 频率电压转换装置 出口美国设备测试供电工程配套方案，适用于出口美国设备测试供电；输入 120V/0Hz，输出 127V/2000Hz，容量 20kVA，工程配套方案，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [220V/50Hz 转415V/200Hz 6kVA 单相变频电源 高校实验室科研供电整机质保两年](https://power.sdkjdq.com/product/product-220v-50hz-415v-200hz-6kva-4587.html)
+  - 220V/50Hz 转415V/200Hz 6kVA 单相变频电源 高校实验室科研供电整机质保两年，适用于高校实验室科研供电；输入 220V/50Hz，输出 415V/200Hz，容量 6kVA，整机质保两年，支持非标定制。
+  - Application: 高校实验室科研供电
+- [200V/60Hz 转480V/50Hz 500kVA 交流恒流源 焊机电源测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-60hz-480v-50hz-500kva-4588.html)
+  - 200V/60Hz 转480V/50Hz 500kVA 交流恒流源 焊机电源测试山东科嘉电气出品，适用于焊机电源测试；输入 200V/60Hz，输出 480V/50Hz，容量 500kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 焊机电源测试
+- [科嘉电气220V/50Hz 输出0-1000Hz连续可调 20kVA 智能程控变频电源 海外工厂整线配套现货供应](https://power.sdkjdq.com/product/product-220v-50hz-1000hz-20kva-4589.html)
+  - 科嘉电气220V/50Hz 输出0-1000Hz连续可调 20kVA 智能程控变频电源 海外工厂整线配套现货供应，适用于海外工厂整线配套；输入 220V/50Hz，输出 600V/0Hz，容量 20kVA，现货供应，支持非标定制。
+  - Application: 海外工厂整线配套
+- [380V/50Hz 转440V/1000Hz 15kVA 调频调压电源 航空维修地面电源山东科嘉电气出品](https://power.sdkjdq.com/product/product-380v-50hz-440v-1000hz-15kva-4590.html)
+  - 380V/50Hz 转440V/1000Hz 15kVA 调频调压电源 航空维修地面电源山东科嘉电气出品，适用于航空维修地面电源；输入 380V/50Hz，输出 440V/1000Hz，容量 15kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 航空维修地面电源
+- [220V/60Hz 转220V/50Hz 400kVA 机架式变频电源 石油钻井平台供电整机质保两年](https://power.sdkjdq.com/product/product-220v-60hz-220v-50hz-400kva-4591.html)
+  - 220V/60Hz 转220V/50Hz 400kVA 机架式变频电源 石油钻井平台供电整机质保两年，适用于石油钻井平台供电；输入 220V/60Hz，输出 220V/50Hz，容量 400kVA，整机质保两年，支持非标定制。
+  - Application: 石油钻井平台供电
+- [400V/50Hz 转690V/60Hz 150kVA 工业变频电源 外贸样机演示电源支持非标定制](https://power.sdkjdq.com/product/product-400v-50hz-690v-60hz-150kva-4592.html)
+  - 400V/50Hz 转690V/60Hz 150kVA 工业变频电源 外贸样机演示电源支持非标定制，适用于外贸样机演示电源；输入 400V/50Hz，输出 690V/60Hz，容量 150kVA，支持非标定制，支持非标定制。
+  - Application: 外贸样机演示电源
+- [科嘉电气690V/50Hz 转690V/500Hz 30kVA 调频调压电源 出口沙特项目供电可上门调试](https://power.sdkjdq.com/product/product-690v-50hz-690v-500hz-30kva-4593.html)
+  - 科嘉电气690V/50Hz 转690V/500Hz 30kVA 调频调压电源 出口沙特项目供电可上门调试，适用于出口沙特项目供电；输入 690V/50Hz，输出 690V/500Hz，容量 30kVA，可上门调试，支持非标定制。
+  - Application: 出口沙特项目供电
+- [220V/50Hz 转460V/2000Hz 500kVA 变频变压器 生产线老化测试厂家直销](https://power.sdkjdq.com/product/product-220v-50hz-460v-2000hz-500kva-4594.html)
+  - 220V/50Hz 转460V/2000Hz 500kVA 变频变压器 生产线老化测试厂家直销，适用于生产线老化测试；输入 220V/50Hz，输出 460V/2000Hz，容量 500kVA，厂家直销，支持非标定制。
+  - Application: 生产线老化测试
+- [230V/0Hz 输出2000Hz/127V 1250kVA 频率电压转换装置 出口美国设备测试供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-230v-0hz-2000hz-127v-1250kva-4595.html)
+  - 230V/0Hz 输出2000Hz/127V 1250kVA 频率电压转换装置 出口美国设备测试供电山东科嘉电气出品，适用于出口美国设备测试供电；输入 230V/0Hz，输出 127V/2000Hz，容量 1250kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [科嘉电气690V/60Hz 转200V/400Hz 630kVA 军品级变频电源 电机出厂试验台工程配套方案](https://power.sdkjdq.com/product/product-690v-60hz-200v-400hz-630kva-4596.html)
+  - 科嘉电气690V/60Hz 转200V/400Hz 630kVA 军品级变频电源 电机出厂试验台工程配套方案，适用于电机出厂试验台；输入 690V/60Hz，输出 200V/400Hz，容量 630kVA，工程配套方案，支持非标定制。
+  - Application: 电机出厂试验台
+- [440V/50Hz 转480V/2000Hz 45kVA 三相变频电源 外贸样机演示电源可上门调试](https://power.sdkjdq.com/product/product-440v-50hz-480v-2000hz-45kva-4597.html)
+  - 440V/50Hz 转480V/2000Hz 45kVA 三相变频电源 外贸样机演示电源可上门调试，适用于外贸样机演示电源；输入 440V/50Hz，输出 480V/2000Hz，容量 45kVA，可上门调试，支持非标定制。
+  - Application: 外贸样机演示电源
+- [山东科嘉电气200V/50Hz 转440V/500Hz 1kVA 频率电压转换装置 数据中心UPS测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-50hz-440v-500hz-1kva-4598.html)
+  - 山东科嘉电气200V/50Hz 转440V/500Hz 1kVA 频率电压转换装置 数据中心UPS测试山东科嘉电气出品，适用于数据中心UPS测试；输入 200V/50Hz，输出 440V/500Hz，容量 1kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 数据中心UPS测试
+- [208V/400Hz 转208V/50Hz 500kVA 船用变频电源 电动工具测试台支持非标定制](https://power.sdkjdq.com/product/product-208v-400hz-208v-50hz-500kva-4599.html)
+  - 208V/400Hz 转208V/50Hz 500kVA 船用变频电源 电动工具测试台支持非标定制，适用于电动工具测试台；输入 208V/400Hz，输出 208V/50Hz，容量 500kVA，支持非标定制，支持非标定制。
+  - Application: 电动工具测试台
+- [230V/400Hz 转220V/60Hz 3kVA 高频变频电源 电梯变频驱动测试工程配套方案](https://power.sdkjdq.com/product/product-230v-400hz-220v-60hz-3kva-4600.html)
+  - 230V/400Hz 转220V/60Hz 3kVA 高频变频电源 电梯变频驱动测试工程配套方案，适用于电梯变频驱动测试；输入 230V/400Hz，输出 220V/60Hz，容量 3kVA，工程配套方案，支持非标定制。
+  - Application: 电梯变频驱动测试
+- [240V/50Hz 转480V/2000Hz 125kVA 变频变压器 半导体设备供电工程配套方案](https://power.sdkjdq.com/product/product-240v-50hz-480v-2000hz-125kva-4601.html)
+  - 240V/50Hz 转480V/2000Hz 125kVA 变频变压器 半导体设备供电工程配套方案，适用于半导体设备供电；输入 240V/50Hz，输出 480V/2000Hz，容量 125kVA，工程配套方案，支持非标定制。
+  - Application: 半导体设备供电
+- [230V/60Hz 转110V/1000Hz 2kVA 航空地面电源 焊机电源测试现货供应](https://power.sdkjdq.com/product/product-230v-60hz-110v-1000hz-2kva-4602.html)
+  - 230V/60Hz 转110V/1000Hz 2kVA 航空地面电源 焊机电源测试现货供应，适用于焊机电源测试；输入 230V/60Hz，输出 110V/1000Hz，容量 2kVA，现货供应，支持非标定制。
+  - Application: 焊机电源测试
+- [460V/50Hz 输出575V/50Hz 稳频稳压 1500kVA 变频电源箱 电机出厂试验台现货供应](https://power.sdkjdq.com/product/product-460v-50hz-575v-50hz-1500kva-4603.html)
+  - 460V/50Hz 输出575V/50Hz 稳频稳压 1500kVA 变频电源箱 电机出厂试验台现货供应，适用于电机出厂试验台；输入 460V/50Hz，输出 575V/50Hz，容量 1500kVA，现货供应，支持非标定制。
+  - Application: 电机出厂试验台
+- [科嘉电气440V/50Hz 转200V/60Hz 150kVA 变压器测试电源 电梯变频驱动测试厂家直销](https://power.sdkjdq.com/product/product-440v-50hz-200v-60hz-150kva-4604.html)
+  - 科嘉电气440V/50Hz 转200V/60Hz 150kVA 变压器测试电源 电梯变频驱动测试厂家直销，适用于电梯变频驱动测试；输入 440V/50Hz，输出 200V/60Hz，容量 150kVA，厂家直销，支持非标定制。
+  - Application: 电梯变频驱动测试
+- [科嘉电气415V/50Hz 输出240V/50Hz 稳频稳压 50kVA 可编程交流电源 CNC加工中心配套山东科嘉电气出品](https://power.sdkjdq.com/product/product-415v-50hz-240v-50hz-50kva-4605.html)
+  - 科嘉电气415V/50Hz 输出240V/50Hz 稳频稳压 50kVA 可编程交流电源 CNC加工中心配套山东科嘉电气出品，适用于CNC加工中心配套；输入 415V/50Hz，输出 240V/50Hz，容量 50kVA，山东科嘉电气出品，支持非标定制。
+  - Application: CNC加工中心配套
+- [690V/60Hz 转380V/400Hz 1250kVA 工业变频电源 充电桩出厂检测现货供应](https://power.sdkjdq.com/product/product-690v-60hz-380v-400hz-1250kva-4606.html)
+  - 690V/60Hz 转380V/400Hz 1250kVA 工业变频电源 充电桩出厂检测现货供应，适用于充电桩出厂检测；输入 690V/60Hz，输出 380V/400Hz，容量 1250kVA，现货供应，支持非标定制。
+  - Application: 充电桩出厂检测
+- [380V/50Hz 输出0-1000Hz连续可调 5kVA 航空地面电源 焊机电源测试现货供应](https://power.sdkjdq.com/product/product-380v-50hz-1000hz-5kva-4607.html)
+  - 380V/50Hz 输出0-1000Hz连续可调 5kVA 航空地面电源 焊机电源测试现货供应，适用于焊机电源测试；输入 380V/50Hz，输出 575V/0Hz，容量 5kVA，现货供应，支持非标定制。
+  - Application: 焊机电源测试
+- [科嘉电气400V/50Hz 转220V/2000Hz 150kVA 工业变频电源 电机出厂试验台可上门调试](https://power.sdkjdq.com/product/product-400v-50hz-220v-2000hz-150kva-4608.html)
+  - 科嘉电气400V/50Hz 转220V/2000Hz 150kVA 工业变频电源 电机出厂试验台可上门调试，适用于电机出厂试验台；输入 400V/50Hz，输出 220V/2000Hz，容量 150kVA，可上门调试，支持非标定制。
+  - Application: 电机出厂试验台
+- [科嘉电气690V/50Hz 转440V/60Hz 3kVA 军品级变频电源 进口机床国内配套供电整机质保两年](https://power.sdkjdq.com/product/product-690v-50hz-440v-60hz-3kva-4609.html)
+  - 科嘉电气690V/50Hz 转440V/60Hz 3kVA 军品级变频电源 进口机床国内配套供电整机质保两年，适用于进口机床国内配套供电；输入 690V/50Hz，输出 440V/60Hz，容量 3kVA，整机质保两年，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [110V/60Hz 转220V/1000Hz 3kVA 船用变频电源 出口巴西设备调试整机质保两年](https://power.sdkjdq.com/product/product-110v-60hz-220v-1000hz-3kva-4610.html)
+  - 110V/60Hz 转220V/1000Hz 3kVA 船用变频电源 出口巴西设备调试整机质保两年，适用于出口巴西设备调试；输入 110V/60Hz，输出 220V/1000Hz，容量 3kVA，整机质保两年，支持非标定制。
+  - Application: 出口巴西设备调试
+- [3300V/60Hz 转200V/1000Hz 80kVA 三相变频电源 充电桩出厂检测厂家直销](https://power.sdkjdq.com/product/product-3300v-60hz-200v-1000hz-80kva-4611.html)
+  - 3300V/60Hz 转200V/1000Hz 80kVA 三相变频电源 充电桩出厂检测厂家直销，适用于充电桩出厂检测；输入 3300V/60Hz，输出 200V/1000Hz，容量 80kVA，厂家直销，支持非标定制。
+  - Application: 充电桩出厂检测
+- [山东科嘉电气240V/50Hz 转440V/1000Hz 45kVA 频率电压转换装置 焊机电源测试厂家直销](https://power.sdkjdq.com/product/product-240v-50hz-440v-1000hz-45kva-4612.html)
+  - 山东科嘉电气240V/50Hz 转440V/1000Hz 45kVA 频率电压转换装置 焊机电源测试厂家直销，适用于焊机电源测试；输入 240V/50Hz，输出 440V/1000Hz，容量 45kVA，厂家直销，支持非标定制。
+  - Application: 焊机电源测试
+- [690V/50Hz 转200V/100Hz 160kVA 变频电源箱 出口墨西哥产线配套现货供应](https://power.sdkjdq.com/product/product-690v-50hz-200v-100hz-160kva-4613.html)
+  - 690V/50Hz 转200V/100Hz 160kVA 变频电源箱 出口墨西哥产线配套现货供应，适用于出口墨西哥产线配套；输入 690V/50Hz，输出 200V/100Hz，容量 160kVA，现货供应，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [济南科嘉400V/60Hz 转400V/1000Hz 45kVA 机架式变频电源 高校实验室科研供电可上门调试](https://power.sdkjdq.com/product/product-400v-60hz-400v-1000hz-45kva-4614.html)
+  - 济南科嘉400V/60Hz 转400V/1000Hz 45kVA 机架式变频电源 高校实验室科研供电可上门调试，适用于高校实验室科研供电；输入 400V/60Hz，输出 400V/1000Hz，容量 45kVA，可上门调试，支持非标定制。
+  - Application: 高校实验室科研供电
+- [220V/50Hz 转220V/500Hz 400kVA 变压器测试电源 出口巴西设备调试现货供应](https://power.sdkjdq.com/product/product-220v-50hz-220v-500hz-400kva-4615.html)
+  - 220V/50Hz 转220V/500Hz 400kVA 变压器测试电源 出口巴西设备调试现货供应，适用于出口巴西设备调试；输入 220V/50Hz，输出 220V/500Hz，容量 400kVA，现货供应，支持非标定制。
+  - Application: 出口巴西设备调试
+- [440V/0Hz 输出2000Hz/690V 20kVA 军品级变频电源 医疗设备专用供电厂家直销](https://power.sdkjdq.com/product/product-440v-0hz-2000hz-690v-20kva-4616.html)
+  - 440V/0Hz 输出2000Hz/690V 20kVA 军品级变频电源 医疗设备专用供电厂家直销，适用于医疗设备专用供电；输入 440V/0Hz，输出 690V/2000Hz，容量 20kVA，厂家直销，支持非标定制。
+  - Application: 医疗设备专用供电
+- [208V/60Hz 转415V/400Hz 1000kVA 频率电压转换装置 出口巴西设备调试工程配套方案](https://power.sdkjdq.com/product/product-208v-60hz-415v-400hz-1000kva-4617.html)
+  - 208V/60Hz 转415V/400Hz 1000kVA 频率电压转换装置 出口巴西设备调试工程配套方案，适用于出口巴西设备调试；输入 208V/60Hz，输出 415V/400Hz，容量 1000kVA，工程配套方案，支持非标定制。
+  - Application: 出口巴西设备调试
+- [3300V/60Hz 转230V/400Hz 5kVA 岸电变频电源 水泵机组测试厂家直销](https://power.sdkjdq.com/product/product-3300v-60hz-230v-400hz-5kva-4618.html)
+  - 3300V/60Hz 转230V/400Hz 5kVA 岸电变频电源 水泵机组测试厂家直销，适用于水泵机组测试；输入 3300V/60Hz，输出 230V/400Hz，容量 5kVA，厂家直销，支持非标定制。
+  - Application: 水泵机组测试
+- [济南科嘉110V/50Hz 转460V/1000Hz 20kVA 变频电源 东南亚工厂扩产配套可上门调试](https://power.sdkjdq.com/product/product-110v-50hz-460v-1000hz-20kva-4619.html)
+  - 济南科嘉110V/50Hz 转460V/1000Hz 20kVA 变频电源 东南亚工厂扩产配套可上门调试，适用于东南亚工厂扩产配套；输入 110V/50Hz，输出 460V/1000Hz，容量 20kVA，可上门调试，支持非标定制。
+  - Application: 东南亚工厂扩产配套
+- [科嘉电气120V/60Hz 转230V/400Hz 6kVA 岸电变频电源 电梯变频驱动测试整机质保两年](https://power.sdkjdq.com/product/product-120v-60hz-230v-400hz-6kva-4620.html)
+  - 科嘉电气120V/60Hz 转230V/400Hz 6kVA 岸电变频电源 电梯变频驱动测试整机质保两年，适用于电梯变频驱动测试；输入 120V/60Hz，输出 230V/400Hz，容量 6kVA，整机质保两年，支持非标定制。
+  - Application: 电梯变频驱动测试
+- [400V/50Hz 转600V/1000Hz 15kVA 航空地面电源 出口沙特项目供电整机质保两年](https://power.sdkjdq.com/product/product-400v-50hz-600v-1000hz-15kva-4621.html)
+  - 400V/50Hz 转600V/1000Hz 15kVA 航空地面电源 出口沙特项目供电整机质保两年，适用于出口沙特项目供电；输入 400V/50Hz，输出 600V/1000Hz，容量 15kVA，整机质保两年，支持非标定制。
+  - Application: 出口沙特项目供电
+- [110V/50Hz 输出230V/50Hz 稳频稳压 150kVA 变频电源 电动工具测试台工程配套方案](https://power.sdkjdq.com/product/product-110v-50hz-230v-50hz-150kva-4622.html)
+  - 110V/50Hz 输出230V/50Hz 稳频稳压 150kVA 变频电源 电动工具测试台工程配套方案，适用于电动工具测试台；输入 110V/50Hz，输出 230V/50Hz，容量 150kVA，工程配套方案，支持非标定制。
+  - Application: 电动工具测试台
+- [380V/50Hz 转220V/1000Hz 50kVA 大功率变频电源 变压器空载短路试验可提供选型方案](https://power.sdkjdq.com/product/product-380v-50hz-220v-1000hz-50kva-4623.html)
+  - 380V/50Hz 转220V/1000Hz 50kVA 大功率变频电源 变压器空载短路试验可提供选型方案，适用于变压器空载短路试验；输入 380V/50Hz，输出 220V/1000Hz，容量 50kVA，可提供选型方案，支持非标定制。
+  - Application: 变压器空载短路试验
+- [380V/50Hz 转440V/400Hz 500kVA 实验室变频电源 出口巴西设备调试现货供应](https://power.sdkjdq.com/product/product-380v-50hz-440v-400hz-500kva-4624.html)
+  - 380V/50Hz 转440V/400Hz 500kVA 实验室变频电源 出口巴西设备调试现货供应，适用于出口巴西设备调试；输入 380V/50Hz，输出 440V/400Hz，容量 500kVA，现货供应，支持非标定制。
+  - Application: 出口巴西设备调试
+- [山东科嘉电气220V/50Hz 转415V/200Hz 100kVA 机架式变频电源 进口机床国内配套供电可上门调试](https://power.sdkjdq.com/product/product-220v-50hz-415v-200hz-100kva-4625.html)
+  - 山东科嘉电气220V/50Hz 转415V/200Hz 100kVA 机架式变频电源 进口机床国内配套供电可上门调试，适用于进口机床国内配套供电；输入 220V/50Hz，输出 415V/200Hz，容量 100kVA，可上门调试，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [110V/60Hz 输出240V/60Hz 稳频稳压 5kVA 可编程交流电源 航空维修地面电源支持非标定制](https://power.sdkjdq.com/product/product-110v-60hz-240v-60hz-5kva-4626.html)
+  - 110V/60Hz 输出240V/60Hz 稳频稳压 5kVA 可编程交流电源 航空维修地面电源支持非标定制，适用于航空维修地面电源；输入 110V/60Hz，输出 240V/60Hz，容量 5kVA，支持非标定制，支持非标定制。
+  - Application: 航空维修地面电源
+- [山东科嘉电气690V/400Hz 转208V/50Hz 160kVA 变频电源 轨道交通辅助供电厂家直销](https://power.sdkjdq.com/product/product-690v-400hz-208v-50hz-160kva-4627.html)
+  - 山东科嘉电气690V/400Hz 转208V/50Hz 160kVA 变频电源 轨道交通辅助供电厂家直销，适用于轨道交通辅助供电；输入 690V/400Hz，输出 208V/50Hz，容量 160kVA，厂家直销，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [690V/50Hz 输出127V/50Hz 稳频稳压 160kVA 船用变频电源 高校实验室科研供电可提供选型方案](https://power.sdkjdq.com/product/product-690v-50hz-127v-50hz-160kva-4628.html)
+  - 690V/50Hz 输出127V/50Hz 稳频稳压 160kVA 船用变频电源 高校实验室科研供电可提供选型方案，适用于高校实验室科研供电；输入 690V/50Hz，输出 127V/50Hz，容量 160kVA，可提供选型方案，支持非标定制。
+  - Application: 高校实验室科研供电
+- [380V/50Hz 转240V/500Hz 2000kVA 高频变频电源 风电变流器测试平台厂家直销](https://power.sdkjdq.com/product/product-380v-50hz-240v-500hz-2000kva-4629.html)
+  - 380V/50Hz 转240V/500Hz 2000kVA 高频变频电源 风电变流器测试平台厂家直销，适用于风电变流器测试平台；输入 380V/50Hz，输出 240V/500Hz，容量 2000kVA，厂家直销，支持非标定制。
+  - Application: 风电变流器测试平台
+- [600V/400Hz 转120V/50Hz 160kVA 频率电压转换装置 轨道交通辅助供电整机质保两年](https://power.sdkjdq.com/product/product-600v-400hz-120v-50hz-160kva-4630.html)
+  - 600V/400Hz 转120V/50Hz 160kVA 频率电压转换装置 轨道交通辅助供电整机质保两年，适用于轨道交通辅助供电；输入 600V/400Hz，输出 120V/50Hz，容量 160kVA，整机质保两年，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [230V/50Hz 转460V/60Hz 5kVA 单相变频电源 光伏逆变器并网测试支持非标定制](https://power.sdkjdq.com/product/product-230v-50hz-460v-60hz-5kva-4631.html)
+  - 230V/50Hz 转460V/60Hz 5kVA 单相变频电源 光伏逆变器并网测试支持非标定制，适用于光伏逆变器并网测试；输入 230V/50Hz，输出 460V/60Hz，容量 5kVA，支持非标定制，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [480V/50Hz 转690V/500Hz 150kVA 稳频稳压电源 CNC加工中心配套工程配套方案](https://power.sdkjdq.com/product/product-480v-50hz-690v-500hz-150kva-4632.html)
+  - 480V/50Hz 转690V/500Hz 150kVA 稳频稳压电源 CNC加工中心配套工程配套方案，适用于CNC加工中心配套；输入 480V/50Hz，输出 690V/500Hz，容量 150kVA，工程配套方案，支持非标定制。
+  - Application: CNC加工中心配套
+- [220V/50Hz 转440V/200Hz 3kVA 变频电源 半导体设备供电可上门调试](https://power.sdkjdq.com/product/product-220v-50hz-440v-200hz-3kva-4633.html)
+  - 220V/50Hz 转440V/200Hz 3kVA 变频电源 半导体设备供电可上门调试，适用于半导体设备供电；输入 220V/50Hz，输出 440V/200Hz，容量 3kVA，可上门调试，支持非标定制。
+  - Application: 半导体设备供电
+- [415V/50Hz 转220V/500Hz 1kVA 大功率变频电源 轨道交通辅助供电厂家直销](https://power.sdkjdq.com/product/product-415v-50hz-220v-500hz-1kva-4634.html)
+  - 415V/50Hz 转220V/500Hz 1kVA 大功率变频电源 轨道交通辅助供电厂家直销，适用于轨道交通辅助供电；输入 415V/50Hz，输出 220V/500Hz，容量 1kVA，厂家直销，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [山东科嘉电气110V/50Hz 转690V/200Hz 50kVA 稳频稳压电源 外贸样机演示电源可上门调试](https://power.sdkjdq.com/product/product-110v-50hz-690v-200hz-50kva-4635.html)
+  - 山东科嘉电气110V/50Hz 转690V/200Hz 50kVA 稳频稳压电源 外贸样机演示电源可上门调试，适用于外贸样机演示电源；输入 110V/50Hz，输出 690V/200Hz，容量 50kVA，可上门调试，支持非标定制。
+  - Application: 外贸样机演示电源
+- [200V/60Hz 转110V/50Hz 6kVA 工业变频电源 水泵机组测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-60hz-110v-50hz-6kva-4636.html)
+  - 200V/60Hz 转110V/50Hz 6kVA 工业变频电源 水泵机组测试山东科嘉电气出品，适用于水泵机组测试；输入 200V/60Hz，输出 110V/50Hz，容量 6kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 水泵机组测试
+- [480V/400Hz 转208V/60Hz 1000kVA 航空地面电源 CNC加工中心配套支持非标定制](https://power.sdkjdq.com/product/product-480v-400hz-208v-60hz-1000kva-4637.html)
+  - 480V/400Hz 转208V/60Hz 1000kVA 航空地面电源 CNC加工中心配套支持非标定制，适用于CNC加工中心配套；输入 480V/400Hz，输出 208V/60Hz，容量 1000kVA，支持非标定制，支持非标定制。
+  - Application: CNC加工中心配套
+- [380V/50Hz 输出0-400Hz连续可调 250kVA 大功率变频电源 出口墨西哥产线配套现货供应](https://power.sdkjdq.com/product/product-380v-50hz-400hz-250kva-4638.html)
+  - 380V/50Hz 输出0-400Hz连续可调 250kVA 大功率变频电源 出口墨西哥产线配套现货供应，适用于出口墨西哥产线配套；输入 380V/50Hz，输出 127V/0Hz，容量 250kVA，现货供应，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [山东科嘉电气600V/50Hz 转110V/100Hz 10kVA 高频变频电源 船厂岸电与船用设备供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-600v-50hz-110v-100hz-10kva-4639.html)
+  - 山东科嘉电气600V/50Hz 转110V/100Hz 10kVA 高频变频电源 船厂岸电与船用设备供电山东科嘉电气出品，适用于船厂岸电与船用设备供电；输入 600V/50Hz，输出 110V/100Hz，容量 10kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [济南科嘉230V/400Hz 转460V/60Hz 30kVA 变频电源箱 压缩机试验台支持非标定制](https://power.sdkjdq.com/product/product-230v-400hz-460v-60hz-30kva-4640.html)
+  - 济南科嘉230V/400Hz 转460V/60Hz 30kVA 变频电源箱 压缩机试验台支持非标定制，适用于压缩机试验台；输入 230V/400Hz，输出 460V/60Hz，容量 30kVA，支持非标定制，支持非标定制。
+  - Application: 压缩机试验台
+- [230V/50Hz 转240V/2000Hz 3kVA 岸电变频电源 医疗设备专用供电厂家直销](https://power.sdkjdq.com/product/product-230v-50hz-240v-2000hz-3kva-4641.html)
+  - 230V/50Hz 转240V/2000Hz 3kVA 岸电变频电源 医疗设备专用供电厂家直销，适用于医疗设备专用供电；输入 230V/50Hz，输出 240V/2000Hz，容量 3kVA，厂家直销，支持非标定制。
+  - Application: 医疗设备专用供电
+- [山东科嘉电气240V/50Hz 转230V/1000Hz 400kVA 单相变频电源 轨道交通辅助供电厂家直销](https://power.sdkjdq.com/product/product-240v-50hz-230v-1000hz-400kva-4642.html)
+  - 山东科嘉电气240V/50Hz 转230V/1000Hz 400kVA 单相变频电源 轨道交通辅助供电厂家直销，适用于轨道交通辅助供电；输入 240V/50Hz，输出 230V/1000Hz，容量 400kVA，厂家直销，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [460V/50Hz 转220V/60Hz 800kVA 船用变频电源 高校实验室科研供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-460v-50hz-220v-60hz-800kva-4643.html)
+  - 460V/50Hz 转220V/60Hz 800kVA 船用变频电源 高校实验室科研供电山东科嘉电气出品，适用于高校实验室科研供电；输入 460V/50Hz，输出 220V/60Hz，容量 800kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 高校实验室科研供电
+- [220V/0Hz 输出2000Hz/127V 250kVA 变频电源 电机出厂试验台山东科嘉电气出品](https://power.sdkjdq.com/product/product-220v-0hz-2000hz-127v-250kva-4644.html)
+  - 220V/0Hz 输出2000Hz/127V 250kVA 变频电源 电机出厂试验台山东科嘉电气出品，适用于电机出厂试验台；输入 220V/0Hz，输出 127V/2000Hz，容量 250kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 电机出厂试验台
+- [科嘉电气690V/60Hz 转120V/50Hz 500kVA 工业变频电源 船厂岸电与船用设备供电现货供应](https://power.sdkjdq.com/product/product-690v-60hz-120v-50hz-500kva-4645.html)
+  - 科嘉电气690V/60Hz 转120V/50Hz 500kVA 工业变频电源 船厂岸电与船用设备供电现货供应，适用于船厂岸电与船用设备供电；输入 690V/60Hz，输出 120V/50Hz，容量 500kVA，现货供应，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [济南科嘉230V/50Hz 输出0-400Hz连续可调 160kVA 频率电压转换装置 医疗设备专用供电支持非标定制](https://power.sdkjdq.com/product/product-230v-50hz-400hz-160kva-4646.html)
+  - 济南科嘉230V/50Hz 输出0-400Hz连续可调 160kVA 频率电压转换装置 医疗设备专用供电支持非标定制，适用于医疗设备专用供电；输入 230V/50Hz，输出 480V/0Hz，容量 160kVA，支持非标定制，支持非标定制。
+  - Application: 医疗设备专用供电
+- [460V/50Hz 输出600V/50Hz 稳频稳压 3kVA 实验室变频电源 外贸样机演示电源可上门调试](https://power.sdkjdq.com/product/product-460v-50hz-600v-50hz-3kva-4647.html)
+  - 460V/50Hz 输出600V/50Hz 稳频稳压 3kVA 实验室变频电源 外贸样机演示电源可上门调试，适用于外贸样机演示电源；输入 460V/50Hz，输出 600V/50Hz，容量 3kVA，可上门调试，支持非标定制。
+  - Application: 外贸样机演示电源
+- [400V/50Hz 转230V/1000Hz 20kVA 机架式变频电源 家电出口检测线整机质保两年](https://power.sdkjdq.com/product/product-400v-50hz-230v-1000hz-20kva-4648.html)
+  - 400V/50Hz 转230V/1000Hz 20kVA 机架式变频电源 家电出口检测线整机质保两年，适用于家电出口检测线；输入 400V/50Hz，输出 230V/1000Hz，容量 20kVA，整机质保两年，支持非标定制。
+  - Application: 家电出口检测线
+- [济南科嘉208V/50Hz 转208V/200Hz 10kVA 工业变频电源 石油钻井平台供电支持非标定制](https://power.sdkjdq.com/product/product-208v-50hz-208v-200hz-10kva-4649.html)
+  - 济南科嘉208V/50Hz 转208V/200Hz 10kVA 工业变频电源 石油钻井平台供电支持非标定制，适用于石油钻井平台供电；输入 208V/50Hz，输出 208V/200Hz，容量 10kVA，支持非标定制，支持非标定制。
+  - Application: 石油钻井平台供电
+- [230V/400Hz 转200V/60Hz 30kVA 船用变频电源 变压器空载短路试验山东科嘉电气出品](https://power.sdkjdq.com/product/product-230v-400hz-200v-60hz-30kva-4650.html)
+  - 230V/400Hz 转200V/60Hz 30kVA 船用变频电源 变压器空载短路试验山东科嘉电气出品，适用于变压器空载短路试验；输入 230V/400Hz，输出 200V/60Hz，容量 30kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 变压器空载短路试验
+- [110V/50Hz 转480V/500Hz 200kVA 交流恒流源 东南亚工厂扩产配套支持非标定制](https://power.sdkjdq.com/product/product-110v-50hz-480v-500hz-200kva-4651.html)
+  - 110V/50Hz 转480V/500Hz 200kVA 交流恒流源 东南亚工厂扩产配套支持非标定制，适用于东南亚工厂扩产配套；输入 110V/50Hz，输出 480V/500Hz，容量 200kVA，支持非标定制，支持非标定制。
+  - Application: 东南亚工厂扩产配套
+- [208V/60Hz 转230V/400Hz 5kVA 船用变频电源 船厂岸电与船用设备供电工程配套方案](https://power.sdkjdq.com/product/product-208v-60hz-230v-400hz-5kva-4652.html)
+  - 208V/60Hz 转230V/400Hz 5kVA 船用变频电源 船厂岸电与船用设备供电工程配套方案，适用于船厂岸电与船用设备供电；输入 208V/60Hz，输出 230V/400Hz，容量 5kVA，工程配套方案，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [600V/50Hz 转415V/1000Hz 300kVA 交流恒流源 电机出厂试验台可提供选型方案](https://power.sdkjdq.com/product/product-600v-50hz-415v-1000hz-300kva-4653.html)
+  - 600V/50Hz 转415V/1000Hz 300kVA 交流恒流源 电机出厂试验台可提供选型方案，适用于电机出厂试验台；输入 600V/50Hz，输出 415V/1000Hz，容量 300kVA，可提供选型方案，支持非标定制。
+  - Application: 电机出厂试验台
+- [科嘉电气480V/60Hz 转460V/1000Hz 20kVA 变压器测试电源 出口沙特项目供电可提供选型方案](https://power.sdkjdq.com/product/product-480v-60hz-460v-1000hz-20kva-4654.html)
+  - 科嘉电气480V/60Hz 转460V/1000Hz 20kVA 变压器测试电源 出口沙特项目供电可提供选型方案，适用于出口沙特项目供电；输入 480V/60Hz，输出 460V/1000Hz，容量 20kVA，可提供选型方案，支持非标定制。
+  - Application: 出口沙特项目供电
+- [3300V/50Hz 转220V/100Hz 5kVA 变频电源柜 CNC加工中心配套支持非标定制](https://power.sdkjdq.com/product/product-3300v-50hz-220v-100hz-5kva-4655.html)
+  - 3300V/50Hz 转220V/100Hz 5kVA 变频电源柜 CNC加工中心配套支持非标定制，适用于CNC加工中心配套；输入 3300V/50Hz，输出 220V/100Hz，容量 5kVA，支持非标定制，支持非标定制。
+  - Application: CNC加工中心配套
+- [460V/50Hz 转600V/100Hz 250kVA 变频电源系统 出口巴西设备调试现货供应](https://power.sdkjdq.com/product/product-460v-50hz-600v-100hz-250kva-4656.html)
+  - 460V/50Hz 转600V/100Hz 250kVA 变频电源系统 出口巴西设备调试现货供应，适用于出口巴西设备调试；输入 460V/50Hz，输出 600V/100Hz，容量 250kVA，现货供应，支持非标定制。
+  - Application: 出口巴西设备调试
+- [208V/50Hz 输出120V/50Hz 稳频稳压 2kVA 工业变频电源 变压器空载短路试验整机质保两年](https://power.sdkjdq.com/product/product-208v-50hz-120v-50hz-2kva-4657.html)
+  - 208V/50Hz 输出120V/50Hz 稳频稳压 2kVA 工业变频电源 变压器空载短路试验整机质保两年，适用于变压器空载短路试验；输入 208V/50Hz，输出 120V/50Hz，容量 2kVA，整机质保两年，支持非标定制。
+  - Application: 变压器空载短路试验
+- [600V/50Hz 转220V/500Hz 800kVA 大功率变频电源 焊机电源测试厂家直销](https://power.sdkjdq.com/product/product-600v-50hz-220v-500hz-800kva-4658.html)
+  - 600V/50Hz 转220V/500Hz 800kVA 大功率变频电源 焊机电源测试厂家直销，适用于焊机电源测试；输入 600V/50Hz，输出 220V/500Hz，容量 800kVA，厂家直销，支持非标定制。
+  - Application: 焊机电源测试
+- [208V/50Hz 输出220V/50Hz 稳频稳压 80kVA 电机测试专用变频电源 军工装备配套现货供应](https://power.sdkjdq.com/product/product-208v-50hz-220v-50hz-80kva-4659.html)
+  - 208V/50Hz 输出220V/50Hz 稳频稳压 80kVA 电机测试专用变频电源 军工装备配套现货供应，适用于军工装备配套；输入 208V/50Hz，输出 220V/50Hz，容量 80kVA，现货供应，支持非标定制。
+  - Application: 军工装备配套
+- [460V/50Hz 转690V/60Hz 1250kVA 航空地面电源 电梯变频驱动测试工程配套方案](https://power.sdkjdq.com/product/product-460v-50hz-690v-60hz-1250kva-4660.html)
+  - 460V/50Hz 转690V/60Hz 1250kVA 航空地面电源 电梯变频驱动测试工程配套方案，适用于电梯变频驱动测试；输入 460V/50Hz，输出 690V/60Hz，容量 1250kVA，工程配套方案，支持非标定制。
+  - Application: 电梯变频驱动测试
+- [济南科嘉690V/60Hz 输出208V/60Hz 稳频稳压 2000kVA 交流恒流源 轨道交通辅助供电可上门调试](https://power.sdkjdq.com/product/product-690v-60hz-208v-60hz-2000kva-4661.html)
+  - 济南科嘉690V/60Hz 输出208V/60Hz 稳频稳压 2000kVA 交流恒流源 轨道交通辅助供电可上门调试，适用于轨道交通辅助供电；输入 690V/60Hz，输出 208V/60Hz，容量 2000kVA，可上门调试，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [480V/400Hz 转230V/50Hz 400kVA 变压器测试电源 CNC加工中心配套现货供应](https://power.sdkjdq.com/product/product-480v-400hz-230v-50hz-400kva-4662.html)
+  - 480V/400Hz 转230V/50Hz 400kVA 变压器测试电源 CNC加工中心配套现货供应，适用于CNC加工中心配套；输入 480V/400Hz，输出 230V/50Hz，容量 400kVA，现货供应，支持非标定制。
+  - Application: CNC加工中心配套
+- [230V/60Hz 转220V/400Hz 6kVA 变频变压器 充电桩出厂检测支持非标定制](https://power.sdkjdq.com/product/product-230v-60hz-220v-400hz-6kva-4663.html)
+  - 230V/60Hz 转220V/400Hz 6kVA 变频变压器 充电桩出厂检测支持非标定制，适用于充电桩出厂检测；输入 230V/60Hz，输出 220V/400Hz，容量 6kVA，支持非标定制，支持非标定制。
+  - Application: 充电桩出厂检测
+- [415V/60Hz 转127V/400Hz 100kVA 可编程交流电源 水泵机组测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-415v-60hz-127v-400hz-100kva-4664.html)
+  - 415V/60Hz 转127V/400Hz 100kVA 可编程交流电源 水泵机组测试山东科嘉电气出品，适用于水泵机组测试；输入 415V/60Hz，输出 127V/400Hz，容量 100kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 水泵机组测试
+- [山东科嘉电气230V/60Hz 转415V/1000Hz 60kVA 岸电变频电源 数据中心UPS测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-230v-60hz-415v-1000hz-60kva-4665.html)
+  - 山东科嘉电气230V/60Hz 转415V/1000Hz 60kVA 岸电变频电源 数据中心UPS测试山东科嘉电气出品，适用于数据中心UPS测试；输入 230V/60Hz，输出 415V/1000Hz，容量 60kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 数据中心UPS测试
+- [110V/50Hz 转690V/60Hz 125kVA 频率电压转换装置 生产线老化测试现货供应](https://power.sdkjdq.com/product/product-110v-50hz-690v-60hz-125kva-4666.html)
+  - 110V/50Hz 转690V/60Hz 125kVA 频率电压转换装置 生产线老化测试现货供应，适用于生产线老化测试；输入 110V/50Hz，输出 690V/60Hz，容量 125kVA，现货供应，支持非标定制。
+  - Application: 生产线老化测试
+- [400V/60Hz 转208V/400Hz 3kVA 军品级变频电源 数据中心UPS测试厂家直销](https://power.sdkjdq.com/product/product-400v-60hz-208v-400hz-3kva-4667.html)
+  - 400V/60Hz 转208V/400Hz 3kVA 军品级变频电源 数据中心UPS测试厂家直销，适用于数据中心UPS测试；输入 400V/60Hz，输出 208V/400Hz，容量 3kVA，厂家直销，支持非标定制。
+  - Application: 数据中心UPS测试
+- [600V/50Hz 输出0-2000Hz连续可调 80kVA 机架式变频电源 船厂岸电与船用设备供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-600v-50hz-2000hz-80kva-4668.html)
+  - 600V/50Hz 输出0-2000Hz连续可调 80kVA 机架式变频电源 船厂岸电与船用设备供电山东科嘉电气出品，适用于船厂岸电与船用设备供电；输入 600V/50Hz，输出 600V/0Hz，容量 80kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [240V/50Hz 转380V/60Hz 15kVA 工业变频电源 半导体设备供电整机质保两年](https://power.sdkjdq.com/product/product-240v-50hz-380v-60hz-15kva-4669.html)
+  - 240V/50Hz 转380V/60Hz 15kVA 工业变频电源 半导体设备供电整机质保两年，适用于半导体设备供电；输入 240V/50Hz，输出 380V/60Hz，容量 15kVA，整机质保两年，支持非标定制。
+  - Application: 半导体设备供电
+- [110V/0Hz 输出2000Hz/480V 1kVA 交流恒流源 石油钻井平台供电可上门调试](https://power.sdkjdq.com/product/product-110v-0hz-2000hz-480v-1kva-4670.html)
+  - 110V/0Hz 输出2000Hz/480V 1kVA 交流恒流源 石油钻井平台供电可上门调试，适用于石油钻井平台供电；输入 110V/0Hz，输出 480V/2000Hz，容量 1kVA，可上门调试，支持非标定制。
+  - Application: 石油钻井平台供电
+- [济南科嘉230V/50Hz 输出690V/50Hz 稳频稳压 300kVA 变频电源柜 电动工具测试台工程配套方案](https://power.sdkjdq.com/product/product-230v-50hz-690v-50hz-300kva-4671.html)
+  - 济南科嘉230V/50Hz 输出690V/50Hz 稳频稳压 300kVA 变频电源柜 电动工具测试台工程配套方案，适用于电动工具测试台；输入 230V/50Hz，输出 690V/50Hz，容量 300kVA，工程配套方案，支持非标定制。
+  - Application: 电动工具测试台
+- [科嘉电气230V/50Hz 转575V/1000Hz 1000kVA 航空地面电源 压缩机试验台厂家直销](https://power.sdkjdq.com/product/product-230v-50hz-575v-1000hz-1000kva-4672.html)
+  - 科嘉电气230V/50Hz 转575V/1000Hz 1000kVA 航空地面电源 压缩机试验台厂家直销，适用于压缩机试验台；输入 230V/50Hz，输出 575V/1000Hz，容量 1000kVA，厂家直销，支持非标定制。
+  - Application: 压缩机试验台
+- [240V/60Hz 转220V/50Hz 1kVA 机架式变频电源 轨道交通辅助供电厂家直销](https://power.sdkjdq.com/product/product-240v-60hz-220v-50hz-1kva-4673.html)
+  - 240V/60Hz 转220V/50Hz 1kVA 机架式变频电源 轨道交通辅助供电厂家直销，适用于轨道交通辅助供电；输入 240V/60Hz，输出 220V/50Hz，容量 1kVA，厂家直销，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [220V/50Hz 转220V/500Hz 10kVA 变频电源系统 出口美国设备测试供电厂家直销](https://power.sdkjdq.com/product/product-220v-50hz-220v-500hz-10kva-4674.html)
+  - 220V/50Hz 转220V/500Hz 10kVA 变频电源系统 出口美国设备测试供电厂家直销，适用于出口美国设备测试供电；输入 220V/50Hz，输出 220V/500Hz，容量 10kVA，厂家直销，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [3300V/50Hz 转208V/1000Hz 500kVA 可编程交流电源 高校实验室科研供电工程配套方案](https://power.sdkjdq.com/product/product-3300v-50hz-208v-1000hz-500kva-4675.html)
+  - 3300V/50Hz 转208V/1000Hz 500kVA 可编程交流电源 高校实验室科研供电工程配套方案，适用于高校实验室科研供电；输入 3300V/50Hz，输出 208V/1000Hz，容量 500kVA，工程配套方案，支持非标定制。
+  - Application: 高校实验室科研供电
+- [科嘉电气3300V/400Hz 转120V/60Hz 80kVA 交流恒流源 风电变流器测试平台厂家直销](https://power.sdkjdq.com/product/product-3300v-400hz-120v-60hz-80kva-4676.html)
+  - 科嘉电气3300V/400Hz 转120V/60Hz 80kVA 交流恒流源 风电变流器测试平台厂家直销，适用于风电变流器测试平台；输入 3300V/400Hz，输出 120V/60Hz，容量 80kVA，厂家直销，支持非标定制。
+  - Application: 风电变流器测试平台
+- [山东科嘉电气200V/50Hz 输出0-400Hz连续可调 2000kVA 工业变频电源 航空维修地面电源山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-50hz-400hz-2000kva-4677.html)
+  - 山东科嘉电气200V/50Hz 输出0-400Hz连续可调 2000kVA 工业变频电源 航空维修地面电源山东科嘉电气出品，适用于航空维修地面电源；输入 200V/50Hz，输出 220V/0Hz，容量 2000kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 航空维修地面电源
+- [山东科嘉电气220V/50Hz 转127V/500Hz 20kVA 电机测试专用变频电源 电动工具测试台工程配套方案](https://power.sdkjdq.com/product/product-220v-50hz-127v-500hz-20kva-4678.html)
+  - 山东科嘉电气220V/50Hz 转127V/500Hz 20kVA 电机测试专用变频电源 电动工具测试台工程配套方案，适用于电动工具测试台；输入 220V/50Hz，输出 127V/500Hz，容量 20kVA，工程配套方案，支持非标定制。
+  - Application: 电动工具测试台
+- [208V/50Hz 转230V/60Hz 200kVA 机架式变频电源 光伏逆变器并网测试可上门调试](https://power.sdkjdq.com/product/product-208v-50hz-230v-60hz-200kva-4679.html)
+  - 208V/50Hz 转230V/60Hz 200kVA 机架式变频电源 光伏逆变器并网测试可上门调试，适用于光伏逆变器并网测试；输入 208V/50Hz，输出 230V/60Hz，容量 200kVA，可上门调试，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [230V/50Hz 转415V/200Hz 2kVA 电机测试专用变频电源 半导体设备供电可上门调试](https://power.sdkjdq.com/product/product-230v-50hz-415v-200hz-2kva-4680.html)
+  - 230V/50Hz 转415V/200Hz 2kVA 电机测试专用变频电源 半导体设备供电可上门调试，适用于半导体设备供电；输入 230V/50Hz，输出 415V/200Hz，容量 2kVA，可上门调试，支持非标定制。
+  - Application: 半导体设备供电
+- [科嘉电气440V/60Hz 转110V/400Hz 15kVA 三相变频电源 光伏逆变器并网测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-440v-60hz-110v-400hz-15kva-4681.html)
+  - 科嘉电气440V/60Hz 转110V/400Hz 15kVA 三相变频电源 光伏逆变器并网测试山东科嘉电气出品，适用于光伏逆变器并网测试；输入 440V/60Hz，输出 110V/400Hz，容量 15kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [440V/400Hz 转400V/60Hz 1000kVA 大功率变频电源 出口沙特项目供电可提供选型方案](https://power.sdkjdq.com/product/product-440v-400hz-400v-60hz-1000kva-4682.html)
+  - 440V/400Hz 转400V/60Hz 1000kVA 大功率变频电源 出口沙特项目供电可提供选型方案，适用于出口沙特项目供电；输入 440V/400Hz，输出 400V/60Hz，容量 1000kVA，可提供选型方案，支持非标定制。
+  - Application: 出口沙特项目供电
+- [480V/60Hz 输出400V/60Hz 稳频稳压 100kVA 变压器测试电源 半导体设备供电可提供选型方案](https://power.sdkjdq.com/product/product-480v-60hz-400v-60hz-100kva-4683.html)
+  - 480V/60Hz 输出400V/60Hz 稳频稳压 100kVA 变压器测试电源 半导体设备供电可提供选型方案，适用于半导体设备供电；输入 480V/60Hz，输出 400V/60Hz，容量 100kVA，可提供选型方案，支持非标定制。
+  - Application: 半导体设备供电
+- [460V/50Hz 转230V/60Hz 20kVA 模块化变频电源 生产线老化测试厂家直销](https://power.sdkjdq.com/product/product-460v-50hz-230v-60hz-20kva-4684.html)
+  - 460V/50Hz 转230V/60Hz 20kVA 模块化变频电源 生产线老化测试厂家直销，适用于生产线老化测试；输入 460V/50Hz，输出 230V/60Hz，容量 20kVA，厂家直销，支持非标定制。
+  - Application: 生产线老化测试
+- [3300V/50Hz 转127V/60Hz 125kVA 模块化变频电源 家电出口检测线山东科嘉电气出品](https://power.sdkjdq.com/product/product-3300v-50hz-127v-60hz-125kva-4685.html)
+  - 3300V/50Hz 转127V/60Hz 125kVA 模块化变频电源 家电出口检测线山东科嘉电气出品，适用于家电出口检测线；输入 3300V/50Hz，输出 127V/60Hz，容量 125kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 家电出口检测线
+- [380V/50Hz 转220V/60Hz 15kVA 智能程控变频电源 水泵机组测试整机质保两年](https://power.sdkjdq.com/product/product-380v-50hz-220v-60hz-15kva-4686.html)
+  - 380V/50Hz 转220V/60Hz 15kVA 智能程控变频电源 水泵机组测试整机质保两年，适用于水泵机组测试；输入 380V/50Hz，输出 220V/60Hz，容量 15kVA，整机质保两年，支持非标定制。
+  - Application: 水泵机组测试
+- [400V/400Hz 转575V/50Hz 300kVA 频率电压转换装置 风电变流器测试平台山东科嘉电气出品](https://power.sdkjdq.com/product/product-400v-400hz-575v-50hz-300kva-4687.html)
+  - 400V/400Hz 转575V/50Hz 300kVA 频率电压转换装置 风电变流器测试平台山东科嘉电气出品，适用于风电变流器测试平台；输入 400V/400Hz，输出 575V/50Hz，容量 300kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 风电变流器测试平台
+- [440V/50Hz 转220V/400Hz 80kVA 大功率变频电源 海外工厂整线配套可上门调试](https://power.sdkjdq.com/product/product-440v-50hz-220v-400hz-80kva-4688.html)
+  - 440V/50Hz 转220V/400Hz 80kVA 大功率变频电源 海外工厂整线配套可上门调试，适用于海外工厂整线配套；输入 440V/50Hz，输出 220V/400Hz，容量 80kVA，可上门调试，支持非标定制。
+  - Application: 海外工厂整线配套
+- [380V/60Hz 转400V/50Hz 30kVA 变频电源 压缩机试验台工程配套方案](https://power.sdkjdq.com/product/product-380v-60hz-400v-50hz-30kva-4689.html)
+  - 380V/60Hz 转400V/50Hz 30kVA 变频电源 压缩机试验台工程配套方案，适用于压缩机试验台；输入 380V/60Hz，输出 400V/50Hz，容量 30kVA，工程配套方案，支持非标定制。
+  - Application: 压缩机试验台
+- [科嘉电气220V/50Hz 输出0-2000Hz连续可调 160kVA 变频电源箱 军工装备配套可提供选型方案](https://power.sdkjdq.com/product/product-220v-50hz-2000hz-160kva-4690.html)
+  - 科嘉电气220V/50Hz 输出0-2000Hz连续可调 160kVA 变频电源箱 军工装备配套可提供选型方案，适用于军工装备配套；输入 220V/50Hz，输出 440V/0Hz，容量 160kVA，可提供选型方案，支持非标定制。
+  - Application: 军工装备配套
+- [380V/50Hz 转127V/500Hz 1kVA 稳频稳压电源 进口机床国内配套供电厂家直销](https://power.sdkjdq.com/product/product-380v-50hz-127v-500hz-1kva-4691.html)
+  - 380V/50Hz 转127V/500Hz 1kVA 稳频稳压电源 进口机床国内配套供电厂家直销，适用于进口机床国内配套供电；输入 380V/50Hz，输出 127V/500Hz，容量 1kVA，厂家直销，支持非标定制。
+  - Application: 进口机床国内配套供电
+- [济南科嘉690V/50Hz 转460V/60Hz 200kVA 实验室变频电源 船厂岸电与船用设备供电现货供应](https://power.sdkjdq.com/product/product-690v-50hz-460v-60hz-200kva-4692.html)
+  - 济南科嘉690V/50Hz 转460V/60Hz 200kVA 实验室变频电源 船厂岸电与船用设备供电现货供应，适用于船厂岸电与船用设备供电；输入 690V/50Hz，输出 460V/60Hz，容量 200kVA，现货供应，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [380V/50Hz 输出208V/50Hz 稳频稳压 1250kVA 实验室变频电源 半导体设备供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-380v-50hz-208v-50hz-1250kva-4693.html)
+  - 380V/50Hz 输出208V/50Hz 稳频稳压 1250kVA 实验室变频电源 半导体设备供电山东科嘉电气出品，适用于半导体设备供电；输入 380V/50Hz，输出 208V/50Hz，容量 1250kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 半导体设备供电
+- [山东科嘉电气200V/60Hz 输出415V/60Hz 稳频稳压 60kVA 交流恒流源 轨道交通辅助供电现货供应](https://power.sdkjdq.com/product/product-200v-60hz-415v-60hz-60kva-4694.html)
+  - 山东科嘉电气200V/60Hz 输出415V/60Hz 稳频稳压 60kVA 交流恒流源 轨道交通辅助供电现货供应，适用于轨道交通辅助供电；输入 200V/60Hz，输出 415V/60Hz，容量 60kVA，现货供应，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [110V/50Hz 输出0-400Hz连续可调 250kVA 变频电源箱 航空维修地面电源整机质保两年](https://power.sdkjdq.com/product/product-110v-50hz-400hz-250kva-4695.html)
+  - 110V/50Hz 输出0-400Hz连续可调 250kVA 变频电源箱 航空维修地面电源整机质保两年，适用于航空维修地面电源；输入 110V/50Hz，输出 415V/0Hz，容量 250kVA，整机质保两年，支持非标定制。
+  - Application: 航空维修地面电源
+- [济南科嘉120V/400Hz 转440V/50Hz 800kVA 高频变频电源 出口墨西哥产线配套现货供应](https://power.sdkjdq.com/product/product-120v-400hz-440v-50hz-800kva-4696.html)
+  - 济南科嘉120V/400Hz 转440V/50Hz 800kVA 高频变频电源 出口墨西哥产线配套现货供应，适用于出口墨西哥产线配套；输入 120V/400Hz，输出 440V/50Hz，容量 800kVA，现货供应，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [200V/60Hz 输出200V/60Hz 稳频稳压 500kVA 岸电变频电源 出口墨西哥产线配套整机质保两年](https://power.sdkjdq.com/product/product-200v-60hz-200v-60hz-500kva-4697.html)
+  - 200V/60Hz 输出200V/60Hz 稳频稳压 500kVA 岸电变频电源 出口墨西哥产线配套整机质保两年，适用于出口墨西哥产线配套；输入 200V/60Hz，输出 200V/60Hz，容量 500kVA，整机质保两年，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [山东科嘉电气460V/50Hz 输出0-1000Hz连续可调 10kVA 变压器测试电源 半导体设备供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-460v-50hz-1000hz-10kva-4698.html)
+  - 山东科嘉电气460V/50Hz 输出0-1000Hz连续可调 10kVA 变压器测试电源 半导体设备供电山东科嘉电气出品，适用于半导体设备供电；输入 460V/50Hz，输出 440V/0Hz，容量 10kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 半导体设备供电
+- [山东科嘉电气400V/50Hz 转415V/500Hz 15kVA 军品级变频电源 东南亚工厂扩产配套整机质保两年](https://power.sdkjdq.com/product/product-400v-50hz-415v-500hz-15kva-4699.html)
+  - 山东科嘉电气400V/50Hz 转415V/500Hz 15kVA 军品级变频电源 东南亚工厂扩产配套整机质保两年，适用于东南亚工厂扩产配套；输入 400V/50Hz，输出 415V/500Hz，容量 15kVA，整机质保两年，支持非标定制。
+  - Application: 东南亚工厂扩产配套
+- [科嘉电气415V/50Hz 转600V/500Hz 2kVA 航空地面电源 生产线老化测试可上门调试](https://power.sdkjdq.com/product/product-415v-50hz-600v-500hz-2kva-4700.html)
+  - 科嘉电气415V/50Hz 转600V/500Hz 2kVA 航空地面电源 生产线老化测试可上门调试，适用于生产线老化测试；输入 415V/50Hz，输出 600V/500Hz，容量 2kVA，可上门调试，支持非标定制。
+  - Application: 生产线老化测试
+- [415V/50Hz 转120V/200Hz 1250kVA 岸电变频电源 充电桩出厂检测可上门调试](https://power.sdkjdq.com/product/product-415v-50hz-120v-200hz-1250kva-4701.html)
+  - 415V/50Hz 转120V/200Hz 1250kVA 岸电变频电源 充电桩出厂检测可上门调试，适用于充电桩出厂检测；输入 415V/50Hz，输出 120V/200Hz，容量 1250kVA，可上门调试，支持非标定制。
+  - Application: 充电桩出厂检测
+- [480V/50Hz 转110V/400Hz 3kVA 可编程交流电源 压缩机试验台可提供选型方案](https://power.sdkjdq.com/product/product-480v-50hz-110v-400hz-3kva-4702.html)
+  - 480V/50Hz 转110V/400Hz 3kVA 可编程交流电源 压缩机试验台可提供选型方案，适用于压缩机试验台；输入 480V/50Hz，输出 110V/400Hz，容量 3kVA，可提供选型方案，支持非标定制。
+  - Application: 压缩机试验台
+- [120V/50Hz 转690V/2000Hz 1000kVA 变频电源柜 出口巴西设备调试可上门调试](https://power.sdkjdq.com/product/product-120v-50hz-690v-2000hz-1000kva-4703.html)
+  - 120V/50Hz 转690V/2000Hz 1000kVA 变频电源柜 出口巴西设备调试可上门调试，适用于出口巴西设备调试；输入 120V/50Hz，输出 690V/2000Hz，容量 1000kVA，可上门调试，支持非标定制。
+  - Application: 出口巴西设备调试
+- [208V/400Hz 转230V/60Hz 50kVA 变频电源 出口沙特项目供电支持非标定制](https://power.sdkjdq.com/product/product-208v-400hz-230v-60hz-50kva-4704.html)
+  - 208V/400Hz 转230V/60Hz 50kVA 变频电源 出口沙特项目供电支持非标定制，适用于出口沙特项目供电；输入 208V/400Hz，输出 230V/60Hz，容量 50kVA，支持非标定制，支持非标定制。
+  - Application: 出口沙特项目供电
+- [120V/0Hz 输出2000Hz/440V 30kVA 调频调压电源 焊机电源测试支持非标定制](https://power.sdkjdq.com/product/product-120v-0hz-2000hz-440v-30kva-4705.html)
+  - 120V/0Hz 输出2000Hz/440V 30kVA 调频调压电源 焊机电源测试支持非标定制，适用于焊机电源测试；输入 120V/0Hz，输出 440V/2000Hz，容量 30kVA，支持非标定制，支持非标定制。
+  - Application: 焊机电源测试
+- [山东科嘉电气460V/50Hz 转220V/60Hz 250kVA 变压器测试电源 外贸样机演示电源工程配套方案](https://power.sdkjdq.com/product/product-460v-50hz-220v-60hz-250kva-4706.html)
+  - 山东科嘉电气460V/50Hz 转220V/60Hz 250kVA 变压器测试电源 外贸样机演示电源工程配套方案，适用于外贸样机演示电源；输入 460V/50Hz，输出 220V/60Hz，容量 250kVA，工程配套方案，支持非标定制。
+  - Application: 外贸样机演示电源
+- [山东科嘉电气220V/60Hz 转690V/50Hz 250kVA 岸电变频电源 充电桩出厂检测整机质保两年](https://power.sdkjdq.com/product/product-220v-60hz-690v-50hz-250kva-4707.html)
+  - 山东科嘉电气220V/60Hz 转690V/50Hz 250kVA 岸电变频电源 充电桩出厂检测整机质保两年，适用于充电桩出厂检测；输入 220V/60Hz，输出 690V/50Hz，容量 250kVA，整机质保两年，支持非标定制。
+  - Application: 充电桩出厂检测
+- [济南科嘉110V/0Hz 输出2000Hz/415V 1000kVA 工业变频电源 焊机电源测试可上门调试](https://power.sdkjdq.com/product/product-110v-0hz-2000hz-415v-1000kva-4708.html)
+  - 济南科嘉110V/0Hz 输出2000Hz/415V 1000kVA 工业变频电源 焊机电源测试可上门调试，适用于焊机电源测试；输入 110V/0Hz，输出 415V/2000Hz，容量 1000kVA，可上门调试，支持非标定制。
+  - Application: 焊机电源测试
+- [380V/400Hz 转600V/60Hz 20kVA 三相变频电源 电动工具测试台可提供选型方案](https://power.sdkjdq.com/product/product-380v-400hz-600v-60hz-20kva-4709.html)
+  - 380V/400Hz 转600V/60Hz 20kVA 三相变频电源 电动工具测试台可提供选型方案，适用于电动工具测试台；输入 380V/400Hz，输出 600V/60Hz，容量 20kVA，可提供选型方案，支持非标定制。
+  - Application: 电动工具测试台
+- [120V/400Hz 转400V/60Hz 160kVA 单相变频电源 船厂岸电与船用设备供电可提供选型方案](https://power.sdkjdq.com/product/product-120v-400hz-400v-60hz-160kva-4710.html)
+  - 120V/400Hz 转400V/60Hz 160kVA 单相变频电源 船厂岸电与船用设备供电可提供选型方案，适用于船厂岸电与船用设备供电；输入 120V/400Hz，输出 400V/60Hz，容量 160kVA，可提供选型方案，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [200V/50Hz 转400V/1000Hz 6kVA 调频调压电源 生产线老化测试可提供选型方案](https://power.sdkjdq.com/product/product-200v-50hz-400v-1000hz-6kva-4711.html)
+  - 200V/50Hz 转400V/1000Hz 6kVA 调频调压电源 生产线老化测试可提供选型方案，适用于生产线老化测试；输入 200V/50Hz，输出 400V/1000Hz，容量 6kVA，可提供选型方案，支持非标定制。
+  - Application: 生产线老化测试
+- [440V/400Hz 转220V/50Hz 100kVA 变频电源系统 出口美国设备测试供电可上门调试](https://power.sdkjdq.com/product/product-440v-400hz-220v-50hz-100kva-4712.html)
+  - 440V/400Hz 转220V/50Hz 100kVA 变频电源系统 出口美国设备测试供电可上门调试，适用于出口美国设备测试供电；输入 440V/400Hz，输出 220V/50Hz，容量 100kVA，可上门调试，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [120V/50Hz 转600V/60Hz 630kVA 变频电源系统 外贸样机演示电源现货供应](https://power.sdkjdq.com/product/product-120v-50hz-600v-60hz-630kva-4713.html)
+  - 120V/50Hz 转600V/60Hz 630kVA 变频电源系统 外贸样机演示电源现货供应，适用于外贸样机演示电源；输入 120V/50Hz，输出 600V/60Hz，容量 630kVA，现货供应，支持非标定制。
+  - Application: 外贸样机演示电源
+- [460V/60Hz 输出120V/60Hz 稳频稳压 300kVA 实验室变频电源 生产线老化测试支持非标定制](https://power.sdkjdq.com/product/product-460v-60hz-120v-60hz-300kva-4714.html)
+  - 460V/60Hz 输出120V/60Hz 稳频稳压 300kVA 实验室变频电源 生产线老化测试支持非标定制，适用于生产线老化测试；输入 460V/60Hz，输出 120V/60Hz，容量 300kVA，支持非标定制，支持非标定制。
+  - Application: 生产线老化测试
+- [460V/60Hz 转690V/400Hz 100kVA 军品级变频电源 航空维修地面电源支持非标定制](https://power.sdkjdq.com/product/product-460v-60hz-690v-400hz-100kva-4715.html)
+  - 460V/60Hz 转690V/400Hz 100kVA 军品级变频电源 航空维修地面电源支持非标定制，适用于航空维修地面电源；输入 460V/60Hz，输出 690V/400Hz，容量 100kVA，支持非标定制，支持非标定制。
+  - Application: 航空维修地面电源
+- [380V/400Hz 转480V/50Hz 20kVA 调频调压电源 生产线老化测试厂家直销](https://power.sdkjdq.com/product/product-380v-400hz-480v-50hz-20kva-4716.html)
+  - 380V/400Hz 转480V/50Hz 20kVA 调频调压电源 生产线老化测试厂家直销，适用于生产线老化测试；输入 380V/400Hz，输出 480V/50Hz，容量 20kVA，厂家直销，支持非标定制。
+  - Application: 生产线老化测试
+- [120V/50Hz 输出0-1000Hz连续可调 630kVA 岸电变频电源 变压器空载短路试验可提供选型方案](https://power.sdkjdq.com/product/product-120v-50hz-1000hz-630kva-4717.html)
+  - 120V/50Hz 输出0-1000Hz连续可调 630kVA 岸电变频电源 变压器空载短路试验可提供选型方案，适用于变压器空载短路试验；输入 120V/50Hz，输出 575V/0Hz，容量 630kVA，可提供选型方案，支持非标定制。
+  - Application: 变压器空载短路试验
+- [415V/60Hz 输出220V/60Hz 稳频稳压 10kVA 航空地面电源 出口巴西设备调试厂家直销](https://power.sdkjdq.com/product/product-415v-60hz-220v-60hz-10kva-4718.html)
+  - 415V/60Hz 输出220V/60Hz 稳频稳压 10kVA 航空地面电源 出口巴西设备调试厂家直销，适用于出口巴西设备调试；输入 415V/60Hz，输出 220V/60Hz，容量 10kVA，厂家直销，支持非标定制。
+  - Application: 出口巴西设备调试
+- [科嘉电气440V/50Hz 转575V/400Hz 300kVA 智能程控变频电源 电动工具测试台山东科嘉电气出品](https://power.sdkjdq.com/product/product-440v-50hz-575v-400hz-300kva-4719.html)
+  - 科嘉电气440V/50Hz 转575V/400Hz 300kVA 智能程控变频电源 电动工具测试台山东科嘉电气出品，适用于电动工具测试台；输入 440V/50Hz，输出 575V/400Hz，容量 300kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 电动工具测试台
+- [220V/400Hz 转440V/60Hz 10kVA 军品级变频电源 轨道交通辅助供电整机质保两年](https://power.sdkjdq.com/product/product-220v-400hz-440v-60hz-10kva-4720.html)
+  - 220V/400Hz 转440V/60Hz 10kVA 军品级变频电源 轨道交通辅助供电整机质保两年，适用于轨道交通辅助供电；输入 220V/400Hz，输出 440V/60Hz，容量 10kVA，整机质保两年，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [240V/50Hz 转575V/100Hz 6kVA 交流恒流源 充电桩出厂检测现货供应](https://power.sdkjdq.com/product/product-240v-50hz-575v-100hz-6kva-4721.html)
+  - 240V/50Hz 转575V/100Hz 6kVA 交流恒流源 充电桩出厂检测现货供应，适用于充电桩出厂检测；输入 240V/50Hz，输出 575V/100Hz，容量 6kVA，现货供应，支持非标定制。
+  - Application: 充电桩出厂检测
+- [440V/60Hz 转240V/1000Hz 80kVA 单相变频电源 电机出厂试验台可上门调试](https://power.sdkjdq.com/product/product-440v-60hz-240v-1000hz-80kva-4722.html)
+  - 440V/60Hz 转240V/1000Hz 80kVA 单相变频电源 电机出厂试验台可上门调试，适用于电机出厂试验台；输入 440V/60Hz，输出 240V/1000Hz，容量 80kVA，可上门调试，支持非标定制。
+  - Application: 电机出厂试验台
+- [460V/400Hz 转600V/60Hz 150kVA 变频电源 出口墨西哥产线配套工程配套方案](https://power.sdkjdq.com/product/product-460v-400hz-600v-60hz-150kva-4723.html)
+  - 460V/400Hz 转600V/60Hz 150kVA 变频电源 出口墨西哥产线配套工程配套方案，适用于出口墨西哥产线配套；输入 460V/400Hz，输出 600V/60Hz，容量 150kVA，工程配套方案，支持非标定制。
+  - Application: 出口墨西哥产线配套
+- [济南科嘉400V/50Hz 转460V/200Hz 1000kVA 变频电源 轨道交通辅助供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-400v-50hz-460v-200hz-1000kva-4724.html)
+  - 济南科嘉400V/50Hz 转460V/200Hz 1000kVA 变频电源 轨道交通辅助供电山东科嘉电气出品，适用于轨道交通辅助供电；输入 400V/50Hz，输出 460V/200Hz，容量 1000kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 轨道交通辅助供电
+- [山东科嘉电气208V/60Hz 转440V/400Hz 30kVA 变频电源 出口美国设备测试供电整机质保两年](https://power.sdkjdq.com/product/product-208v-60hz-440v-400hz-30kva-4725.html)
+  - 山东科嘉电气208V/60Hz 转440V/400Hz 30kVA 变频电源 出口美国设备测试供电整机质保两年，适用于出口美国设备测试供电；输入 208V/60Hz，输出 440V/400Hz，容量 30kVA，整机质保两年，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [240V/400Hz 转690V/50Hz 160kVA 模块化变频电源 充电桩出厂检测现货供应](https://power.sdkjdq.com/product/product-240v-400hz-690v-50hz-160kva-4726.html)
+  - 240V/400Hz 转690V/50Hz 160kVA 模块化变频电源 充电桩出厂检测现货供应，适用于充电桩出厂检测；输入 240V/400Hz，输出 690V/50Hz，容量 160kVA，现货供应，支持非标定制。
+  - Application: 充电桩出厂检测
+- [460V/50Hz 转200V/1000Hz 5kVA 大功率变频电源 出口美国设备测试供电山东科嘉电气出品](https://power.sdkjdq.com/product/product-460v-50hz-200v-1000hz-5kva-4727.html)
+  - 460V/50Hz 转200V/1000Hz 5kVA 大功率变频电源 出口美国设备测试供电山东科嘉电气出品，适用于出口美国设备测试供电；输入 460V/50Hz，输出 200V/1000Hz，容量 5kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [460V/60Hz 转440V/400Hz 10kVA 变压器测试电源 高校实验室科研供电工程配套方案](https://power.sdkjdq.com/product/product-460v-60hz-440v-400hz-10kva-4728.html)
+  - 460V/60Hz 转440V/400Hz 10kVA 变压器测试电源 高校实验室科研供电工程配套方案，适用于高校实验室科研供电；输入 460V/60Hz，输出 440V/400Hz，容量 10kVA，工程配套方案，支持非标定制。
+  - Application: 高校实验室科研供电
+- [3300V/50Hz 转240V/100Hz 60kVA 频率电压转换装置 数据中心UPS测试山东科嘉电气出品](https://power.sdkjdq.com/product/product-3300v-50hz-240v-100hz-60kva-4729.html)
+  - 3300V/50Hz 转240V/100Hz 60kVA 频率电压转换装置 数据中心UPS测试山东科嘉电气出品，适用于数据中心UPS测试；输入 3300V/50Hz，输出 240V/100Hz，容量 60kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 数据中心UPS测试
+- [山东科嘉电气220V/50Hz 转120V/1000Hz 150kVA 电机测试专用变频电源 压缩机试验台山东科嘉电气出品](https://power.sdkjdq.com/product/product-220v-50hz-120v-1000hz-150kva-4730.html)
+  - 山东科嘉电气220V/50Hz 转120V/1000Hz 150kVA 电机测试专用变频电源 压缩机试验台山东科嘉电气出品，适用于压缩机试验台；输入 220V/50Hz，输出 120V/1000Hz，容量 150kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 压缩机试验台
+- [山东科嘉电气208V/60Hz 转120V/50Hz 1000kVA 电机测试专用变频电源 风电变流器测试平台工程配套方案](https://power.sdkjdq.com/product/product-208v-60hz-120v-50hz-1000kva-4731.html)
+  - 山东科嘉电气208V/60Hz 转120V/50Hz 1000kVA 电机测试专用变频电源 风电变流器测试平台工程配套方案，适用于风电变流器测试平台；输入 208V/60Hz，输出 120V/50Hz，容量 1000kVA，工程配套方案，支持非标定制。
+  - Application: 风电变流器测试平台
+- [600V/400Hz 转460V/50Hz 20kVA 单相变频电源 船厂岸电与船用设备供电现货供应](https://power.sdkjdq.com/product/product-600v-400hz-460v-50hz-20kva-4732.html)
+  - 600V/400Hz 转460V/50Hz 20kVA 单相变频电源 船厂岸电与船用设备供电现货供应，适用于船厂岸电与船用设备供电；输入 600V/400Hz，输出 460V/50Hz，容量 20kVA，现货供应，支持非标定制。
+  - Application: 船厂岸电与船用设备供电
+- [415V/400Hz 转240V/50Hz 150kVA 交流恒流源 医疗设备专用供电工程配套方案](https://power.sdkjdq.com/product/product-415v-400hz-240v-50hz-150kva-4733.html)
+  - 415V/400Hz 转240V/50Hz 150kVA 交流恒流源 医疗设备专用供电工程配套方案，适用于医疗设备专用供电；输入 415V/400Hz，输出 240V/50Hz，容量 150kVA，工程配套方案，支持非标定制。
+  - Application: 医疗设备专用供电
+- [济南科嘉200V/50Hz 转220V/500Hz 1500kVA 实验室变频电源 数据中心UPS测试工程配套方案](https://power.sdkjdq.com/product/product-200v-50hz-220v-500hz-1500kva-4734.html)
+  - 济南科嘉200V/50Hz 转220V/500Hz 1500kVA 实验室变频电源 数据中心UPS测试工程配套方案，适用于数据中心UPS测试；输入 200V/50Hz，输出 220V/500Hz，容量 1500kVA，工程配套方案，支持非标定制。
+  - Application: 数据中心UPS测试
+- [200V/50Hz 转460V/400Hz 125kVA 单相变频电源 出口美国设备测试供电可上门调试](https://power.sdkjdq.com/product/product-200v-50hz-460v-400hz-125kva-4735.html)
+  - 200V/50Hz 转460V/400Hz 125kVA 单相变频电源 出口美国设备测试供电可上门调试，适用于出口美国设备测试供电；输入 200V/50Hz，输出 460V/400Hz，容量 125kVA，可上门调试，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [3300V/60Hz 转120V/50Hz 50kVA 稳频稳压电源 半导体设备供电工程配套方案](https://power.sdkjdq.com/product/product-3300v-60hz-120v-50hz-50kva-4736.html)
+  - 3300V/60Hz 转120V/50Hz 50kVA 稳频稳压电源 半导体设备供电工程配套方案，适用于半导体设备供电；输入 3300V/60Hz，输出 120V/50Hz，容量 50kVA，工程配套方案，支持非标定制。
+  - Application: 半导体设备供电
+- [690V/400Hz 转480V/60Hz 500kVA 电机测试专用变频电源 东南亚工厂扩产配套整机质保两年](https://power.sdkjdq.com/product/product-690v-400hz-480v-60hz-500kva-4737.html)
+  - 690V/400Hz 转480V/60Hz 500kVA 电机测试专用变频电源 东南亚工厂扩产配套整机质保两年，适用于东南亚工厂扩产配套；输入 690V/400Hz，输出 480V/60Hz，容量 500kVA，整机质保两年，支持非标定制。
+  - Application: 东南亚工厂扩产配套
+- [济南科嘉200V/0Hz 输出2000Hz/127V 2000kVA 变压器测试电源 出口巴西设备调试山东科嘉电气出品](https://power.sdkjdq.com/product/product-200v-0hz-2000hz-127v-2000kva-4738.html)
+  - 济南科嘉200V/0Hz 输出2000Hz/127V 2000kVA 变压器测试电源 出口巴西设备调试山东科嘉电气出品，适用于出口巴西设备调试；输入 200V/0Hz，输出 127V/2000Hz，容量 2000kVA，山东科嘉电气出品，支持非标定制。
+  - Application: 出口巴西设备调试
+- [济南科嘉440V/50Hz 转400V/100Hz 500kVA 三相变频电源 出口美国设备测试供电现货供应](https://power.sdkjdq.com/product/product-440v-50hz-400v-100hz-500kva-4739.html)
+  - 济南科嘉440V/50Hz 转400V/100Hz 500kVA 三相变频电源 出口美国设备测试供电现货供应，适用于出口美国设备测试供电；输入 440V/50Hz，输出 400V/100Hz，容量 500kVA，现货供应，支持非标定制。
+  - Application: 出口美国设备测试供电
+- [415V/50Hz 转110V/60Hz 2kVA 变频电源 焊机电源测试现货供应](https://power.sdkjdq.com/product/product-415v-50hz-110v-60hz-2kva-4740.html)
+  - 415V/50Hz 转110V/60Hz 2kVA 变频电源 焊机电源测试现货供应，适用于焊机电源测试；输入 415V/50Hz，输出 110V/60Hz，容量 2kVA，现货供应，支持非标定制。
+  - Application: 焊机电源测试
+- [200V/60Hz 输出480V/60Hz 稳频稳压 6kVA 变频变压器 电动工具测试台现货供应](https://power.sdkjdq.com/product/product-200v-60hz-480v-60hz-6kva-4741.html)
+  - 200V/60Hz 输出480V/60Hz 稳频稳压 6kVA 变频变压器 电动工具测试台现货供应，适用于电动工具测试台；输入 200V/60Hz，输出 480V/60Hz，容量 6kVA，现货供应，支持非标定制。
+  - Application: 电动工具测试台
+- [120V/50Hz 转230V/200Hz 1kVA 大功率变频电源 半导体设备供电现货供应](https://power.sdkjdq.com/product/product-120v-50hz-230v-200hz-1kva-4742.html)
+  - 120V/50Hz 转230V/200Hz 1kVA 大功率变频电源 半导体设备供电现货供应，适用于半导体设备供电；输入 120V/50Hz，输出 230V/200Hz，容量 1kVA，现货供应，支持非标定制。
+  - Application: 半导体设备供电
+- [208V/400Hz 转460V/60Hz 1250kVA 变频电源箱 变压器空载短路试验厂家直销](https://power.sdkjdq.com/product/product-208v-400hz-460v-60hz-1250kva-4743.html)
+  - 208V/400Hz 转460V/60Hz 1250kVA 变频电源箱 变压器空载短路试验厂家直销，适用于变压器空载短路试验；输入 208V/400Hz，输出 460V/60Hz，容量 1250kVA，厂家直销，支持非标定制。
+  - Application: 变压器空载短路试验
+- [济南科嘉600V/0Hz 输出2000Hz/208V 30kVA 岸电变频电源 生产线老化测试可提供选型方案](https://power.sdkjdq.com/product/product-600v-0hz-2000hz-208v-30kva-4744.html)
+  - 济南科嘉600V/0Hz 输出2000Hz/208V 30kVA 岸电变频电源 生产线老化测试可提供选型方案，适用于生产线老化测试；输入 600V/0Hz，输出 208V/2000Hz，容量 30kVA，可提供选型方案，支持非标定制。
+  - Application: 生产线老化测试
+- [济南科嘉230V/50Hz 转480V/200Hz 20kVA 三相变频电源 数据中心UPS测试可提供选型方案](https://power.sdkjdq.com/product/product-230v-50hz-480v-200hz-20kva-4745.html)
+  - 济南科嘉230V/50Hz 转480V/200Hz 20kVA 三相变频电源 数据中心UPS测试可提供选型方案，适用于数据中心UPS测试；输入 230V/50Hz，输出 480V/200Hz，容量 20kVA，可提供选型方案，支持非标定制。
+  - Application: 数据中心UPS测试
+- [690V/60Hz 转120V/50Hz 45kVA 大功率变频电源 光伏逆变器并网测试可提供选型方案](https://power.sdkjdq.com/product/product-690v-60hz-120v-50hz-45kva-4746.html)
+  - 690V/60Hz 转120V/50Hz 45kVA 大功率变频电源 光伏逆变器并网测试可提供选型方案，适用于光伏逆变器并网测试；输入 690V/60Hz，输出 120V/50Hz，容量 45kVA，可提供选型方案，支持非标定制。
+  - Application: 光伏逆变器并网测试
+- [200V/50Hz 转480V/400Hz 1500kVA 实验室变频电源 CNC加工中心配套工程配套方案](https://power.sdkjdq.com/product/product-200v-50hz-480v-400hz-1500kva-4747.html)
+  - 200V/50Hz 转480V/400Hz 1500kVA 实验室变频电源 CNC加工中心配套工程配套方案，适用于CNC加工中心配套；输入 200V/50Hz，输出 480V/400Hz，容量 1500kVA，工程配套方案，支持非标定制。
+  - Application: CNC加工中心配套
+- [科嘉电气220V/400Hz 转110V/60Hz 20kVA 调频调压电源 出口沙特项目供电厂家直销](https://power.sdkjdq.com/product/product-220v-400hz-110v-60hz-20kva-4748.html)
+  - 科嘉电气220V/400Hz 转110V/60Hz 20kVA 调频调压电源 出口沙特项目供电厂家直销，适用于出口沙特项目供电；输入 220V/400Hz，输出 110V/60Hz，容量 20kVA，厂家直销，支持非标定制。
+  - Application: 出口沙特项目供电
+- [科嘉电气440V/60Hz 转575V/1000Hz 5kVA 交流恒流源 出口巴西设备调试现货供应](https://power.sdkjdq.com/product/product-440v-60hz-575v-1000hz-5kva-4749.html)
+  - 科嘉电气440V/60Hz 转575V/1000Hz 5kVA 交流恒流源 出口巴西设备调试现货供应，适用于出口巴西设备调试；输入 440V/60Hz，输出 575V/1000Hz，容量 5kVA，现货供应，支持非标定制。
+  - Application: 出口巴西设备调试
+- [600V/400Hz 转380V/50Hz 1500kVA 岸电变频电源 压缩机试验台整机质保两年](https://power.sdkjdq.com/product/product-600v-400hz-380v-50hz-1500kva-4750.html)
+  - 600V/400Hz 转380V/50Hz 1500kVA 岸电变频电源 压缩机试验台整机质保两年，适用于压缩机试验台；输入 600V/400Hz，输出 380V/50Hz，容量 1500kVA，整机质保两年，支持非标定制。
+  - Application: 压缩机试验台
+
+## News
