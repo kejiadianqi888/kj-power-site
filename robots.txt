@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://power.sdkjdq.com/sitemap.xml
+Sitemap: https://power.sdkjdq.com/EN/sitemap.xml
