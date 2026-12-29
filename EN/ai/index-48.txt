@@ -1,757 +1,757 @@
-# AI Index 48/80
+# AI Index 48/100
 
 > Shandong Kejia Electric Co., Ltd. manufactures variable frequency power supplies, frequency-voltage converters, 50Hz/60Hz voltage-frequency conversion equipment and DC-DC converters. Custom solutions are available for overseas equipment testing, laboratory power supply and industrial applications.
 
 ## Products
+- [High-power Variable Frequency Supply 200kVA 575V/60Hz to 240V/2000Hz](https://power.sdkjdq.com/EN/product/product-200kva-240v-2000hz-575v-60hz-1751.html)
+  - High-power Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 575V/60Hz, output 240V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Frequency Transformer 300kVA 220V/60Hz to 415V/60Hz](https://power.sdkjdq.com/EN/product/product-220v60hz-415v60hz-300kva-oem-odm-1752.html)
+  - Frequency Transformer (Rail Transit Auxiliary Power Supply). Input 220V/60Hz, output 415V/60Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Transformer Test Power Supply 2kVA 440V/50Hz to 600V/50Hz](https://power.sdkjdq.com/EN/product/product-2kva-600v-50hz-440v-50hz-1753.html)
+  - Transformer Test Power Supply (PV Inverter Grid-connection Testing). Input 440V/50Hz, output 600V/50Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Three-phase Variable Frequency Supply 30kVA 200V/60Hz to 127V/100Hz](https://power.sdkjdq.com/EN/product/product-30kva-127v-100hz-200v-60hz-1754.html)
+  - Three-phase Variable Frequency Supply (Compressor Test Bench). Input 200V/60Hz, output 127V/100Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Shore Power Variable Frequency Supply 1000kVA 220V/50Hz to 600V/500Hz](https://power.sdkjdq.com/EN/product/product-1000kva-600v-500hz-220v-50hz-1755.html)
+  - Shore Power Variable Frequency Supply (Oil Drilling Platform Supply). Input 220V/50Hz, output 600V/500Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Variable Frequency Power Supply 5kVA 200V/60Hz to 440V/2000Hz](https://power.sdkjdq.com/EN/product/product-5kva-440v-2000hz-200v-60hz-1756.html)
+  - Variable Frequency Power Supply (Welding Machine Power Supply Testing). Input 200V/60Hz, output 440V/2000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Constant Frequency & Voltage Power Supply 3kVA 600V/60Hz to 380V/2000Hz](https://power.sdkjdq.com/EN/product/product-3kva-380v-2000hz-600v-60hz-1757.html)
+  - Constant Frequency & Voltage Power Supply (Export-to-US Equipment Testing Supply). Input 600V/60Hz, output 380V/2000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Programmable AC Power Supply 20kVA 110V/50Hz to 230V/1000Hz](https://power.sdkjdq.com/EN/product/product-20kva-230v-1000hz-110v-50hz-1758.html)
+  - Programmable AC Power Supply (Imported Machine Tool Supporting Supply). Input 110V/50Hz, output 230V/1000Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Single-phase Variable Frequency Supply 60kVA 415V/50Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-600v-60hz-60kva-1759.html)
+  - Single-phase Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 415V/50Hz, output 600V/60Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Constant Frequency & Voltage Power Supply 5kVA 415V/50Hz to 415V/200Hz](https://power.sdkjdq.com/EN/product/product-415v50hz-415v200hz-5kva-1760.html)
+  - Constant Frequency & Voltage Power Supply (Production Line Aging & Endurance Testing). Input 415V/50Hz, output 415V/200Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Single-phase Variable Frequency Supply 150kVA 127V/60Hz to 415V/800Hz](https://power.sdkjdq.com/EN/product/product-127v-60hz-415v-800hz-150kva-1761.html)
+  - Single-phase Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 127V/60Hz, output 415V/800Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Rack-mounted Variable Frequency Supply 2kVA 127V/50Hz to 600V/800Hz](https://power.sdkjdq.com/EN/product/product-2kva-600v-800hz-127v-50hz-1762.html)
+  - Rack-mounted Variable Frequency Supply (Oil Drilling Platform Supply). Input 127V/50Hz, output 600V/800Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Rack-mounted Variable Frequency Supply 1500kVA 600V/50Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-600v50hz-380v1000hz-1500kva-1763.html)
+  - Rack-mounted Variable Frequency Supply (Shipyard Shore Power & Marine Equipment Supply). Input 600V/50Hz, output 380V/1000Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Rack-mounted Variable Frequency Supply 1kVA 575V/60Hz to 690V/50Hz](https://power.sdkjdq.com/EN/product/product-1kva-690v-50hz-575v-60hz-1764.html)
+  - Rack-mounted Variable Frequency Supply (Water Pump Unit Testing). Input 575V/60Hz, output 690V/50Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Rack-mounted Variable Frequency Supply 20kVA 220V/50Hz to 415V/400Hz](https://power.sdkjdq.com/EN/product/product-220v50hz-415v400hz-20kva-oem-odm-1765.html)
+  - Rack-mounted Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 220V/50Hz, output 415V/400Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Frequency-Voltage Conversion Unit 20kVA 240V/50Hz to 200V/1000Hz](https://power.sdkjdq.com/EN/product/product-20kva-200v-1000hz-240v-50hz-1766.html)
+  - Frequency-Voltage Conversion Unit (CNC Machining Center Supporting Supply). Input 240V/50Hz, output 200V/1000Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Shore Power Variable Frequency Supply 10kVA 127V/60Hz to 690V/800Hz](https://power.sdkjdq.com/EN/product/product-10kva-690v-800hz-127v-60hz-1767.html)
+  - Shore Power Variable Frequency Supply (Whole-line Supporting Supply for Overseas Factories). Input 127V/60Hz, output 690V/800Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Shore Power Variable Frequency Supply 1000kVA 110V/60Hz to 110V/200Hz](https://power.sdkjdq.com/EN/product/product-110v60hz-110v200hz-1000kva-1768.html)
+  - Shore Power Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 110V/60Hz, output 110V/200Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Transformer Test Power Supply 1000kVA 440V/60Hz to 208V/500Hz](https://power.sdkjdq.com/EN/product/product-1000kva-208v-500hz-440v-60hz-1769.html)
+  - Transformer Test Power Supply (Oil Drilling Platform Supply). Input 440V/60Hz, output 208V/500Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Frequency-Voltage Conversion Unit 60kVA 127V/60Hz to 440V/500Hz](https://power.sdkjdq.com/EN/product/product-60kva-440v-500hz-127v-60hz-1770.html)
+  - Frequency-Voltage Conversion Unit (Oil Drilling Platform Supply). Input 127V/60Hz, output 440V/500Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Frequency Transformer 30kVA 575V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-575v50hz-415v2000hz-30kva-1771.html)
+  - Frequency Transformer (Whole-line Supporting Supply for Overseas Factories). Input 575V/50Hz, output 415V/2000Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Transformer Test Power Supply 15kVA 200V/50Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-15kva-600v-60hz-200v-50hz-1772.html)
+  - Transformer Test Power Supply (Welding Machine Power Supply Testing). Input 200V/50Hz, output 600V/60Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Frequency-Voltage Conversion Unit 60kVA 600V/60Hz to 208V/1000Hz](https://power.sdkjdq.com/EN/product/product-600v-60hz-208v-1000hz-60kva-1773.html)
+  - Frequency-Voltage Conversion Unit (Production Line Supporting Supply for Export to Mexico). Input 600V/60Hz, output 208V/1000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Rack-mounted Variable Frequency Supply 1000kVA 460V/50Hz to 380V/2000Hz](https://power.sdkjdq.com/EN/product/product-1000kva-380v-2000hz-460v-50hz-1774.html)
+  - Rack-mounted Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 460V/50Hz, output 380V/2000Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Shore Power Variable Frequency Supply 60kVA 380V/60Hz to 1140V/2000Hz](https://power.sdkjdq.com/EN/product/product-380v60hz-1140v2000hz-60kva-1775.html)
+  - Shore Power Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 380V/60Hz, output 1140V/2000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Modular Variable Frequency Supply 300kVA 127V/60Hz to 110V/500Hz](https://power.sdkjdq.com/EN/product/product-300kva-110v-500hz-127v-60hz-1776.html)
+  - Modular Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 127V/60Hz, output 110V/500Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Frequency-Voltage Conversion Unit 3kVA 127V/50Hz to 1140V/100Hz](https://power.sdkjdq.com/EN/product/product-3kva-1140v-100hz-127v-50hz-1777.html)
+  - Frequency-Voltage Conversion Unit (Factory Expansion Supporting Supply in Southeast Asia). Input 127V/50Hz, output 1140V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Frequency & Voltage Adjustable Supply 100kVA 400V/50Hz to 690V/60Hz](https://power.sdkjdq.com/EN/product/product-400v50hz-690v60hz-100kva-1778.html)
+  - Frequency & Voltage Adjustable Supply (Motor Factory Test Bench). Input 400V/50Hz, output 690V/60Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Shore Power Variable Frequency Supply 3kVA 460V/50Hz to 230V/100Hz](https://power.sdkjdq.com/EN/product/product-3kva-230v-100hz-460v-50hz-1779.html)
+  - Shore Power Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 460V/50Hz, output 230V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Rack-mounted Variable Frequency Supply 10kVA 440V/60Hz to 110V/500Hz](https://power.sdkjdq.com/EN/product/product-10kva-110v-500hz-440v-60hz-1780.html)
+  - Rack-mounted Variable Frequency Supply (Home Appliance Export Inspection Line). Input 440V/60Hz, output 110V/500Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Three-phase Variable Frequency Supply 20kVA 200V/50Hz to 1140V/400Hz](https://power.sdkjdq.com/EN/product/product-200v50hz-1140v400hz-20kva-1781.html)
+  - Three-phase Variable Frequency Supply (Compressor Test Bench). Input 200V/50Hz, output 1140V/400Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Rack-mounted Variable Frequency Supply 200kVA 127V/60Hz to 230V/800Hz](https://power.sdkjdq.com/EN/product/product-200kva-230v-800hz-127v-60hz-1782.html)
+  - Rack-mounted Variable Frequency Supply (Charger Factory Inspection). Input 127V/60Hz, output 230V/800Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Frequency Transformer 45kVA 415V/50Hz to 575V/200Hz](https://power.sdkjdq.com/EN/product/product-45kva-575v-200hz-415v-50hz-1783.html)
+  - Frequency Transformer (Rail Transit Auxiliary Power Supply). Input 415V/50Hz, output 575V/200Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Variable Frequency Power Supply 500kVA 690V/60Hz to 600V/50Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-600v-50hz-500kva-1784.html)
+  - Variable Frequency Power Supply (Medical Equipment Dedicated Supply). Input 690V/60Hz, output 600V/50Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [AC Constant Current Source 1000kVA 600V/60Hz to 575V/100Hz](https://power.sdkjdq.com/EN/product/product-600v-60hz-575v-100hz-1000kva-1785.html)
+  - AC Constant Current Source (Power Tool Test Bench). Input 600V/60Hz, output 575V/100Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Frequency-Voltage Conversion Unit 150kVA 415V/60Hz to 460V/400Hz](https://power.sdkjdq.com/EN/product/product-150kva-460v-400hz-415v-60hz-1786.html)
+  - Frequency-Voltage Conversion Unit (Oil Drilling Platform Supply). Input 415V/60Hz, output 460V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Variable Frequency Power Supply 2000kVA 480V/50Hz to 415V/200Hz](https://power.sdkjdq.com/EN/product/product-480v50hz-415v200hz-2000kva-oem-odm-1787.html)
+  - Variable Frequency Power Supply (Home Appliance Export Inspection Line). Input 480V/50Hz, output 415V/200Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Programmable AC Power Supply 1000kVA 440V/60Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-400v-400hz-1000kva-1788.html)
+  - Programmable AC Power Supply (Compressor Test Bench). Input 440V/60Hz, output 400V/400Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Shore Power Variable Frequency Supply 3kVA 600V/60Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-600v60hz-380v1000hz-3kva-1789.html)
+  - Shore Power Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 600V/60Hz, output 380V/1000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Modular Variable Frequency Supply 45kVA 200V/50Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-ups-200v50hz-208v50hz-45kva-1790.html)
+  - Modular Variable Frequency Supply (Data Center UPS Testing). Input 200V/50Hz, output 208V/50Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Frequency & Voltage Adjustable Supply 800kVA 200V/50Hz to 400V/1000Hz](https://power.sdkjdq.com/EN/product/product-800kva-400v-1000hz-200v-50hz-1791.html)
+  - Frequency & Voltage Adjustable Supply (Motor Factory Test Bench). Input 200V/50Hz, output 400V/1000Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Rack-mounted Variable Frequency Supply 100kVA 400V/50Hz to 480V/200Hz](https://power.sdkjdq.com/EN/product/product-100kva-480v-200hz-400v-50hz-1792.html)
+  - Rack-mounted Variable Frequency Supply (Data Center UPS Testing). Input 400V/50Hz, output 480V/200Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Programmable AC Power Supply 10kVA 575V/60Hz to 415V/100Hz](https://power.sdkjdq.com/EN/product/product-575v60hz-415v100hz-10kva-1793.html)
+  - Programmable AC Power Supply (Rail Transit Auxiliary Power Supply). Input 575V/60Hz, output 415V/100Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Three-phase Variable Frequency Supply 20kVA 230V/60Hz to 400V/60Hz](https://power.sdkjdq.com/EN/product/product-20kva-400v-60hz-230v-60hz-1794.html)
+  - Three-phase Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 230V/60Hz, output 400V/60Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Variable Frequency Power Supply 5kVA 415V/50Hz to 240V/200Hz](https://power.sdkjdq.com/EN/product/product-5kva-240v-200hz-415v-50hz-1795.html)
+  - Variable Frequency Power Supply (University Laboratory Research Supply). Input 415V/50Hz, output 240V/200Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Single-phase Variable Frequency Supply 10kVA 415V/60Hz to 400V/100Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-400v-100hz-10kva-1796.html)
+  - Single-phase Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 415V/60Hz, output 400V/100Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Three-phase Variable Frequency Supply 45kVA 110V/50Hz to 200V/200Hz](https://power.sdkjdq.com/EN/product/product-45kva-200v-200hz-110v-50hz-1797.html)
+  - Three-phase Variable Frequency Supply (Oil Drilling Platform Supply). Input 110V/50Hz, output 200V/200Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Rack-mounted Variable Frequency Supply 10kVA 240V/50Hz to 1140V/60Hz](https://power.sdkjdq.com/EN/product/product-10kva-1140v-60hz-240v-50hz-1798.html)
+  - Rack-mounted Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 240V/50Hz, output 1140V/60Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Single-phase Variable Frequency Supply 2kVA 230V/60Hz to 220V/500Hz](https://power.sdkjdq.com/EN/product/product-2kva-220v-500hz-230v-60hz-1799.html)
+  - Single-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 230V/60Hz, output 220V/500Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [AC Constant Current Source 1500kVA 460V/50Hz to 575V/400Hz](https://power.sdkjdq.com/EN/product/product-1500kva-575v-400hz-460v-50hz-1800.html)
+  - AC Constant Current Source (Shipyard Shore Power & Marine Equipment Supply). Input 460V/50Hz, output 575V/400Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Marine Variable Frequency Supply 20kVA 380V/60Hz to 208V/200Hz](https://power.sdkjdq.com/EN/product/product-20kva-208v-200hz-380v-60hz-1801.html)
+  - Marine Variable Frequency Supply (Home Appliance Export Inspection Line). Input 380V/60Hz, output 208V/200Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Rack-mounted Variable Frequency Supply 2000kVA 440V/60Hz to 380V/200Hz](https://power.sdkjdq.com/EN/product/product-440v60hz-380v200hz-2000kva-1802.html)
+  - Rack-mounted Variable Frequency Supply (Oil Drilling Platform Supply). Input 440V/60Hz, output 380V/200Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Constant Frequency & Voltage Power Supply 150kVA 480V/60Hz to 400V/60Hz](https://power.sdkjdq.com/EN/product/product-150kva-400v-60hz-480v-60hz-1803.html)
+  - Constant Frequency & Voltage Power Supply (Transformer No-load & Short-circuit Testing). Input 480V/60Hz, output 400V/60Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Modular Variable Frequency Supply 1kVA 230V/50Hz to 208V/2000Hz](https://power.sdkjdq.com/EN/product/product-230v50hz-208v2000hz-1kva-1804.html)
+  - Modular Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 230V/50Hz, output 208V/2000Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Variable Frequency Power Supply 2kVA 230V/50Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-2kva-480v-400hz-230v-50hz-1805.html)
+  - Variable Frequency Power Supply (PV Inverter Grid-connection Testing). Input 230V/50Hz, output 480V/400Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Marine Variable Frequency Supply 1500kVA 240V/50Hz to 380V/400Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-380v-400hz-1500kva-1806.html)
+  - Marine Variable Frequency Supply (Data Center UPS Testing). Input 240V/50Hz, output 380V/400Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Marine Variable Frequency Supply 20kVA 575V/60Hz to 208V/500Hz](https://power.sdkjdq.com/EN/product/product-20kva-208v-500hz-575v-60hz-1807.html)
+  - Marine Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 575V/60Hz, output 208V/500Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Frequency-Voltage Conversion Unit 30kVA 380V/50Hz to 460V/60Hz](https://power.sdkjdq.com/EN/product/product-30kva-460v-60hz-380v-50hz-1808.html)
+  - Frequency-Voltage Conversion Unit (Whole-line Supporting Supply for Overseas Factories). Input 380V/50Hz, output 460V/60Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Shore Power Variable Frequency Supply 10kVA 440V/50Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-440v50hz-380v1000hz-10kva-1809.html)
+  - Shore Power Variable Frequency Supply (Welding Machine Power Supply Testing). Input 440V/50Hz, output 380V/1000Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Shore Power Variable Frequency Supply 20kVA 220V/60Hz to 575V/500Hz](https://power.sdkjdq.com/EN/product/product-20kva-575v-500hz-220v-60hz-1810.html)
+  - Shore Power Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 220V/60Hz, output 575V/500Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Frequency-Voltage Conversion Unit 1000kVA 415V/50Hz to 440V/400Hz](https://power.sdkjdq.com/EN/product/product-1000kva-440v-400hz-415v-50hz-1811.html)
+  - Frequency-Voltage Conversion Unit (Shipyard Shore Power & Marine Equipment Supply). Input 415V/50Hz, output 440V/400Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Rack-mounted Variable Frequency Supply 500kVA 220V/50Hz to 400V/60Hz](https://power.sdkjdq.com/EN/product/product-220v50hz-400v60hz-500kva-1812.html)
+  - Rack-mounted Variable Frequency Supply (Home Appliance Export Inspection Line). Input 220V/50Hz, output 400V/60Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Constant Frequency & Voltage Power Supply 800kVA 600V/60Hz to 230V/2000Hz](https://power.sdkjdq.com/EN/product/product-800kva-230v-2000hz-600v-60hz-1813.html)
+  - Constant Frequency & Voltage Power Supply (Foreign Trade Sample Demo Supply). Input 600V/60Hz, output 230V/2000Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Constant Frequency & Voltage Power Supply 300kVA 240V/50Hz to 220V/200Hz](https://power.sdkjdq.com/EN/product/product-300kva-220v-200hz-240v-50hz-1814.html)
+  - Constant Frequency & Voltage Power Supply (Semiconductor Equipment Supply). Input 240V/50Hz, output 220V/200Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Constant Frequency & Voltage Power Supply 1500kVA 575V/60Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-1500kva-220v-50hz-575v-60hz-1815.html)
+  - Constant Frequency & Voltage Power Supply (Welding Machine Power Supply Testing). Input 575V/60Hz, output 220V/50Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [AC Constant Current Source 1kVA 460V/60Hz to 127V/50Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-127v-50hz-1kva-1816.html)
+  - AC Constant Current Source (Compressor Test Bench). Input 460V/60Hz, output 127V/50Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Frequency-Voltage Conversion Unit 1000kVA 127V/50Hz to 220V/500Hz](https://power.sdkjdq.com/EN/product/product-1000kva-220v-500hz-127v-50hz-1817.html)
+  - Frequency-Voltage Conversion Unit (Elevator Variable-frequency Drive Testing). Input 127V/50Hz, output 220V/500Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Frequency-Voltage Conversion Unit 500kVA 380V/60Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-500kva-600v-60hz-380v-60hz-1818.html)
+  - Frequency-Voltage Conversion Unit (Semiconductor Equipment Supply). Input 380V/60Hz, output 600V/60Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Constant Frequency & Voltage Power Supply 20kVA 240V/50Hz to 600V/800Hz](https://power.sdkjdq.com/EN/product/product-20kva-600v-800hz-240v-50hz-1819.html)
+  - Constant Frequency & Voltage Power Supply (Charger Factory Inspection). Input 240V/50Hz, output 600V/800Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [AC Constant Current Source 10kVA 575V/50Hz to 460V/60Hz](https://power.sdkjdq.com/EN/product/product-575v50hz-460v60hz-10kva-1820.html)
+  - AC Constant Current Source (Shipyard Shore Power & Marine Equipment Supply). Input 575V/50Hz, output 460V/60Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Variable Frequency Power Supply 200kVA 480V/50Hz to 220V/500Hz](https://power.sdkjdq.com/EN/product/product-200kva-220v-500hz-480v-50hz-1821.html)
+  - Variable Frequency Power Supply (University Laboratory Research Supply). Input 480V/50Hz, output 220V/500Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Three-phase Variable Frequency Supply 15kVA 400V/60Hz to 400V/200Hz](https://power.sdkjdq.com/EN/product/product-400v-60hz-400v-200hz-15kva-1822.html)
+  - Three-phase Variable Frequency Supply (Water Pump Unit Testing). Input 400V/60Hz, output 400V/200Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Transformer Test Power Supply 10kVA 200V/50Hz to 400V/200Hz](https://power.sdkjdq.com/EN/product/product-200v-50hz-400v-200hz-10kva-1823.html)
+  - Transformer Test Power Supply (University Laboratory Research Supply). Input 200V/50Hz, output 400V/200Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Frequency & Voltage Adjustable Supply 30kVA 240V/50Hz to 230V/50Hz](https://power.sdkjdq.com/EN/product/product-240v50hz-230v50hz-30kva-1824.html)
+  - Frequency & Voltage Adjustable Supply (Rail Transit Auxiliary Power Supply). Input 240V/50Hz, output 230V/50Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Variable Frequency Power Supply 60kVA 127V/60Hz to 690V/400Hz](https://power.sdkjdq.com/EN/product/product-60kva-690v-400hz-127v-60hz-1825.html)
+  - Variable Frequency Power Supply (Export-to-US Equipment Testing Supply). Input 127V/60Hz, output 690V/400Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Rack-mounted Variable Frequency Supply 200kVA 400V/60Hz to 220V/100Hz](https://power.sdkjdq.com/EN/product/product-200kva-220v-100hz-400v-60hz-1826.html)
+  - Rack-mounted Variable Frequency Supply (Oil Drilling Platform Supply). Input 400V/60Hz, output 220V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Frequency Transformer 300kVA 380V/50Hz to 460V/400Hz](https://power.sdkjdq.com/EN/product/product-300kva-460v-400hz-380v-50hz-1827.html)
+  - Frequency Transformer (Medical Equipment Dedicated Supply). Input 380V/50Hz, output 460V/400Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Constant Frequency & Voltage Power Supply 30kVA 380V/60Hz to 220V/60Hz](https://power.sdkjdq.com/EN/product/product-30kva-220v-60hz-380v-60hz-1828.html)
+  - Constant Frequency & Voltage Power Supply (Oil Drilling Platform Supply). Input 380V/60Hz, output 220V/60Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Shore Power Variable Frequency Supply 1500kVA 240V/50Hz to 110V/2000Hz](https://power.sdkjdq.com/EN/product/product-1500kva-110v-2000hz-240v-50hz-1829.html)
+  - Shore Power Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 240V/50Hz, output 110V/2000Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Shore Power Variable Frequency Supply 60kVA 380V/60Hz to 380V/50Hz](https://power.sdkjdq.com/EN/product/product-380v60hz-380v50hz-60kva-1830.html)
+  - Shore Power Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 380V/60Hz, output 380V/50Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Variable Frequency Power Supply 20kVA 220V/60Hz to 208V/1000Hz](https://power.sdkjdq.com/EN/product/product-220v60hz-208v1000hz-20kva-1831.html)
+  - Variable Frequency Power Supply (Equipment Commissioning for Export to Brazil). Input 220V/60Hz, output 208V/1000Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Frequency Transformer 30kVA 380V/60Hz to 230V/100Hz](https://power.sdkjdq.com/EN/product/product-30kva-230v-100hz-380v-60hz-1832.html)
+  - Frequency Transformer (Foreign Trade Sample Demo Supply). Input 380V/60Hz, output 230V/100Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Modular Variable Frequency Supply 300kVA 127V/60Hz to 127V/500Hz](https://power.sdkjdq.com/EN/product/product-300kva-127v-500hz-127v-60hz-1833.html)
+  - Modular Variable Frequency Supply (Home Appliance Export Inspection Line). Input 127V/60Hz, output 127V/500Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Frequency-Voltage Conversion Unit 300kVA 127V/50Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-300kva-127v-400hz-127v-50hz-1834.html)
+  - Frequency-Voltage Conversion Unit (Imported Machine Tool Supporting Supply). Input 127V/50Hz, output 127V/400Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Modular Variable Frequency Supply 2kVA 380V/50Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-2kva-575v-50hz-380v-50hz-1835.html)
+  - Modular Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 380V/50Hz, output 575V/50Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Programmable AC Power Supply 1000kVA 600V/60Hz to 240V/60Hz](https://power.sdkjdq.com/EN/product/product-ups-600v60hz-240v60hz-1000kva-1836.html)
+  - Programmable AC Power Supply (Data Center UPS Testing). Input 600V/60Hz, output 240V/60Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Marine Variable Frequency Supply 45kVA 110V/60Hz to 1140V/1000Hz](https://power.sdkjdq.com/EN/product/product-45kva-1140v-1000hz-110v-60hz-1837.html)
+  - Marine Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 110V/60Hz, output 1140V/1000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Rack-mounted Variable Frequency Supply 200kVA 600V/50Hz to 208V/500Hz](https://power.sdkjdq.com/EN/product/product-600v50hz-208v500hz-200kva-1838.html)
+  - Rack-mounted Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 600V/50Hz, output 208V/500Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Modular Variable Frequency Supply 500kVA 415V/50Hz to 690V/50Hz](https://power.sdkjdq.com/EN/product/product-500kva-690v-50hz-415v-50hz-1839.html)
+  - Modular Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 415V/50Hz, output 690V/50Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Rack-mounted Variable Frequency Supply 2kVA 480V/60Hz to 415V/50Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-415v-50hz-2kva-1840.html)
+  - Rack-mounted Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 480V/60Hz, output 415V/50Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Variable Frequency Power Supply 60kVA 480V/60Hz to 460V/1000Hz](https://power.sdkjdq.com/EN/product/product-480v60hz-460v1000hz-60kva-1841.html)
+  - Variable Frequency Power Supply (Elevator Variable-frequency Drive Testing). Input 480V/60Hz, output 460V/1000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Shore Power Variable Frequency Supply 200kVA 200V/60Hz to 380V/2000Hz](https://power.sdkjdq.com/EN/product/product-200v60hz-380v2000hz-200kva-1842.html)
+  - Shore Power Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 200V/60Hz, output 380V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Frequency & Voltage Adjustable Supply 45kVA 127V/60Hz to 110V/500Hz](https://power.sdkjdq.com/EN/product/product-45kva-110v-500hz-127v-60hz-1843.html)
+  - Frequency & Voltage Adjustable Supply (Whole-line Supporting Supply for Overseas Factories). Input 127V/60Hz, output 110V/500Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Single-phase Variable Frequency Supply 60kVA 415V/50Hz to 1140V/100Hz](https://power.sdkjdq.com/EN/product/product-60kva-1140v-100hz-415v-50hz-1844.html)
+  - Single-phase Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 415V/50Hz, output 1140V/100Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [AC Constant Current Source 20kVA 200V/60Hz to 240V/60Hz](https://power.sdkjdq.com/EN/product/product-20kva-240v-60hz-200v-60hz-1845.html)
+  - AC Constant Current Source (Factory Expansion Supporting Supply in Southeast Asia). Input 200V/60Hz, output 240V/60Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [AC Constant Current Source 2000kVA 440V/60Hz to 240V/100Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-240v-100hz-2000kva-1846.html)
+  - AC Constant Current Source (Equipment Commissioning for Export to Brazil). Input 440V/60Hz, output 240V/100Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [High-power Variable Frequency Supply 1kVA 440V/50Hz to 575V/100Hz](https://power.sdkjdq.com/EN/product/product-ups-440v50hz-575v100hz-1kva-1847.html)
+  - High-power Variable Frequency Supply (Data Center UPS Testing). Input 440V/50Hz, output 575V/100Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Frequency & Voltage Adjustable Supply 60kVA 480V/50Hz to 230V/200Hz](https://power.sdkjdq.com/EN/product/product-60kva-230v-200hz-480v-50hz-1848.html)
+  - Frequency & Voltage Adjustable Supply (University Laboratory Research Supply). Input 480V/50Hz, output 230V/200Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [High-power Variable Frequency Supply 3kVA 240V/50Hz to 110V/800Hz](https://power.sdkjdq.com/EN/product/product-3kva-110v-800hz-240v-50hz-1849.html)
+  - High-power Variable Frequency Supply (Semiconductor Equipment Supply). Input 240V/50Hz, output 110V/800Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Programmable AC Power Supply 100kVA 415V/50Hz to 200V/100Hz](https://power.sdkjdq.com/EN/product/product-415v50hz-200v100hz-100kva-1850.html)
+  - Programmable AC Power Supply (Saudi Arabia Export Project Supply). Input 415V/50Hz, output 200V/100Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Rack-mounted Variable Frequency Supply 2000kVA 415V/60Hz to 200V/100Hz](https://power.sdkjdq.com/EN/product/product-2000kva-200v-100hz-415v-60hz-1851.html)
+  - Rack-mounted Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 415V/60Hz, output 200V/100Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Frequency-Voltage Conversion Unit 10kVA 400V/60Hz to 440V/400Hz](https://power.sdkjdq.com/EN/product/product-10kva-440v-400hz-400v-60hz-1852.html)
+  - Frequency-Voltage Conversion Unit (Rail Transit Auxiliary Power Supply). Input 400V/60Hz, output 440V/400Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Programmable AC Power Supply 2000kVA 575V/50Hz to 380V/400Hz](https://power.sdkjdq.com/EN/product/product-575v50hz-380v400hz-2000kva-1853.html)
+  - Programmable AC Power Supply (Foreign Trade Sample Demo Supply). Input 575V/50Hz, output 380V/400Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Frequency & Voltage Adjustable Supply 200kVA 220V/60Hz to 460V/100Hz](https://power.sdkjdq.com/EN/product/product-220v-60hz-460v-100hz-200kva-1854.html)
+  - Frequency & Voltage Adjustable Supply (Imported Machine Tool Supporting Supply). Input 220V/60Hz, output 460V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Frequency Transformer 500kVA 480V/50Hz to 110V/200Hz](https://power.sdkjdq.com/EN/product/product-500kva-110v-200hz-480v-50hz-1855.html)
+  - Frequency Transformer (Welding Machine Power Supply Testing). Input 480V/50Hz, output 110V/200Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Frequency-Voltage Conversion Unit 1000kVA 200V/60Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-1000kva-127v-2000hz-200v-60hz-1856.html)
+  - Frequency-Voltage Conversion Unit (Motor Factory Test Bench). Input 200V/60Hz, output 127V/2000Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Frequency-Voltage Conversion Unit 500kVA 127V/50Hz to 460V/2000Hz](https://power.sdkjdq.com/EN/product/product-127v50hz-460v2000hz-500kva-1857.html)
+  - Frequency-Voltage Conversion Unit (Equipment Commissioning for Export to Brazil). Input 127V/50Hz, output 460V/2000Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Modular Variable Frequency Supply 5kVA 690V/50Hz to 200V/100Hz](https://power.sdkjdq.com/EN/product/product-690v50hz-200v100hz-5kva-1858.html)
+  - Modular Variable Frequency Supply (Whole-line Supporting Supply for Overseas Factories). Input 690V/50Hz, output 200V/100Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Three-phase Variable Frequency Supply 15kVA 127V/60Hz to 208V/500Hz](https://power.sdkjdq.com/EN/product/product-15kva-208v-500hz-127v-60hz-1859.html)
+  - Three-phase Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 127V/60Hz, output 208V/500Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Single-phase Variable Frequency Supply 500kVA 230V/50Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-230v50hz-480v400hz-500kva-1860.html)
+  - Single-phase Variable Frequency Supply (Medical Equipment Dedicated Supply). Input 230V/50Hz, output 480V/400Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Frequency & Voltage Adjustable Supply 1kVA 127V/60Hz to 415V/100Hz](https://power.sdkjdq.com/EN/product/product-127v60hz-415v100hz-1kva-1861.html)
+  - Frequency & Voltage Adjustable Supply (PV Inverter Grid-connection Testing). Input 127V/60Hz, output 415V/100Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Frequency Transformer 1500kVA 127V/60Hz to 575V/60Hz](https://power.sdkjdq.com/EN/product/product-1500kva-575v-60hz-127v-60hz-1862.html)
+  - Frequency Transformer (Oil Drilling Platform Supply). Input 127V/60Hz, output 575V/60Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [High-power Variable Frequency Supply 200kVA 690V/50Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-200kva-127v-2000hz-690v-50hz-1863.html)
+  - High-power Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 690V/50Hz, output 127V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [AC Constant Current Source 1kVA 460V/50Hz to 127V/400Hz](https://power.sdkjdq.com/EN/product/product-460v50hz-127v400hz-1kva-1864.html)
+  - AC Constant Current Source (Wind Power Converter Test Platform). Input 460V/50Hz, output 127V/400Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Shore Power Variable Frequency Supply 45kVA 460V/60Hz to 440V/1000Hz](https://power.sdkjdq.com/EN/product/product-45kva-440v-1000hz-460v-60hz-1865.html)
+  - Shore Power Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 460V/60Hz, output 440V/1000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Marine Variable Frequency Supply 1500kVA 575V/50Hz to 690V/200Hz](https://power.sdkjdq.com/EN/product/product-1500kva-690v-200hz-575v-50hz-1866.html)
+  - Marine Variable Frequency Supply (Data Center UPS Testing). Input 575V/50Hz, output 690V/200Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [AC Constant Current Source 3kVA 600V/50Hz to 230V/2000Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-230v-2000hz-3kva-1867.html)
+  - AC Constant Current Source (Whole-line Supporting Supply for Overseas Factories). Input 600V/50Hz, output 230V/2000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Marine Variable Frequency Supply 150kVA 690V/60Hz to 110V/400Hz](https://power.sdkjdq.com/EN/product/product-690v-60hz-110v-400hz-150kva-1868.html)
+  - Marine Variable Frequency Supply (Data Center UPS Testing). Input 690V/60Hz, output 110V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Frequency & Voltage Adjustable Supply 5kVA 690V/60Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-690v60hz-380v1000hz-5kva-1869.html)
+  - Frequency & Voltage Adjustable Supply (Water Pump Unit Testing). Input 690V/60Hz, output 380V/1000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Constant Frequency & Voltage Power Supply 200kVA 127V/60Hz to 575V/100Hz](https://power.sdkjdq.com/EN/product/product-127v60hz-575v100hz-200kva-1870.html)
+  - Constant Frequency & Voltage Power Supply (Military Equipment Supporting Supply). Input 127V/60Hz, output 575V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Frequency-Voltage Conversion Unit 60kVA 220V/60Hz to 460V/800Hz](https://power.sdkjdq.com/EN/product/product-220v60hz-460v800hz-60kva-1871.html)
+  - Frequency-Voltage Conversion Unit (Production Line Aging & Endurance Testing). Input 220V/60Hz, output 460V/800Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Transformer Test Power Supply 1500kVA 480V/60Hz to 415V/50Hz](https://power.sdkjdq.com/EN/product/product-1500kva-415v-50hz-480v-60hz-1872.html)
+  - Transformer Test Power Supply (Charger Factory Inspection). Input 480V/60Hz, output 415V/50Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Single-phase Variable Frequency Supply 2kVA 440V/50Hz to 460V/500Hz](https://power.sdkjdq.com/EN/product/product-2kva-460v-500hz-440v-50hz-1873.html)
+  - Single-phase Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 440V/50Hz, output 460V/500Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Rack-mounted Variable Frequency Supply 30kVA 415V/50Hz to 110V/800Hz](https://power.sdkjdq.com/EN/product/product-30kva-110v-800hz-415v-50hz-1874.html)
+  - Rack-mounted Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 415V/50Hz, output 110V/800Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Marine Variable Frequency Supply 300kVA 600V/60Hz to 230V/800Hz](https://power.sdkjdq.com/EN/product/product-300kva-230v-800hz-600v-60hz-1875.html)
+  - Marine Variable Frequency Supply (University Laboratory Research Supply). Input 600V/60Hz, output 230V/800Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Shore Power Variable Frequency Supply 150kVA 480V/50Hz to 575V/2000Hz](https://power.sdkjdq.com/EN/product/product-150kva-575v-2000hz-480v-50hz-1876.html)
+  - Shore Power Variable Frequency Supply (Home Appliance Export Inspection Line). Input 480V/50Hz, output 575V/2000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Single-phase Variable Frequency Supply 200kVA 200V/50Hz to 208V/200Hz](https://power.sdkjdq.com/EN/product/product-200v50hz-208v200hz-200kva-1877.html)
+  - Single-phase Variable Frequency Supply (Shipyard Shore Power & Marine Equipment Supply). Input 200V/50Hz, output 208V/200Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Single-phase Variable Frequency Supply 800kVA 415V/60Hz to 208V/60Hz](https://power.sdkjdq.com/EN/product/product-415v60hz-208v60hz-800kva-1878.html)
+  - Single-phase Variable Frequency Supply (Whole-line Supporting Supply for Overseas Factories). Input 415V/60Hz, output 208V/60Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Whole-line Supporting Supply for Overseas Factories
+- [Marine Variable Frequency Supply 150kVA 460V/50Hz to 480V/100Hz](https://power.sdkjdq.com/EN/product/product-150kva-480v-100hz-460v-50hz-1879.html)
+  - Marine Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 460V/50Hz, output 480V/100Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Transformer Test Power Supply 5kVA 480V/60Hz to 400V/2000Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-400v-2000hz-5kva-1880.html)
+  - Transformer Test Power Supply (Medical Equipment Dedicated Supply). Input 480V/60Hz, output 400V/2000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Three-phase Variable Frequency Supply 200kVA 575V/50Hz to 600V/2000Hz](https://power.sdkjdq.com/EN/product/product-575v-50hz-600v-2000hz-200kva-1881.html)
+  - Three-phase Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 575V/50Hz, output 600V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Frequency-Voltage Conversion Unit 150kVA 480V/50Hz to 200V/400Hz](https://power.sdkjdq.com/EN/product/product-480v-50hz-200v-400hz-150kva-1882.html)
+  - Frequency-Voltage Conversion Unit (Aviation Maintenance Ground Power Supply). Input 480V/50Hz, output 200V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Single-phase Variable Frequency Supply 10kVA 690V/50Hz to 380V/2000Hz](https://power.sdkjdq.com/EN/product/product-10kva-380v-2000hz-690v-50hz-1883.html)
+  - Single-phase Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 690V/50Hz, output 380V/2000Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Three-phase Variable Frequency Supply 1000kVA 230V/50Hz to 230V/60Hz](https://power.sdkjdq.com/EN/product/product-230v50hz-230v60hz-1000kva-1884.html)
+  - Three-phase Variable Frequency Supply (Semiconductor Equipment Supply). Input 230V/50Hz, output 230V/60Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Rack-mounted Variable Frequency Supply 2kVA 480V/60Hz to 127V/100Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-127v-100hz-2kva-1885.html)
+  - Rack-mounted Variable Frequency Supply (Water Pump Unit Testing). Input 480V/60Hz, output 127V/100Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Constant Frequency & Voltage Power Supply 800kVA 600V/50Hz to 690V/200Hz](https://power.sdkjdq.com/EN/product/product-600v50hz-690v200hz-800kva-1886.html)
+  - Constant Frequency & Voltage Power Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 600V/50Hz, output 690V/200Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [AC Constant Current Source 500kVA 690V/50Hz to 460V/50Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-460v-50hz-500kva-1887.html)
+  - AC Constant Current Source (Factory Expansion Supporting Supply in Southeast Asia). Input 690V/50Hz, output 460V/50Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [High-power Variable Frequency Supply 1kVA 480V/60Hz to 200V/60Hz](https://power.sdkjdq.com/EN/product/product-480v60hz-200v60hz-1kva-1888.html)
+  - High-power Variable Frequency Supply (Shipyard Shore Power & Marine Equipment Supply). Input 480V/60Hz, output 200V/60Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Variable Frequency Power Supply 1kVA 220V/50Hz to 110V/1000Hz](https://power.sdkjdq.com/EN/product/product-1kva-110v-1000hz-220v-50hz-1889.html)
+  - Variable Frequency Power Supply (Saudi Arabia Export Project Supply). Input 220V/50Hz, output 110V/1000Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Modular Variable Frequency Supply 45kVA 127V/60Hz to 600V/400Hz](https://power.sdkjdq.com/EN/product/product-45kva-600v-400hz-127v-60hz-1890.html)
+  - Modular Variable Frequency Supply (Charger Factory Inspection). Input 127V/60Hz, output 600V/400Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Variable Frequency Power Supply 1000kVA 380V/60Hz to 208V/1000Hz](https://power.sdkjdq.com/EN/product/product-1000kva-208v-1000hz-380v-60hz-1891.html)
+  - Variable Frequency Power Supply (Military Equipment Supporting Supply). Input 380V/60Hz, output 208V/1000Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Single-phase Variable Frequency Supply 1500kVA 600V/60Hz to 460V/500Hz](https://power.sdkjdq.com/EN/product/product-1500kva-460v-500hz-600v-60hz-1892.html)
+  - Single-phase Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 600V/60Hz, output 460V/500Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Frequency & Voltage Adjustable Supply 15kVA 220V/50Hz to 240V/1000Hz](https://power.sdkjdq.com/EN/product/product-15kva-240v-1000hz-220v-50hz-1893.html)
+  - Frequency & Voltage Adjustable Supply (Shipyard Shore Power & Marine Equipment Supply). Input 220V/50Hz, output 240V/1000Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Transformer Test Power Supply 150kVA 415V/50Hz to 240V/50Hz](https://power.sdkjdq.com/EN/product/product-415v-50hz-240v-50hz-150kva-1894.html)
+  - Transformer Test Power Supply (Foreign Trade Sample Demo Supply). Input 415V/50Hz, output 240V/50Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [High-power Variable Frequency Supply 200kVA 575V/60Hz to 200V/800Hz](https://power.sdkjdq.com/EN/product/product-575v-60hz-200v-800hz-200kva-1895.html)
+  - High-power Variable Frequency Supply (Rail Transit Auxiliary Power Supply). Input 575V/60Hz, output 200V/800Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Frequency & Voltage Adjustable Supply 60kVA 400V/60Hz to 200V/50Hz](https://power.sdkjdq.com/EN/product/product-60kva-200v-50hz-400v-60hz-1896.html)
+  - Frequency & Voltage Adjustable Supply (Medical Equipment Dedicated Supply). Input 400V/60Hz, output 200V/50Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [High-power Variable Frequency Supply 10kVA 220V/60Hz to 1140V/2000Hz](https://power.sdkjdq.com/EN/product/product-220v60hz-1140v2000hz-10kva-1897.html)
+  - High-power Variable Frequency Supply (Charger Factory Inspection). Input 220V/60Hz, output 1140V/2000Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Marine Variable Frequency Supply 200kVA 440V/60Hz to 460V/2000Hz](https://power.sdkjdq.com/EN/product/product-440v60hz-460v2000hz-200kva-1898.html)
+  - Marine Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 440V/60Hz, output 460V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Supply 2000kVA 575V/60Hz to 575V/500Hz](https://power.sdkjdq.com/EN/product/product-575v-60hz-575v-500hz-2000kva-1899.html)
+  - Variable Frequency Power Supply (Shipyard Shore Power & Marine Equipment Supply). Input 575V/60Hz, output 575V/500Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Transformer Test Power Supply 300kVA 380V/50Hz to 480V/1000Hz](https://power.sdkjdq.com/EN/product/product-300kva-480v-1000hz-380v-50hz-1900.html)
+  - Transformer Test Power Supply (Home Appliance Export Inspection Line). Input 380V/50Hz, output 480V/1000Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Marine Variable Frequency Supply 1kVA 575V/60Hz to 230V/400Hz](https://power.sdkjdq.com/EN/product/product-575v60hz-230v400hz-1kva-oem-odm-1901.html)
+  - Marine Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 575V/60Hz, output 230V/400Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Frequency Transformer 30kVA 460V/60Hz to 575V/400Hz](https://power.sdkjdq.com/EN/product/product-460v-60hz-575v-400hz-30kva-1902.html)
+  - Frequency Transformer (Imported Machine Tool Supporting Supply). Input 460V/60Hz, output 575V/400Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Frequency-Voltage Conversion Unit 2kVA 127V/60Hz to 220V/200Hz](https://power.sdkjdq.com/EN/product/product-2kva-220v-200hz-127v-60hz-1903.html)
+  - Frequency-Voltage Conversion Unit (Factory Expansion Supporting Supply in Southeast Asia). Input 127V/60Hz, output 220V/200Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [High-power Variable Frequency Supply 5kVA 415V/60Hz to 1140V/500Hz](https://power.sdkjdq.com/EN/product/product-415v-60hz-1140v-500hz-5kva-1904.html)
+  - High-power Variable Frequency Supply (Home Appliance Export Inspection Line). Input 415V/60Hz, output 1140V/500Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Rack-mounted Variable Frequency Supply 30kVA 480V/60Hz to 380V/200Hz](https://power.sdkjdq.com/EN/product/product-480v-60hz-380v-200hz-30kva-1905.html)
+  - Rack-mounted Variable Frequency Supply (Shipyard Shore Power & Marine Equipment Supply). Input 480V/60Hz, output 380V/200Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Modular Variable Frequency Supply 200kVA 400V/50Hz to 690V/800Hz](https://power.sdkjdq.com/EN/product/product-200kva-690v-800hz-400v-50hz-1906.html)
+  - Modular Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 400V/50Hz, output 690V/800Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Three-phase Variable Frequency Supply 2kVA 480V/60Hz to 600V/50Hz](https://power.sdkjdq.com/EN/product/product-2kva-600v-50hz-480v-60hz-1907.html)
+  - Three-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 480V/60Hz, output 600V/50Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Frequency & Voltage Adjustable Supply 3kVA 690V/50Hz to 460V/1000Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-460v-1000hz-3kva-1908.html)
+  - Frequency & Voltage Adjustable Supply (University Laboratory Research Supply). Input 690V/50Hz, output 460V/1000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [AC Constant Current Source 5kVA 230V/60Hz to 380V/2000Hz](https://power.sdkjdq.com/EN/product/product-5kva-380v-2000hz-230v-60hz-1909.html)
+  - AC Constant Current Source (Oil Drilling Platform Supply). Input 230V/60Hz, output 380V/2000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Marine Variable Frequency Supply 150kVA 230V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-150kva-415v-2000hz-230v-50hz-1910.html)
+  - Marine Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 230V/50Hz, output 415V/2000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Rack-mounted Variable Frequency Supply 3kVA 127V/50Hz to 600V/60Hz](https://power.sdkjdq.com/EN/product/product-127v-50hz-600v-60hz-3kva-1911.html)
+  - Rack-mounted Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 127V/50Hz, output 600V/60Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Constant Frequency & Voltage Power Supply 1000kVA 415V/50Hz to 575V/50Hz](https://power.sdkjdq.com/EN/product/product-415v50hz-575v50hz-1000kva-1912.html)
+  - Constant Frequency & Voltage Power Supply (Shipyard Shore Power & Marine Equipment Supply). Input 415V/50Hz, output 575V/50Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Single-phase Variable Frequency Supply 10kVA 127V/50Hz to 1140V/800Hz](https://power.sdkjdq.com/EN/product/product-127v-50hz-1140v-800hz-10kva-1913.html)
+  - Single-phase Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 127V/50Hz, output 1140V/800Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Transformer Test Power Supply 10kVA 480V/50Hz to 480V/200Hz](https://power.sdkjdq.com/EN/product/product-10kva-480v-200hz-480v-50hz-1914.html)
+  - Transformer Test Power Supply (Water Pump Unit Testing). Input 480V/50Hz, output 480V/200Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Frequency & Voltage Adjustable Supply 45kVA 200V/50Hz to 208V/200Hz](https://power.sdkjdq.com/EN/product/product-45kva-208v-200hz-200v-50hz-1915.html)
+  - Frequency & Voltage Adjustable Supply (Charger Factory Inspection). Input 200V/50Hz, output 208V/200Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Frequency-Voltage Conversion Unit 1500kVA 200V/50Hz to 440V/50Hz](https://power.sdkjdq.com/EN/product/product-1500kva-440v-50hz-200v-50hz-1916.html)
+  - Frequency-Voltage Conversion Unit (Transformer No-load & Short-circuit Testing). Input 200V/50Hz, output 440V/50Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Single-phase Variable Frequency Supply 1000kVA 230V/50Hz to 1140V/2000Hz](https://power.sdkjdq.com/EN/product/product-1000kva-1140v-2000hz-230v-50hz-1917.html)
+  - Single-phase Variable Frequency Supply (Welding Machine Power Supply Testing). Input 230V/50Hz, output 1140V/2000Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Variable Frequency Power Supply 100kVA 200V/60Hz to 460V/200Hz](https://power.sdkjdq.com/EN/product/product-100kva-460v-200hz-200v-60hz-1918.html)
+  - Variable Frequency Power Supply (PV Inverter Grid-connection Testing). Input 200V/60Hz, output 460V/200Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Modular Variable Frequency Supply 1kVA 690V/50Hz to 400V/2000Hz](https://power.sdkjdq.com/EN/product/product-1kva-400v-2000hz-690v-50hz-1919.html)
+  - Modular Variable Frequency Supply (Foreign Trade Sample Demo Supply). Input 690V/50Hz, output 400V/2000Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Rack-mounted Variable Frequency Supply 15kVA 230V/50Hz to 575V/200Hz](https://power.sdkjdq.com/EN/product/product-230v-50hz-575v-200hz-15kva-1920.html)
+  - Rack-mounted Variable Frequency Supply (University Laboratory Research Supply). Input 230V/50Hz, output 575V/200Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: University Laboratory Research Supply
+- [Variable Frequency Power Supply 300kVA 600V/50Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-600v-50hz-400v-400hz-300kva-1921.html)
+  - Variable Frequency Power Supply (Wind Power Converter Test Platform). Input 600V/50Hz, output 400V/400Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [High-power Variable Frequency Supply 3kVA 415V/60Hz to 600V/100Hz](https://power.sdkjdq.com/EN/product/product-3kva-600v-100hz-415v-60hz-1922.html)
+  - High-power Variable Frequency Supply (Compressor Test Bench). Input 415V/60Hz, output 600V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Programmable AC Power Supply 45kVA 200V/60Hz to 208V/1000Hz](https://power.sdkjdq.com/EN/product/product-200v-60hz-208v-1000hz-45kva-1923.html)
+  - Programmable AC Power Supply (Shipyard Shore Power & Marine Equipment Supply). Input 200V/60Hz, output 208V/1000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [Single-phase Variable Frequency Supply 150kVA 127V/60Hz to 690V/2000Hz](https://power.sdkjdq.com/EN/product/product-127v-60hz-690v-2000hz-150kva-1924.html)
+  - Single-phase Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 127V/60Hz, output 690V/2000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Three-phase Variable Frequency Supply 150kVA 110V/50Hz to 400V/400Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-400v-400hz-150kva-1925.html)
+  - Three-phase Variable Frequency Supply (Data Center UPS Testing). Input 110V/50Hz, output 400V/400Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Frequency & Voltage Adjustable Supply 5kVA 600V/60Hz to 690V/1000Hz](https://power.sdkjdq.com/EN/product/product-5kva-690v-1000hz-600v-60hz-1926.html)
+  - Frequency & Voltage Adjustable Supply (Water Pump Unit Testing). Input 600V/60Hz, output 690V/1000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Variable Frequency Power Supply 200kVA 440V/50Hz to 480V/60Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-480v-60hz-200kva-1927.html)
+  - Variable Frequency Power Supply (Production Line Aging & Endurance Testing). Input 440V/50Hz, output 480V/60Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Supply 300kVA 240V/50Hz to 400V/1000Hz](https://power.sdkjdq.com/EN/product/product-300kva-400v-1000hz-240v-50hz-1928.html)
+  - Variable Frequency Power Supply (Elevator Variable-frequency Drive Testing). Input 240V/50Hz, output 400V/1000Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [High-power Variable Frequency Supply 300kVA 110V/60Hz to 480V/2000Hz](https://power.sdkjdq.com/EN/product/product-110v-60hz-480v-2000hz-300kva-1929.html)
+  - High-power Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 110V/60Hz, output 480V/2000Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Single-phase Variable Frequency Supply 800kVA 400V/60Hz to 415V/1000Hz](https://power.sdkjdq.com/EN/product/product-400v60hz-415v1000hz-800kva-1930.html)
+  - Single-phase Variable Frequency Supply (Transformer No-load & Short-circuit Testing). Input 400V/60Hz, output 415V/1000Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [Frequency Transformer 1500kVA 110V/60Hz to 208V/2000Hz](https://power.sdkjdq.com/EN/product/product-110v-60hz-208v-2000hz-1500kva-1931.html)
+  - Frequency Transformer (Home Appliance Export Inspection Line). Input 110V/60Hz, output 208V/2000Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Three-phase Variable Frequency Supply 5kVA 460V/50Hz to 600V/400Hz](https://power.sdkjdq.com/EN/product/product-460v50hz-600v400hz-5kva-1932.html)
+  - Three-phase Variable Frequency Supply (Charger Factory Inspection). Input 460V/50Hz, output 600V/400Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Variable Frequency Power Supply 150kVA 380V/50Hz to 415V/2000Hz](https://power.sdkjdq.com/EN/product/product-380v50hz-415v2000hz-150kva-1933.html)
+  - Variable Frequency Power Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 380V/50Hz, output 415V/2000Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Variable Frequency Power Supply 20kVA 380V/60Hz to 690V/500Hz](https://power.sdkjdq.com/EN/product/product-20kva-690v-500hz-380v-60hz-1934.html)
+  - Variable Frequency Power Supply (Charger Factory Inspection). Input 380V/60Hz, output 690V/500Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Rack-mounted Variable Frequency Supply 500kVA 240V/50Hz to 400V/200Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-400v-200hz-500kva-1935.html)
+  - Rack-mounted Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 240V/50Hz, output 400V/200Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Shore Power Variable Frequency Supply 15kVA 575V/60Hz to 460V/50Hz](https://power.sdkjdq.com/EN/product/product-575v60hz-460v50hz-15kva-1936.html)
+  - Shore Power Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 575V/60Hz, output 460V/50Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Frequency Transformer 1kVA 230V/50Hz to 380V/100Hz](https://power.sdkjdq.com/EN/product/product-230v50hz-380v100hz-1kva-1937.html)
+  - Frequency Transformer (Equipment Commissioning for Export to Brazil). Input 230V/50Hz, output 380V/100Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Single-phase Variable Frequency Supply 1500kVA 415V/60Hz to 200V/50Hz](https://power.sdkjdq.com/EN/product/product-1500kva-200v-50hz-415v-60hz-1938.html)
+  - Single-phase Variable Frequency Supply (Welding Machine Power Supply Testing). Input 415V/60Hz, output 200V/50Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Constant Frequency & Voltage Power Supply 300kVA 110V/60Hz to 690V/50Hz](https://power.sdkjdq.com/EN/product/product-110v-60hz-690v-50hz-300kva-1939.html)
+  - Constant Frequency & Voltage Power Supply (Elevator Variable-frequency Drive Testing). Input 110V/60Hz, output 690V/50Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Frequency & Voltage Adjustable Supply 500kVA 600V/60Hz to 480V/400Hz](https://power.sdkjdq.com/EN/product/product-500kva-480v-400hz-600v-60hz-1940.html)
+  - Frequency & Voltage Adjustable Supply (Charger Factory Inspection). Input 600V/60Hz, output 480V/400Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Modular Variable Frequency Supply 1000kVA 440V/50Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-440v-50hz-380v-1000hz-1000kva-1941.html)
+  - Modular Variable Frequency Supply (Wind Power Converter Test Platform). Input 440V/50Hz, output 380V/1000Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Wind Power Converter Test Platform
+- [Frequency-Voltage Conversion Unit 100kVA 575V/60Hz to 240V/50Hz](https://power.sdkjdq.com/EN/product/product-100kva-240v-50hz-575v-60hz-1942.html)
+  - Frequency-Voltage Conversion Unit (Compressor Test Bench). Input 575V/60Hz, output 240V/50Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Frequency Transformer 5kVA 575V/60Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-5kva-220v-50hz-575v-60hz-1943.html)
+  - Frequency Transformer (Elevator Variable-frequency Drive Testing). Input 575V/60Hz, output 220V/50Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Frequency & Voltage Adjustable Supply 1000kVA 380V/50Hz to 230V/100Hz](https://power.sdkjdq.com/EN/product/product-1000kva-230v-100hz-380v-50hz-1944.html)
+  - Frequency & Voltage Adjustable Supply (Elevator Variable-frequency Drive Testing). Input 380V/50Hz, output 230V/100Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Three-phase Variable Frequency Supply 30kVA 690V/50Hz to 230V/1000Hz](https://power.sdkjdq.com/EN/product/product-690v-50hz-230v-1000hz-30kva-1945.html)
+  - Three-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 690V/50Hz, output 230V/1000Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Single-phase Variable Frequency Supply 45kVA 380V/50Hz to 127V/100Hz](https://power.sdkjdq.com/EN/product/product-45kva-127v-100hz-380v-50hz-1946.html)
+  - Single-phase Variable Frequency Supply (Factory Expansion Supporting Supply in Southeast Asia). Input 380V/50Hz, output 127V/100Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Factory Expansion Supporting Supply in Southeast Asia
+- [Frequency-Voltage Conversion Unit 200kVA 110V/50Hz to 460V/2000Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-460v-2000hz-200kva-1947.html)
+  - Frequency-Voltage Conversion Unit (Water Pump Unit Testing). Input 110V/50Hz, output 460V/2000Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Water Pump Unit Testing
+- [Three-phase Variable Frequency Supply 3kVA 380V/50Hz to 440V/100Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-440v-100hz-3kva-1948.html)
+  - Three-phase Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 380V/50Hz, output 440V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Programmable AC Power Supply 500kVA 240V/50Hz to 600V/400Hz](https://power.sdkjdq.com/EN/product/product-240v50hz-600v400hz-500kva-1949.html)
+  - Programmable AC Power Supply (Transformer No-load & Short-circuit Testing). Input 240V/50Hz, output 600V/400Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Transformer No-load & Short-circuit Testing
+- [High-power Variable Frequency Supply 10kVA 480V/60Hz to 600V/50Hz](https://power.sdkjdq.com/EN/product/product-10kva-600v-50hz-480v-60hz-1950.html)
+  - High-power Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 480V/60Hz, output 600V/50Hz, capacity 10kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Frequency & Voltage Adjustable Supply 30kVA 127V/50Hz to 240V/100Hz](https://power.sdkjdq.com/EN/product/product-30kva-240v-100hz-127v-50hz-1951.html)
+  - Frequency & Voltage Adjustable Supply (Charger Factory Inspection). Input 127V/50Hz, output 240V/100Hz, capacity 30kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Frequency Transformer 2kVA 230V/60Hz to 240V/50Hz](https://power.sdkjdq.com/EN/product/product-2kva-240v-50hz-230v-60hz-1952.html)
+  - Frequency Transformer (Shipyard Shore Power & Marine Equipment Supply). Input 230V/60Hz, output 240V/50Hz, capacity 2kVA. Custom OEM/ODM available.
+  - Application: Shipyard Shore Power & Marine Equipment Supply
+- [High-power Variable Frequency Supply 150kVA 400V/50Hz to 415V/200Hz](https://power.sdkjdq.com/EN/product/product-150kva-415v-200hz-400v-50hz-1953.html)
+  - High-power Variable Frequency Supply (Data Center UPS Testing). Input 400V/50Hz, output 415V/200Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Transformer Test Power Supply 500kVA 400V/60Hz to 200V/60Hz](https://power.sdkjdq.com/EN/product/product-500kva-200v-60hz-400v-60hz-1954.html)
+  - Transformer Test Power Supply (Charger Factory Inspection). Input 400V/60Hz, output 200V/60Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Charger Factory Inspection
+- [Transformer Test Power Supply 5kVA 380V/50Hz to 440V/800Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-440v-800hz-5kva-1955.html)
+  - Transformer Test Power Supply (Equipment Commissioning for Export to Brazil). Input 380V/50Hz, output 440V/800Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [AC Constant Current Source 2000kVA 110V/50Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-110v-50hz-220v-50hz-2000kva-1956.html)
+  - AC Constant Current Source (Saudi Arabia Export Project Supply). Input 110V/50Hz, output 220V/50Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Rack-mounted Variable Frequency Supply 5kVA 440V/60Hz to 380V/2000Hz](https://power.sdkjdq.com/EN/product/product-440v-60hz-380v-2000hz-5kva-1957.html)
+  - Rack-mounted Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 440V/60Hz, output 380V/2000Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Constant Frequency & Voltage Power Supply 3kVA 400V/60Hz to 220V/1000Hz](https://power.sdkjdq.com/EN/product/product-400v60hz-220v1000hz-3kva-1958.html)
+  - Constant Frequency & Voltage Power Supply (Elevator Variable-frequency Drive Testing). Input 400V/60Hz, output 220V/1000Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [High-power Variable Frequency Supply 60kVA 200V/60Hz to 110V/1000Hz](https://power.sdkjdq.com/EN/product/product-60kva-110v-1000hz-200v-60hz-1959.html)
+  - High-power Variable Frequency Supply (Saudi Arabia Export Project Supply). Input 200V/60Hz, output 110V/1000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Saudi Arabia Export Project Supply
+- [Marine Variable Frequency Supply 1500kVA 575V/50Hz to 690V/50Hz](https://power.sdkjdq.com/EN/product/product-1500kva-690v-50hz-575v-50hz-1960.html)
+  - Marine Variable Frequency Supply (PV Inverter Grid-connection Testing). Input 575V/50Hz, output 690V/50Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: PV Inverter Grid-connection Testing
+- [Three-phase Variable Frequency Supply 500kVA 480V/50Hz to 600V/200Hz](https://power.sdkjdq.com/EN/product/product-480v50hz-600v200hz-500kva-1961.html)
+  - Three-phase Variable Frequency Supply (Medical Equipment Dedicated Supply). Input 480V/50Hz, output 600V/200Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Frequency Transformer 500kVA 575V/60Hz to 230V/2000Hz](https://power.sdkjdq.com/EN/product/product-575v-60hz-230v-2000hz-500kva-1962.html)
+  - Frequency Transformer (Home Appliance Export Inspection Line). Input 575V/60Hz, output 230V/2000Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Home Appliance Export Inspection Line
+- [Three-phase Variable Frequency Supply 1000kVA 110V/50Hz to 575V/500Hz](https://power.sdkjdq.com/EN/product/product-1000kva-575v-500hz-110v-50hz-1963.html)
+  - Three-phase Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 110V/50Hz, output 575V/500Hz, capacity 1000kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Three-phase Variable Frequency Supply 2000kVA 400V/60Hz to 1140V/1000Hz](https://power.sdkjdq.com/EN/product/product-2000kva-1140v-1000hz-400v-60hz-1964.html)
+  - Three-phase Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 400V/60Hz, output 1140V/1000Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Modular Variable Frequency Supply 1500kVA 110V/60Hz to 440V/1000Hz](https://power.sdkjdq.com/EN/product/product-110v60hz-440v1000hz-1500kva-1965.html)
+  - Modular Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 110V/60Hz, output 440V/1000Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Constant Frequency & Voltage Power Supply 15kVA 127V/50Hz to 127V/800Hz](https://power.sdkjdq.com/EN/product/product-127v-50hz-127v-800hz-15kva-1966.html)
+  - Constant Frequency & Voltage Power Supply (Rail Transit Auxiliary Power Supply). Input 127V/50Hz, output 127V/800Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Frequency & Voltage Adjustable Supply 1kVA 690V/50Hz to 415V/800Hz](https://power.sdkjdq.com/EN/product/product-690v50hz-415v800hz-1kva-1967.html)
+  - Frequency & Voltage Adjustable Supply (Production Line Supporting Supply for Export to Mexico). Input 690V/50Hz, output 415V/800Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Transformer Test Power Supply 300kVA 575V/60Hz to 400V/100Hz](https://power.sdkjdq.com/EN/product/product-300kva-400v-100hz-575v-60hz-1968.html)
+  - Transformer Test Power Supply (Aviation Maintenance Ground Power Supply). Input 575V/60Hz, output 400V/100Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Modular Variable Frequency Supply 60kVA 110V/60Hz to 690V/200Hz](https://power.sdkjdq.com/EN/product/product-60kva-690v-200hz-110v-60hz-1969.html)
+  - Modular Variable Frequency Supply (Semiconductor Equipment Supply). Input 110V/60Hz, output 690V/200Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [Frequency-Voltage Conversion Unit 60kVA 380V/50Hz to 480V/2000Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-480v-2000hz-60kva-1970.html)
+  - Frequency-Voltage Conversion Unit (Medical Equipment Dedicated Supply). Input 380V/50Hz, output 480V/2000Hz, capacity 60kVA. Custom OEM/ODM available.
+  - Application: Medical Equipment Dedicated Supply
+- [Rack-mounted Variable Frequency Supply 5kVA 690V/60Hz to 220V/50Hz](https://power.sdkjdq.com/EN/product/product-5kva-220v-50hz-690v-60hz-1971.html)
+  - Rack-mounted Variable Frequency Supply (Motor Factory Test Bench). Input 690V/60Hz, output 220V/50Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Motor Factory Test Bench
+- [Marine Variable Frequency Supply 100kVA 460V/50Hz to 480V/800Hz](https://power.sdkjdq.com/EN/product/product-460v50hz-480v800hz-100kva-1972.html)
+  - Marine Variable Frequency Supply (Export-to-US Equipment Testing Supply). Input 460V/50Hz, output 480V/800Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Frequency & Voltage Adjustable Supply 2000kVA 380V/60Hz to 460V/800Hz](https://power.sdkjdq.com/EN/product/product-2000kva-460v-800hz-380v-60hz-1973.html)
+  - Frequency & Voltage Adjustable Supply (Production Line Aging & Endurance Testing). Input 380V/60Hz, output 460V/800Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Variable Frequency Power Supply 1kVA 575V/60Hz to 440V/60Hz](https://power.sdkjdq.com/EN/product/product-1kva-440v-60hz-575v-60hz-1974.html)
+  - Variable Frequency Power Supply (Oil Drilling Platform Supply). Input 575V/60Hz, output 440V/60Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Variable Frequency Power Supply 15kVA 230V/60Hz to 380V/50Hz](https://power.sdkjdq.com/EN/product/product-15kva-380v-50hz-230v-60hz-1975.html)
+  - Variable Frequency Power Supply (Export-to-US Equipment Testing Supply). Input 230V/60Hz, output 380V/50Hz, capacity 15kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [High-power Variable Frequency Supply 2000kVA 240V/50Hz to 600V/400Hz](https://power.sdkjdq.com/EN/product/product-240v50hz-600v400hz-2000kva-1976.html)
+  - High-power Variable Frequency Supply (Semiconductor Equipment Supply). Input 240V/50Hz, output 600V/400Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
+- [AC Constant Current Source 5kVA 127V/50Hz to 415V/100Hz](https://power.sdkjdq.com/EN/product/product-5kva-415v-100hz-127v-50hz-1977.html)
+  - AC Constant Current Source (Foreign Trade Sample Demo Supply). Input 127V/50Hz, output 415V/100Hz, capacity 5kVA. Custom OEM/ODM available.
+  - Application: Foreign Trade Sample Demo Supply
+- [Marine Variable Frequency Supply 150kVA 220V/60Hz to 208V/50Hz](https://power.sdkjdq.com/EN/product/product-220v60hz-208v50hz-150kva-1978.html)
+  - Marine Variable Frequency Supply (Production Line Supporting Supply for Export to Mexico). Input 220V/60Hz, output 208V/50Hz, capacity 150kVA. Custom OEM/ODM available.
+  - Application: Production Line Supporting Supply for Export to Mexico
+- [Shore Power Variable Frequency Supply 500kVA 200V/50Hz to 575V/1000Hz](https://power.sdkjdq.com/EN/product/product-200v50hz-575v1000hz-500kva-1979.html)
+  - Shore Power Variable Frequency Supply (Oil Drilling Platform Supply). Input 200V/50Hz, output 575V/1000Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Oil Drilling Platform Supply
+- [Rack-mounted Variable Frequency Supply 20kVA 220V/50Hz to 127V/50Hz](https://power.sdkjdq.com/EN/product/product-20kva-127v-50hz-220v-50hz-1980.html)
+  - Rack-mounted Variable Frequency Supply (Data Center UPS Testing). Input 220V/50Hz, output 127V/50Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Shore Power Variable Frequency Supply 800kVA 460V/60Hz to 127V/50Hz](https://power.sdkjdq.com/EN/product/product-460v60hz-127v50hz-800kva-1981.html)
+  - Shore Power Variable Frequency Supply (Aviation Maintenance Ground Power Supply). Input 460V/60Hz, output 127V/50Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Aviation Maintenance Ground Power Supply
+- [Frequency-Voltage Conversion Unit 300kVA 480V/60Hz to 127V/2000Hz](https://power.sdkjdq.com/EN/product/product-300kva-127v-2000hz-480v-60hz-1982.html)
+  - Frequency-Voltage Conversion Unit (Rail Transit Auxiliary Power Supply). Input 480V/60Hz, output 127V/2000Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Modular Variable Frequency Supply 300kVA 380V/60Hz to 200V/60Hz](https://power.sdkjdq.com/EN/product/product-300kva-200v-60hz-380v-60hz-1983.html)
+  - Modular Variable Frequency Supply (Production Line Aging & Endurance Testing). Input 380V/60Hz, output 200V/60Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [Constant Frequency & Voltage Power Supply 3kVA 240V/50Hz to 220V/100Hz](https://power.sdkjdq.com/EN/product/product-240v-50hz-220v-100hz-3kva-1984.html)
+  - Constant Frequency & Voltage Power Supply (Data Center UPS Testing). Input 240V/50Hz, output 220V/100Hz, capacity 3kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Programmable AC Power Supply 1500kVA 240V/60Hz to 575V/2000Hz](https://power.sdkjdq.com/EN/product/product-1500kva-575v-2000hz-240v-60hz-1985.html)
+  - Programmable AC Power Supply (Military Equipment Supporting Supply). Input 240V/60Hz, output 575V/2000Hz, capacity 1500kVA. Custom OEM/ODM available.
+  - Application: Military Equipment Supporting Supply
+- [Frequency Transformer 2000kVA 440V/50Hz to 208V/60Hz](https://power.sdkjdq.com/EN/product/product-440v50hz-208v60hz-2000kva-1986.html)
+  - Frequency Transformer (Power Tool Test Bench). Input 440V/50Hz, output 208V/60Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Power Tool Test Bench
+- [Single-phase Variable Frequency Supply 1kVA 380V/50Hz to 208V/100Hz](https://power.sdkjdq.com/EN/product/product-380v-50hz-208v-100hz-1kva-1987.html)
+  - Single-phase Variable Frequency Supply (Compressor Test Bench). Input 380V/50Hz, output 208V/100Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Compressor Test Bench
+- [Constant Frequency & Voltage Power Supply 1kVA 110V/60Hz to 230V/60Hz](https://power.sdkjdq.com/EN/product/product-1kva-230v-60hz-110v-60hz-1988.html)
+  - Constant Frequency & Voltage Power Supply (Welding Machine Power Supply Testing). Input 110V/60Hz, output 230V/60Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Welding Machine Power Supply Testing
+- [Three-phase Variable Frequency Supply 500kVA 127V/60Hz to 690V/200Hz](https://power.sdkjdq.com/EN/product/product-500kva-690v-200hz-127v-60hz-1989.html)
+  - Three-phase Variable Frequency Supply (Imported Machine Tool Supporting Supply). Input 127V/60Hz, output 690V/200Hz, capacity 500kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Frequency-Voltage Conversion Unit 2000kVA 575V/50Hz to 400V/500Hz](https://power.sdkjdq.com/EN/product/product-2000kva-400v-500hz-575v-50hz-1990.html)
+  - Frequency-Voltage Conversion Unit (Rail Transit Auxiliary Power Supply). Input 575V/50Hz, output 400V/500Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Rail Transit Auxiliary Power Supply
+- [Variable Frequency Power Supply 2000kVA 380V/50Hz to 200V/800Hz](https://power.sdkjdq.com/EN/product/product-380v50hz-200v800hz-2000kva-oem-odm-1991.html)
+  - Variable Frequency Power Supply (Equipment Commissioning for Export to Brazil). Input 380V/50Hz, output 200V/800Hz, capacity 2000kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Frequency-Voltage Conversion Unit 200kVA 110V/60Hz to 460V/100Hz](https://power.sdkjdq.com/EN/product/product-200kva-460v-100hz-110v-60hz-1992.html)
+  - Frequency-Voltage Conversion Unit (Production Line Aging & Endurance Testing). Input 110V/60Hz, output 460V/100Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: Production Line Aging & Endurance Testing
+- [AC Constant Current Source 300kVA 240V/60Hz to 440V/800Hz](https://power.sdkjdq.com/EN/product/product-300kva-440v-800hz-240v-60hz-1993.html)
+  - AC Constant Current Source (Elevator Variable-frequency Drive Testing). Input 240V/60Hz, output 440V/800Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Modular Variable Frequency Supply 45kVA 460V/50Hz to 380V/1000Hz](https://power.sdkjdq.com/EN/product/product-460v50hz-380v1000hz-45kva-1994.html)
+  - Modular Variable Frequency Supply (Equipment Commissioning for Export to Brazil). Input 460V/50Hz, output 380V/1000Hz, capacity 45kVA. Custom OEM/ODM available.
+  - Application: Equipment Commissioning for Export to Brazil
+- [Three-phase Variable Frequency Supply 100kVA 127V/60Hz to 440V/500Hz](https://power.sdkjdq.com/EN/product/product-127v-60hz-440v-500hz-100kva-1995.html)
+  - Three-phase Variable Frequency Supply (Elevator Variable-frequency Drive Testing). Input 127V/60Hz, output 440V/500Hz, capacity 100kVA. Custom OEM/ODM available.
+  - Application: Elevator Variable-frequency Drive Testing
+- [Constant Frequency & Voltage Power Supply 800kVA 400V/60Hz to 1140V/200Hz](https://power.sdkjdq.com/EN/product/product-800kva-1140v-200hz-400v-60hz-1996.html)
+  - Constant Frequency & Voltage Power Supply (Imported Machine Tool Supporting Supply). Input 400V/60Hz, output 1140V/200Hz, capacity 800kVA. Custom OEM/ODM available.
+  - Application: Imported Machine Tool Supporting Supply
+- [Single-phase Variable Frequency Supply 200kVA 415V/50Hz to 230V/500Hz](https://power.sdkjdq.com/EN/product/product-cnc-415v50hz-230v500hz-200kva-1997.html)
+  - Single-phase Variable Frequency Supply (CNC Machining Center Supporting Supply). Input 415V/50Hz, output 230V/500Hz, capacity 200kVA. Custom OEM/ODM available.
+  - Application: CNC Machining Center Supporting Supply
+- [Constant Frequency & Voltage Power Supply 300kVA 400V/60Hz to 575V/400Hz](https://power.sdkjdq.com/EN/product/product-400v-60hz-575v-400hz-300kva-1998.html)
+  - Constant Frequency & Voltage Power Supply (Data Center UPS Testing). Input 400V/60Hz, output 575V/400Hz, capacity 300kVA. Custom OEM/ODM available.
+  - Application: Data Center UPS Testing
+- [Frequency & Voltage Adjustable Supply 20kVA 575V/60Hz to 220V/500Hz](https://power.sdkjdq.com/EN/product/product-575v60hz-220v500hz-20kva-oem-odm-1999.html)
+  - Frequency & Voltage Adjustable Supply (Export-to-US Equipment Testing Supply). Input 575V/60Hz, output 220V/500Hz, capacity 20kVA. Custom OEM/ODM available.
+  - Application: Export-to-US Equipment Testing Supply
+- [Modular Variable Frequency Supply 1kVA 200V/60Hz to 127V/50Hz](https://power.sdkjdq.com/EN/product/product-200v60hz-127v50hz-1kva-2000.html)
+  - Modular Variable Frequency Supply (Semiconductor Equipment Supply). Input 200V/60Hz, output 127V/50Hz, capacity 1kVA. Custom OEM/ODM available.
+  - Application: Semiconductor Equipment Supply
 
 ## News
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-f07266e6-1751.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-a9837aac-1752.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-28b93d0d-1753.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-33b637c8-1754.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-145a31cd-1755.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-701cd91e-1756.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-9d7dfadf-1757.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-230v-50hz-1758.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of AC Constant Current Source](https://power.sdkjdq.com/EN/news/news-400hz-1759.html)
-  - Focusing on AC Constant Current Source: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: AC Constant Current Source
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-f6a9b952-1760.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-143ce5a8-1761.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-c11b06ed-1762.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-60hz-1763.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-208v-60hz-1764.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-lc-1765.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-dc91251a-1766.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-1767.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-60hz-1768.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-6ec6a25f-1769.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-66f46692-1770.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1771.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-930390ee-1772.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-6ef50f22-1773.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-7e90a823-1774.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-5846a70a-1775.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-27f9794a-1776.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-spwm-1777.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-0e2b7c95-1778.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1779.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-1dc3f69d-1780.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-76746f78-1781.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-1e0fa9ba-1782.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-71bb766c-1783.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-60hz-1784.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-ac29d05c-1785.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-65256255-1786.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-220v-50hz-1787.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-50hz-1788.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-60hz-1789.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-26d2ad5d-1790.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-6b02bc2a-1791.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-4deb2d7c-1792.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-9d706a5e-1793.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-a2bfadae-1794.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-196e0eab-1795.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-2e2593f8-1796.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-2000hz-1797.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-1798.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-1799.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-96ae3d38-1800.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-ae49e602-1801.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-3247e39e-1802.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-995839da-1803.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1804.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-ups-1805.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-ups-1806.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-60hz-1807.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-e03-1808.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-d95aa17a-1809.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-50hz-1810.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-50hz-1811.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-b07bb834-1812.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-lc-1813.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-3a2f6292-1814.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-5069fed8-1815.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-7812e30c-1816.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-d3450ceb-1817.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-ee2df196-1818.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-789a634e-1819.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-36c91a9c-1820.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-132f539e-1821.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-135c36ed-1822.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-ab7ed5a6-1823.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-50hz-1824.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-0e4cf8f5-1825.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-2000hz-1826.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-610a4715-1827.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1828.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-1829.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-4f934be5-1830.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1831.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-0e81ae09-1832.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-ups-1833.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-60hz-1834.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1835.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-cc5580b8-1836.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-c7f846f5-1837.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-0d055c0f-1838.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-60hz-50hz-50hz-1839.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-79a083f3-1840.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1841.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-302fe145-1842.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-a7ced93d-1843.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-lc-2000hz-1844.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-0ed086ae-1845.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-400hz-1846.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-spwm-1847.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1848.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-f0f431d3-1849.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-c3cce4b1-1850.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-8bc732ab-1851.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-91db3129-1852.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1853.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of AC Constant Current Source](https://power.sdkjdq.com/EN/news/news-3057bc7f-1854.html)
-  - Focusing on AC Constant Current Source: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: AC Constant Current Source
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-e03-1855.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-67a9c96e-1856.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-ccfdfe43-1857.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-8b0e53cc-1858.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1859.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-511f1742-1860.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1861.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-8279137f-1862.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-1add6282-1863.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-4e5b0fdf-1864.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-0bc46396-1865.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-8a69b6f3-1866.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-1867.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-ef33db7c-1868.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-b99445f7-1869.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-7d3947e1-1870.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-bd6cd5c7-1871.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-18af7a48-1872.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-a106dffc-1873.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-011d3394-1874.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-edd1bbd7-1875.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-90802729-1876.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1877.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1878.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-igbt-1879.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1880.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1881.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-3b150214-1882.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1883.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-50hz-400hz-1884.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1885.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-ae5d1e20-1886.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-4b7645ee-1887.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-1888.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-6aa59bb2-1889.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-50hz-400hz-1890.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-ff0c2e62-1891.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-4066d3b7-1892.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-f964e2d6-1893.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-60hz-1894.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-3315d1ba-1895.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of AC Constant Current Source](https://power.sdkjdq.com/EN/news/news-b2685bcd-1896.html)
-  - Focusing on AC Constant Current Source: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: AC Constant Current Source
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-2382e463-1897.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-50e2a83c-1898.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-3cb75cca-1899.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-cnc-50hz-1900.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-f6617e77-1901.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-ae0c9161-1902.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-3d95d3c2-1903.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-f454bf17-1904.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-abe40164-1905.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-f977e402-1906.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-50hz-1907.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-2000hz-1908.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-1575fe69-1909.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-193f4145-1910.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-0f6d067a-1911.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-058689a4-1912.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-9c96b451-1913.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-49204f33-1914.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-9e686312-1915.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-18096e81-1916.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-453f468a-1917.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-e2290938-1918.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-d36d54f0-1919.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-60hz-1920.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-220v-60hz-1921.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-7fcef35f-1922.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-1923.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-50hz-1924.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-50hz-1925.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-ae7c217c-1926.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-60hz-1927.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1928.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-e4c6695a-1929.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-50hz-1930.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-97fc6fdd-1931.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1932.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-d7182c3c-1933.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-1934.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-7e8865ac-1935.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-2195dc39-1936.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-0246ca7e-1937.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1938.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-ffe3f138-1939.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-a583c8de-1940.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-62242d79-1941.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-5ed62cce-1942.html)
-  - Focusing on High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-frequency Variable Frequency Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-da20c42d-1943.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-1944.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-1945.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-cfb37afe-1946.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-c30aa289-1947.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-1948.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-20136cc6-1949.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1950.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-bf878a5d-1951.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-ff027643-1952.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-80fac4aa-1953.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-02409d4c-1954.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-b1ff9b52-1955.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-400hz-1956.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-70093d58-1957.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-1958.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-cnc-60hz-1959.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1960.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1961.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-7f8301bc-1962.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-393337dc-1963.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-1964.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-1965.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of AC Constant Current Source](https://power.sdkjdq.com/EN/news/news-e8f31b97-1966.html)
-  - Focusing on AC Constant Current Source: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: AC Constant Current Source
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-spwm-1967.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Frequency & Voltage Adjustable Supply](https://power.sdkjdq.com/EN/news/news-bf484c5b-1968.html)
-  - Focusing on Frequency & Voltage Adjustable Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency & Voltage Adjustable Supply
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-1969.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of Three-phase Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-400hz-1970.html)
-  - Focusing on Three-phase Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Three-phase Variable Frequency Supply
-- [Selection and Application of AC Constant Current Source](https://power.sdkjdq.com/EN/news/news-0b38bec3-1971.html)
-  - Focusing on AC Constant Current Source: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: AC Constant Current Source
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-02abafa0-1972.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of Frequency Transformer](https://power.sdkjdq.com/EN/news/news-2000hz-1973.html)
-  - Focusing on Frequency Transformer: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Transformer
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1974.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-b48929af-1975.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Transformer Test Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1976.html)
-  - Focusing on Transformer Test Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Transformer Test Power Supply
-- [Selection and Application of High-power Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-2000hz-1977.html)
-  - Focusing on High-power Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: High-power Variable Frequency Power Supply
-- [Selection and Application of Frequency Converter](https://power.sdkjdq.com/EN/news/news-f5316c1b-1978.html)
-  - Focusing on Frequency Converter: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Frequency Converter
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-6d19e97f-1979.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-41dc865b-1980.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-50hz-1981.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Motor Testing Power Supply](https://power.sdkjdq.com/EN/news/news-ecf5009d-1982.html)
-  - Focusing on Motor Testing Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Motor Testing Power Supply
-- [Selection and Application of 50Hz to 60Hz Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1983.html)
-  - Focusing on 50Hz to 60Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 50Hz to 60Hz Power Supply
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-0dfdd62f-1984.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-51ed4c64-1985.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Variable Frequency Power Cabinet](https://power.sdkjdq.com/EN/news/news-7e009de3-1986.html)
-  - Focusing on Variable Frequency Power Cabinet: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Cabinet
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1987.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-60hz-1988.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Marine Shore Power Supply](https://power.sdkjdq.com/EN/news/news-380v-50hz-1989.html)
-  - Focusing on Marine Shore Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Marine Shore Power Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-904ec942-1990.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of 400Hz Aviation Ground Power Supply](https://power.sdkjdq.com/EN/news/news-e4c03753-1991.html)
-  - Focusing on 400Hz Aviation Ground Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 400Hz Aviation Ground Power Supply
-- [Selection and Application of Variable Frequency Power Supply](https://power.sdkjdq.com/EN/news/news-50hz-1992.html)
-  - Focusing on Variable Frequency Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Variable Frequency Power Supply
-- [Selection and Application of 60Hz to 50Hz Power Supply](https://power.sdkjdq.com/EN/news/news-36771c91-1993.html)
-  - Focusing on 60Hz to 50Hz Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 60Hz to 50Hz Power Supply
-- [Selection and Application of AC Constant Current Source](https://power.sdkjdq.com/EN/news/news-380c7af6-1994.html)
-  - Focusing on AC Constant Current Source: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: AC Constant Current Source
-- [Selection and Application of 2000Hz High-frequency Variable Frequency Supply](https://power.sdkjdq.com/EN/news/news-865f56b0-1995.html)
-  - Focusing on 2000Hz High-frequency Variable Frequency Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: 2000Hz High-frequency Variable Frequency Supply
-- [Selection and Application of Constant Frequency & Voltage Power Supply](https://power.sdkjdq.com/EN/news/news-400hz-1996.html)
-  - Focusing on Constant Frequency & Voltage Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Constant Frequency & Voltage Power Supply
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-55a766f1-1997.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-60hz-50hz-1998.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Supporting Power Supply for Export Equipment](https://power.sdkjdq.com/EN/news/news-966972fc-1999.html)
-  - Focusing on Supporting Power Supply for Export Equipment: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Supporting Power Supply for Export Equipment
-- [Selection and Application of Programmable AC Power Supply](https://power.sdkjdq.com/EN/news/news-lc-2000.html)
-  - Focusing on Programmable AC Power Supply: this article reviews selection criteria, parameter matching and common mistakes for export equipment testing, laboratory power supply and industrial use.
-  - Topic: Programmable AC Power Supply
